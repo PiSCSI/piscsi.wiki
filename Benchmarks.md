@@ -25,7 +25,6 @@ Macintosh Quadra 840av
 * Norton System Info 3.5 (Part of Norton Utilities)
 
 ## RaSCSI - Raspberry Pi 4
-Raspberry Pi 4, Model B
 * 1.5GHz ARM Cortex-A72 - Quad core
 * 4GB RAM
 * Samsung 32GB EVO Plus SD Card
