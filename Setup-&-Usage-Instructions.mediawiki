@@ -25,23 +25,54 @@ Once you have the Raspberry Pi OS installed, configure the networking. You can u
  sudo make install  
 
 == Automatically start the RaSCSI software ==
+=== Create the Systemd service ===
 Create a systemd service description file using the following command:
  sudo nano /etc/systemd/system/rascsi.service
-Then add the following contents:
-
+Then add the following contents: (Make sure to remove any extra spaces from copy/paste)
+ 
  [Unit]
  Description=RaSCSI service
  After=network.target
  StandardOutput=syslog
  StandardError=syslog
+ SyslogIdentifier=rascsi
  
  [Service]
  Type=simple
+ Restart=always
  ExecStart=/usr/local/bin/rascsi -HD1 /home/pi/HARDDISK.hda
  ExecStop=/usr/sbin/rasctl -stop
- Restart=always
  
  [Install]
  WantedBy=multi-user.target
 
+After you've created the rascsi.service file, you'll need to enable it with the following command:
+ sudo systemctl enable rascsi.service
+You can start the service (without rebooting) using the following command:
+ sudo systemctl start rascsi.service
+When you run 'systemctl status rascsi.service', it should be reported that RaSCSI is Loaded and Active.
+ pi@rascsi:~ $ sudo systemctl status rascsi.service
+ ● rascsi.service - RaSCSI service
+    Loaded: loaded (/etc/systemd/system/rascsi.service; enabled; vendor preset: e
+    Active: active (running) since Wed 2020-07-08 14:42:11 CDT; 8min ago
+  Main PID: 1203 (rascsi)
+     Tasks: 2 (limit: 4915)
+    Memory: 248.0K
+    CGroup: /system.slice/rascsi.service
+            └─1203 /usr/local/bin/rascsi -HD1 /home/pi/harddisk.hda
 
+''Note: If you modify the rascsi.service file, you will need to run "sudo systemctl daemon-reload"''
+
+=== Configure syslog ===
+Create a syslog configuration for RASCSI using the following command:
+ sudo nano /etc/rsyslog.d/rascsi.conf
+Add the following content:
+ if $programname == 'rascsi' then /var/log/rascsi.log
+ & stop
+Configure the permissions to make sure the log is writable
+ sudo touch /var/log/rascsi.log
+ sudo chown syslog:adm /var/log/rascsi.log
+Restart rsyslog with the following command
+ sudo systemctl restart rsyslog
+
+If you re-start RaSCSI again, you should see data in the /var/log/rascsi.log file
