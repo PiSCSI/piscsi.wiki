@@ -21,6 +21,7 @@ Macintosh Quadra 840av
 * 128MB RAM
 * 1MB VRAM
 * Seagate ST3600N 500MB HD w/stock Apple firmware
+* MacOS 8.1
 * Drive cache configured at 128KB
 * Norton System Info 3.5 (Part of Norton Utilities)
 
