@@ -22,7 +22,7 @@ Macintosh Quadra 840av
 * 1MB VRAM
 * Seagate ST3600N 500MB HD w/stock Apple firmware
 * Drive cache configured at 128KB
-* Norton Disk Doctor - System Info used to measure the results.
+* Norton System Info 3.5 (Part of Norton Utilities)
 
 ## RaSCSI - Raspberry Pi 4
 Raspberry Pi 4, Model B
