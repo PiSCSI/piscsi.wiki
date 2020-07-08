@@ -1,5 +1,15 @@
 # Overview
 Below are some benchmarks comparing the RaSCSI running on different variants of Raspberry Pi's, along with the SCSI2SD version 5 and an original Apple hard drive as a comparison.
+
+# Test results
+## Overall Disk scores
+
+## Disk Read Scores
+
+## Disk Write scores
+
+
+
 # Test setups
 ## Common components
 Macintosh Quadra 840av
@@ -33,6 +43,7 @@ Raspberry Pi 4, Model B
 * [https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector](RaSCSI - akuker version 1.5)
 
 ## SCSI2SD
+* Version v5.0a
 * Firmware version 4.8.04
 * Samsung 32GB EVO Plus SD Card
 
