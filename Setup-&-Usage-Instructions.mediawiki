@@ -14,8 +14,13 @@ Once you have the Raspberry Pi OS installed, configure the networking. You can u
 1. Log into the Raspberry Pi. (The default username/password are pi/raspberry. You should change the password as soon as you log in!)
 2. Open a terminal window
 3. Enter the following commands to clone the Git repository, build the code, and install it.  
->    cd ~  
->    git clone https://github.com/akuker/RASCSI.git  
+
+<code>
+ cd ~  
+
+ git clone https://github.com/akuker/RASCSI.git  
+
+</code>
 >    cd ~/RASCSI/src/raspberry  
 >    make  
 >    # NOTE: make install is not implemented yet!!!  
