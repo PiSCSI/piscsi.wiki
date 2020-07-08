@@ -1,4 +1,5 @@
 Welcome to the RASCSI wiki!
+
 [[images/rascsi.png|RaSCSI picture]]
 
 [Benchmarks](Benchmarks)
