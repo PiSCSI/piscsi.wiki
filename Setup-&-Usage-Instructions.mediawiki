@@ -71,7 +71,7 @@ Add the following content:
  & stop
 Configure the permissions to make sure the log is writable
  sudo touch /var/log/rascsi.log
- sudo chown syslog:adm /var/log/rascsi.log
+ sudo chown root:adm /var/log/rascsi.log
 Restart rsyslog with the following command
  sudo systemctl restart rsyslog
 
