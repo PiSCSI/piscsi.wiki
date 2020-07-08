@@ -47,7 +47,7 @@ Raspberry Pi 4, Model B
 * RaSCSI - akuker version 1.5 - [[https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector]]
 
 ## SCSI2SD
-* Version v5.0a
+* Version v5.0a - [[http://inertial.biz/index.php?title=SCSI2SD]]
 * Firmware version 4.8.04
 * Samsung 32GB EVO Plus SD Card
 
