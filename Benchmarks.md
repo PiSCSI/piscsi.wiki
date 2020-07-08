@@ -3,12 +3,16 @@ Below are some benchmarks comparing the RaSCSI running on different variants of 
 
 # Test results
 ## Overall Disk scores
+[[images/benchmark_overall.png|Overall Benchmark]]
+
+_Some notes on this:_ 
+* _There are multiple SCSI2SD scores. I ran the test on two different volumes on the SCSI2SD and got slightly different scores._
+* _I suspect that the Pi 0 got higher scores because the RaSCSI software only uses one core. This gives the Pi 0 a slight clock speed advantage_
 
 ## Disk Read Scores
-
+[[images/benchmark_read.png|Disk Read Benchmark]]
 ## Disk Write scores
-
-
+[[images/benchmark_write.png|Disk Write Benchmark]]
 
 # Test setups
 ## Common components
@@ -26,21 +30,21 @@ Raspberry Pi 4, Model B
 * 4GB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* [https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector](RaSCSI - akuker version 1.5)
+* RaSCSI - akuker version 1.5 - [[https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector]]
 
 ## RaSCSI - Raspbery Pi 2
 * 900MHz ARM Cortex 7 - Quad core
 * 1GB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* [https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector](RaSCSI - akuker version 1.5)
+* RaSCSI - akuker version 1.5 - [[https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector]]
 
 ## RaSCSI - Raspberry Pi Zero
 * 1GHz ARM11 - Single core
 * 512MB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* [https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector](RaSCSI - akuker version 1.5)
+* RaSCSI - akuker version 1.5 - [[https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector]]
 
 ## SCSI2SD
 * Version v5.0a
