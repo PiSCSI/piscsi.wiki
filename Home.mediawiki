@@ -1,4 +1,29 @@
-Welcome to the RASCSI wiki!
+== What is RaSCSI ==
+RaSCSI is a virtual SCSI device emulator that runs on a Raspberry Pi. It can emulate several SCSI devices at one time. There is a control interface to attach / detach drives during runtime, as well as insert and eject removable media. Simple launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
+[[images/Block_diagram.png]]
+
+RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS]. This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. 
+
+RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
+
+== Raspberry Pi compatibility ==
+RaSCSI has been tested with several variants of the Raspberry Pi, including:
+* Raspberry Pi Zero
+* Raspberry Pi 2 Model B
+* Raspberry Pi 4 Model B
+
+Any of the Raspberry Pis with a 40-pin connector should work fine.
+
+The Raspberry Pi 4 with a fast SD card will provide the best performance. However, the performance may be negatively impacted if a heatsink and cooling fan are not used.
+
+The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but has been tested with the [[https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS]] (formerly called Raspbian).
+
+Note: It has only been tested on 32-bit operating systems.
+
+== Connection Method ==
+RaSCSI uses the GPIO pins to read/control the SCSI signals. However, the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v. Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
+
+The RaSCSI interface boards use [[https://www.ti.com/lit/ds/symlink/sn74ls641.pdf?HQS=TI-null-null-mousermode-df-pf-null-wwe&ts=1594246034595&ref_url=https%253A%252F%252Fwww.mouser.com%252F 74LS641]] bus transceivers to allow the Raspberry Pi to safely communicate with the 5v SCSI signal. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals.
 
 [[images/rascsi.png|RaSCSI picture]]
 
