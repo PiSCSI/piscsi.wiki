@@ -1,7 +1,7 @@
 == Overview ==
 You can optionally attach an OLED display to monitor the status of RaSCSI. This can be especially useful when running "headless" (without a monitor). The RaSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
-[[images/OLED_on_RaSCSI.jpg | 10x]]
 
+[[images/OLED_on_RaSCSI.jpg | 10x]]
 
 Currently the following OLEDs are supported:
 * MakerFocus 128x32 OLED: https://www.amazon.com/MakerFocus-Display-SSD1306-3-3V-5V-Arduino/dp/B079BN2J8V
@@ -48,7 +48,9 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 ''If you're really brave, you could solder the OLED board directly to the RaSCSI board.''
 
 === Software Install ===
-
+* Install python libraries
+  sudo python -m pip install --upgrade pip setuptools wheel
+  sudo pip install Adafruit-SSD1306
 * Clone the RaSCSI git repository (if you haven't already)
   git clone https://github.com/akuker/RASCSI.git 
 * Copy the python script to /usr/local/bin and make it executable
@@ -95,13 +97,8 @@ When you run 'systemctl status monitor_rascsi.service', it should be reported th
               14017 /usr/bin/python /usr/local/bin/rascsi_oled_monitor.py
   Jul 10 12:21:08 rascsi systemd[1]: Started Monitor RaSCSI service.
 
-
-
 == Additional Details ==
-
-![OLED Schematic](images/OLED_Schematic.jpg | =100x)
-
-![Oled on RASCSI](images/OLED_on_RaSCSI.jpg | width=100)
-![OLED picture](images/OLED_picture.jpg | width=100)
-https://github.com/adafruit/Adafruit_Python_SSD1306
+* Adafruit library used for this python script: [https://github.com/adafruit/Adafruit_Python_SSD1306]
+* OLED Schematic: [http://github.com/akuker/RASCSI/wiki/images/OLED_Schematic.jpg]
+* OLED Users Manual: [https://drive.google.com/open?id=14A_luFwqvZaKu-PKTfJdWmUZ4T4Wk65]
 
