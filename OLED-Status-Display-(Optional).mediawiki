@@ -1,0 +1,56 @@
+== Overview ==
+You can optionally attach an OLED display to monitor the status of RaSCSI. This can be especially useful when running "headless" (without a monitor). The RaSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
+
+Currently the following OLEDs are supported:
+* MakerFocus 128x32 OLED: https://www.amazon.com/MakerFocus-Display-SSD1306-3-3V-5V-Arduino/dp/B079BN2J8V
+
+If you're using a different OLED, **make sure that it will run at 3.3v**. Some only work with 5v controllers (such as the Arduino)
+
+For example, here is the display when RaSCSI is configured with two devices on SCSI ID 1 and 6. This shows when there is no CD-ROM in the virtual drive.
+
+[[images/OLED_no_media.jpg]]
+
+By executing the following command, the ISO image will on the display...
+  rasctl -i 6 -c insert -f /home/pi/marathon.iso
+[[images/OLED_with_media.jpg]]
+
+== How to install ==
+Ensure that your display matches the pinout on the RaSCSI board:
+
+{|
+|Pin
+|Signal
+|-
+|1
+|5v (not used)
+|-
+|2
+|Ground
+|-
+|3
+|3.3v
+|-
+|4
+|I2C Clock (SCL)
+|-
+|5
+|I2C Data (SDA)
+|}
+''Note: Pin 1 is the furthest away from the Raspberry Pi GPIO header.''
+'''''Important:''''' ''The Raspberry Pi I2C bus is designed to operate at 3.3v levels. Do not use a 5v OLED and expect it to work!''
+
+[[images/OLED_on_RaSCSI.jpg]]
+[[images/OLED_picture.jpg]]
+[[images/OLED_no_media.jpg]]
+
+
+![OLED Schematic](images/.jpg)
+
+== Additional Details ==
+
+![OLED Schematic](images/OLED_Schematic.jpg | =100x)
+
+![Oled on RASCSI](images/OLED_on_RaSCSI.jpg | width=100)
+![OLED picture](images/OLED_picture.jpg | width=100)
+https://github.com/adafruit/Adafruit_Python_SSD1306
+
