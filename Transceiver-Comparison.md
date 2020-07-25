@@ -17,6 +17,11 @@ The original RaSCSI uses the [SN74LS641](https://www.ti.com/lit/ds/symlink/sn74l
   - Qty Needed: 4
   - Note: VCC is 3.3v
 
+- Potential Alternative - 74AHC245
+  - [74AHC245](https://datasheet.lcsc.com/szlcsc/Nexperia-74AHCT245PW-118_C173388.pdf)
+  - Cost: [$0.22](https://lcsc.com/product-detail/74-Series_Nexperia-74AHCT245PW-118_C173388.html)
+  - Qty Needed: 4
+  - Note: VCC is 5v
 
 Other parts
 - Linear Regulator (for active terminator)
