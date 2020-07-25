@@ -5,9 +5,11 @@
 - [Scuznet](https://github.com/saybur/scuznet)
   - [SN74LVTH126DR](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVTH126DR/?qs=sGAEpiMZZMtYFXwiBRPs0%252b5WI0cyeyLc)
   - Cost: $0.64
-  - Qty Need: 4
-- Scsi2SD
-
+  - Qty Needed: 4
+- Scsi2SD - According to [LC-SCSI](https://github.com/pgodwin/LC-SCSI/wiki)
+  - [SN74LVT245B](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVT245BPWR?qs=afYny40WCj1v38f4br9Q%2Fg%3D%3D)
+  - Cost: $0.90
+  - Qty Needed: 4
 
 
 Other parts
