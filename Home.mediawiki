@@ -8,10 +8,33 @@ RaSCSI was originally developed for use with the [http://retropc.net/gimons/rasc
 RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
 
 == Raspberry Pi compatibility ==
-RaSCSI has been tested with several variants of the Raspberry Pi, including:
-* Raspberry Pi Zero
-* Raspberry Pi 2 Model B
-* Raspberry Pi 4 Model B
+RaSCSI has been tested with several variants of the Raspberry Pi.
+
+{| class="wikitable"
+! scope="col"| Raspberry Pi model
+! scope="col"| Tested and working?
+|-
+|A or B
+|No. Only has 26 pin GPIO header.
+|-
+|A+ or B+
+|Not yet
+|-
+|2 Model B
+|Yes
+|-
+|Zero (all models)
+|Yes
+|-
+|3 A
+|Not yet
+|-
+|3 B or B+
+|Not yet
+|-
+|4 Model B
+|Yes
+|}
 
 Any of the Raspberry Pis with a 40-pin connector should work fine.
 
