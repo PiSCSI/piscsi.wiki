@@ -51,7 +51,11 @@ The RaSCSI interface boards use [https://www.ti.com/lit/ds/symlink/sn74ls641.pdf
 
 [[images/rascsi.png|RaSCSI picture]]
 
-[Benchmarks](Benchmarks)
+== Benchmarks ==
+
+Benchmark testing has been performed with the RaSCSI on a few different RaspberryPi models. Included in the results is a comparison to the SCSI2DS for reference. More information can be found on the [https://github.com/akuker/RASCSI/wiki/Benchmarks benchmarks] page.
+
+== Additional Information ==
 
 This is still a work in progress... More info to come...
 
