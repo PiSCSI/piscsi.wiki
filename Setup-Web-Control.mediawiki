@@ -1,5 +1,7 @@
 =Currently, there is no user authentication for the RaSCSI web interface!! Do NOT use this on a public network. Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.=
 
+<span style="color:#009999"> This page is not ready for use. Its still a very rough draft! </span>
+
 ==Install Web Server & PHP==
 * Make sure you have apache and php installed using the following command:
   sudo apt install apache2 php libapache2-mod-php -y
