@@ -1,0 +1,24 @@
+=Currently, there is no user authentication for the RaSCSI web interface!! Do NOT use this on a public network. Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.=
+
+==Install Web Server & PHP==
+* Make sure you have apache and php installed using the following command:
+  sudo apt install apache2 php libapache2-mod-php -y
+
+==Update Sudoers File==
+* Enter the following command to edit your sudoers file:
+  sudo visudo`
+* Add the following lines to your sudoers file:
+  # Allow the web server to restart the rascsi service
+  www-data ALL=NOPASSWD: /bin/systemctl restart rascsi.service
+  www-data ALL=NOPASSWD: /bin/systemctl stop rascsi.service
+  # Allow the web server to reboot the raspberry pi
+  www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
+
+==Install the Web Page==
+* If you haven't already, clone the RaSCSI git repository
+  cd ~
+  git clone https://github.com/akuker/RASCSI.git
+* Copy the contents of the php source directory to /var/www/html
+  sudo cp ~/RASCSI/src/php/* /var/www/html
+
+
