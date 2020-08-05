@@ -39,4 +39,4 @@ After it completes, you should have a drive called "Untitled" with approximately
 
 [[images/initialize_drive1.png]]
 
-If you have issues initializing the drive, I'd recommend trying [[https://www.macintoshrepository.org/1239-lido-7-5-6 | Lido]] or [[https://www.macintoshrepository.org/2125-scsiprobe | SCSI Probe]]. They can be more forgiving than Apple's Drive Setup.
+If you have issues initializing the drive, I'd recommend trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe]. They can be more forgiving than Apple's Drive Setup.
