@@ -58,6 +58,8 @@ In a web browser, type in the IP address that you just found, followed by 'rascs
 
 [[images/rascsi_address.png | height = 100px]]
 
-From here, you can do things like insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images.
+From here, you can do things like insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images. It should look similar to the following screenshot:
+
+[[images/rascsi_ui_example.png| height = 600px]]
 
 
