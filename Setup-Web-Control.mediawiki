@@ -1,6 +1,13 @@
-=Currently, there is no user authentication for the RaSCSI web interface!! Do NOT use this on a public network. Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.=
 
-<span style="color:#009999"> This page is not ready for use. Its still a very rough draft! </span>
+
+<table>
+<tr><td>
+Currently, there is no user authentication for the RaSCSI web interface!! Do NOT use this on a public network. Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
+</td>
+</tr>
+</table>
+
+=Setup RaSCSI Web Interface=
 
 ==Install Web Server & PHP==
 * Make sure you have apache and php installed using the following command:
@@ -34,4 +41,22 @@ Go to the File Uploads section and ensure that the following two settings are se
 
   file_uploads = On
   upload_max_filesize = 1200M
+
+=Using the Web Control Interface=
+Using the web interface is pretty straight forward.
+
+First, determine the IP address of the Raspberry Pi using the ifconfig command (or <code>ip addr show</code> if ifconfig is not installed). In this example, the IPv4 IP address of the Pi is 192.168.1.200
+  pi@rascsi:~ $ ifconfig
+  eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+          inet 192.168.1.200  netmask 255.255.255.0  broadcast 192.168.68.255
+          inet6 fe80::7aa0:9d8:23dc:3791  prefixlen 64  scopeid 0x20<link>
+          ether dc:a6:32:1c:4e:69  txqueuelen 1000  (Ethernet)
+          RX packets 1214068  bytes 1732176079 (1.6 GiB)
+  ...
+
+In a web browser, type in the IP address that you just found, followed by 'rascsi.html'
+[[images/rascsi_address.png | 250px]]
+
+From here, you can do things like insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images.
+
 
