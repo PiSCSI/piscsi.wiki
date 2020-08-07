@@ -55,7 +55,8 @@ First, determine the IP address of the Raspberry Pi using the ifconfig command (
   ...
 
 In a web browser, type in the IP address that you just found, followed by 'rascsi.html'
-[[images/rascsi_address.png | 250px]]
+
+[[images/rascsi_address.png | height = 100px]]
 
 From here, you can do things like insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images.
 
