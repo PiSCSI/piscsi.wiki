@@ -23,4 +23,15 @@
 * Copy the contents of the php source directory to /var/www/html
   sudo cp ~/RASCSI/src/php/* /var/www/html
 
+==Update php to support large file uploads==
+PHP by default has a very low limit on the size of files that can be uploaded. If you're uploading .ISO files, this can be a problem.
+
+Open a shell on your Raspberry Pi and use the following command to edit your php.ini file. Note that your version of php could be different, so the path could be slightly different.
+
+  sudo nano /etc/php/7.3/apache2/php.ini
+
+Go to the File Uploads section and ensure that the following two settings are set:
+
+  file_uploads = On
+  upload_max_filesize = 1200M
 
