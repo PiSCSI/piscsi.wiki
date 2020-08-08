@@ -42,6 +42,18 @@ Go to the File Uploads section and ensure that the following two settings are se
   file_uploads = On
   upload_max_filesize = 1200M
 
+==Setup the Images Directory==
+The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. Use the following commands to create the directory and set the permissions so that the <code>www</code> user can read/write the files.
+  cd ~
+  mkdir -p /home/pi/images
+  chmod 777 /home/pi/images
+
+<table><tr>
+Note: These permission settings will allow ANY user of the Raspberry Pi to access the files.
+
+TODO: Update these instructions to set the www user as the owner
+</tr></table>
+
 =Using the Web Control Interface=
 Using the web interface is pretty straight forward.
 
