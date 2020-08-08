@@ -48,11 +48,11 @@ The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/
   mkdir -p /home/pi/images
   chmod 777 /home/pi/images
 
-<table><tr>
+<table><tr><td>
 Note: These permission settings will allow ANY user of the Raspberry Pi to access the files.
-
+<br>
 TODO: Update these instructions to set the www user as the owner
-</tr></table>
+</td></tr></table>
 
 =Using the Web Control Interface=
 Using the web interface is pretty straight forward.
