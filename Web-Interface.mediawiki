@@ -62,4 +62,10 @@ From here, you can do things like insert/eject CD-ROM images, upload new disk im
 
 [[images/rascsi_ui_example.png| height = 600px]]
 
+=Using directly from your Macintosh=
+The functionality of the web interface has been tested with the following "vintage" web browsers. The formatting doesn't look as good as a modern browser, but its still fully usable!
+* Netscape 3.x
+* Netscape 4.8.x
+
+[[images/rascsi_ui_vintage.png | height=600px]]
 
