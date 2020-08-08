@@ -48,6 +48,8 @@ The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/
   mkdir -p /home/pi/images
   sudo chown -R www-data:www-data /home/pi/images/
 
+You should upload all of your drive images to the <code>/home/pi/images</code> directory.
+
 =Using the Web Control Interface=
 Using the web interface is pretty straight forward.
 
