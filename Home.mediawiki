@@ -68,6 +68,10 @@ Once you have an RaSCSI board, instructions on how to download, install and use 
 
 Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
 
+== Can I use something other than the command line to manage RaSCSI? ==
+
+Glad you asked!  Development is underway on a web interface to manage image images, attaching and detaching images, and managing the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
+
 == Additional Information ==
 
 This is still a work in progress... More info to come...
