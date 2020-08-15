@@ -74,7 +74,13 @@ Glad you asked!  Development is underway on a web interface to manage image imag
 
 == Additional Information ==
 
-This is still a work in progress... More info to come...
+=== Can I boot my Mac from RaSCSI attached images? ===
+
+We have confirmation of a Quadra 840av booting successfully from a disk image on the with the “1.5” version with no trouble. It should work with other Macintosh computers. This section will be updated as more systems are tested.
+
+----
+
+As this project still a work in progress... More info to come...
 
 Until then, check out the following:
 * [[https://github.com/akuker/RASCSI/blob/master/doc/converter_en.txt]]
