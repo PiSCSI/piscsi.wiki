@@ -1,4 +1,4 @@
-=How to Add a New (Empty) Hard Drive=
+= How to add a new (empty) Hard Drive =
 To start with, your "HDA" file can just be a file full of zeros. In this basic walkthrough we go over creating a new file using the Linux dd command on your Pi. 
 
 ''If you are unfamiliar with dd, or looking for additional information on how to use dd, read the MAN page. If used incorrectly, dd can corrupt the drive on your Pi''
@@ -37,7 +37,7 @@ The above will attach /home/pi/new_drive.hda as a Hard Drive on SCSI ID 0. We ca
   +----+----+------+-------------------------------------
   pi@rascsi:~ $
 
-With the above done, boot up your Mac that is attached to the RaSCSI. Open up Drive Setup and it should show your new drive in the list as [not initialized]. Be careful to initialize the correct drive!!
+From the rasctl output above, we can see the newly created new_drive.hda image is now attached to SCSI ID 0. With that complete, boot up the Mac that has the RaSCSI attached. Open up Drive Setup and it should show your new drive in the list as **not initialized**. Be careful to initialize the correct drive!!
 
 [[images/initialize_drive3.png]]
 
@@ -45,7 +45,7 @@ In the warning dialog box, click "Initialize".
 
 [[images/initialize_drive2.png]]
 
-After it completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
+After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
 
 [[images/initialize_drive1.png]]
 
