@@ -119,7 +119,9 @@ Running the above will attach the newly created 400MB /home/pi/new_drive.hda to 
 
 === Initalize the new disk on the computer ===
 
-placeholder for pictures.
+Boot up your Mac that is attached to the RaSCSI. Open up Drive Setup and it should show your new drive in the list as <not initialized>. Be careful not to initialize the wrong drive!!
+
+
 
 
 
