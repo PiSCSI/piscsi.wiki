@@ -76,3 +76,51 @@ Restart rsyslog with the following command
  sudo systemctl restart rsyslog
 
 If you re-start RaSCSI again, you should see data in the /var/log/rascsi.log file
+
+== Creating a new image and presenting it with RaSCSI ==
+=== Create a new empty disk ===
+To start with, your "HDA" file can just be a file full of zeros. You can create the HDA file, use the Linux dd command on your Pi.
+
+ pi@rascsi:~ $ dd if=/dev/zero of=/home/pi/new_drive.hda bs=4M count=100
+ 100+0 records in
+ 100+0 records out
+ 419430400 bytes (419 MB, 400 MiB) copied, 22.4022 s, 18.7 MB/s
+ pi@rascsi:~ $ 
+
+In the above example, bs is the block size and count is the number of blocks. Running the above will create a 400MB file named /home/pi/new_drive.hda. When creating the file, specifying the block size is not required, however the default block size is 512. Bumping the block size up to 4M will greatly speed up the file creation.
+
+=== Call RaSCSI to include the new disk image ===
+Once you have the drive created, you need to command RaSCSI to include it. You can use rasctl -l﻿ to show the currently attached devices. 
+
+ pi@rascsi:~ $ rasctl -l﻿﻿
+ 
+ +----+----+------+-------------------------------------
+ | ID | UN | TYPE | DEVICE STATUS
+ +----+----+------+-------------------------------------
+ |  1 |  0 | SCHD | /home/pi/harddisk.hda
+ |  6 |  0 | SCCD | /home/pi/marathon.iso(WRITEPROTECT)
+ +----+----+------+-------------------------------------
+
+Pick an ID that isn't currently used in your system. From the above we can see that ID 1 and 6 are assigned. For the next step, we will assign the newly created image as SCSI ID 0 as it is unused.
+
+ pi@rascsi:~ $ rasctl -i 0 -c attach -t hd -f /home/pi/new_drive.hda
+
+Running the above will attach the newly created 400MB /home/pi/new_drive.hda to SCSI ID 0. You can run rasctl -l to confirm this worked.
+
+ pi@rascsi:~ $ rasctl -l
+ 
+ +----+----+------+-------------------------------------
+ | ID | UN | TYPE | DEVICE STATUS
+ +----+----+------+-------------------------------------
+ |  0 |  0 | SCHD | /home/pi/new_drive.hda
+ |  1 |  0 | SCHD | /home/pi/harddisk.hda
+ |  6 |  0 | SCCD | /home/pi/marathon.iso(WRITEPROTECT)
+ +----+----+------+-------------------------------------
+
+=== Initalize the new disk on the computer ===
+
+placeholder for pictures.
+
+
+
+
