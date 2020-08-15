@@ -64,6 +64,10 @@ The RaSCSI board has had an additional header installed exposing the I2C bus. Wi
 
 Once you have an RaSCSI board, instructions on how to download, install and use the software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
 
+== I've got RaSCSI up and running, how do I manage images? ==
+
+Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating disk images and attaching them with rasctl can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
+
 == Additional Information ==
 
 This is still a work in progress... More info to come...
