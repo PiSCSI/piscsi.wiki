@@ -66,7 +66,7 @@ Once you have an RaSCSI board, instructions on how to download, install and use 
 
 == I've got RaSCSI up and running, how do I manage images? ==
 
-Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating disk images and attaching them with rasctl can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
+Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
 
 == Additional Information ==
 
