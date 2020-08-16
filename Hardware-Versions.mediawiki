@@ -32,7 +32,7 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |Same as 1.5, but with fix for [https://github.com/akuker/RASCSI/issues/10 Issue 10]. *Should* work, but is currently untested.
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p1 akuker 2.1]
-|Initiator or Target
+|Full Spec<br>Initiator or Target
 |NO
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_2p1_sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_2p1.sch KiCad]
