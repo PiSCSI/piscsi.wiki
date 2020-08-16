@@ -1,0 +1,42 @@
+The table below shows the known versions of the RaSCSI hardware, and whether it has been tested with the "68kmla" version of the RaSCSI software.
+
+{| class="wikitable"
+! scope="col"| RaSCSI Hw Version
+! scope="col"| Connection Type
+! scope="col"| Tested and working?
+! scope="col"| Schematic
+! scope="col"| Gerbers
+! scope="col"| Comments
+|-
+|[https://github.com/fran-cap/RASCSI-68kmlaver fran-cap 1.6d]
+|Target Only
+|[https://github.com/fran-cap/RASCSI-68kmlaver/issues/1 Partial]
+|[https://github.com/fran-cap/RASCSI-68kmlaver/blob/master/design%20files/Din25%20Ver/rascsi_din.sch Eagle]
+|N/A
+|Requires re-mapping of GPIO pins - doesn't match original GIMONS design
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p5 akuker 1.5]
+|Target Only
+|[https://github.com/akuker/RASCSI/issues/10 Yes - with Fix]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/gerber/gerber.zip Gerbers]
+|Cut/Jump required to get this board to work
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p6 akuker 1.6]
+|Target Only
+|Not Tested
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/gerber/gerber.zip Gerbers]
+|Same as 1.5, but with fix for [https://github.com/akuker/RASCSI/issues/10 Issue 10]. *Should* work, but is currently untested.
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p1 akuker 2.1]
+|Initiator or Target
+|NO
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_din.sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_din.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/gerber/gerber.zip Gerbers]
+|Several issues, including the connector being flipped. Not recommended for ANYONE to use
+|-
+
