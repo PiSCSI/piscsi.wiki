@@ -77,7 +77,7 @@ RaSCSI has been tested with several variants of the Raspberry Pi.
 |A+ or B+
 |Not yet
 |-
-|2 Model B
+|2 B
 |Yes
 |-
 |Zero (all models)
@@ -89,7 +89,7 @@ RaSCSI has been tested with several variants of the Raspberry Pi.
 |3 B or B+
 |Not yet
 |-
-|4 Model B
+|4 B
 |Yes
 |}
 
