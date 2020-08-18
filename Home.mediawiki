@@ -4,9 +4,65 @@ RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device em
 
 [[images/Block_diagram.png]]
 
-RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS]. This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. 
+RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS], with additional X68000 details [https://en.wikipedia.org/wiki/X68000 here]. As GIMON's web site is in Japanese, an english translation of GIMON's website in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
+
+This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 
 RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
+
+== Project Comparison ==
+
+{|class="wikitable"
+!scope="col"| 
+!scope="col"| GIMONS RaSCSI
+!scope="col"| RaSCSI - 68kmla edition
+!scope="col"| SCSI2SD
+|-
+|Links to more information
+|[http://retropc.net/gimons/rascsi/ Homepage]
+|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI Github]
+|[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
+|-
+|Code & Documentation
+|Japanese
+|English
+|English
+|-
+|Primary target host
+|[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models 1980's and 1990's SCSI Macintosh PCs]
+|General SCSI
+|-
+|HD device
+|✅
+|✅
+|✅
+|-
+|CD device
+|✅
+|✅
+|✅
+|-
+|Floppy device
+|❌
+|❌
+|✅
+|-
+|Zip device
+|❌
+|❌
+|✅
+|-
+|MO device
+|✅
+|✅
+|✅
+|-
+|Net device
+|✅
+|❌
+|❌
+|}
 
 == Raspberry Pi compatibility ==
 RaSCSI has been tested with several variants of the Raspberry Pi.
@@ -70,13 +126,25 @@ Once you have the hardware assembled and attached, and RaSCSI downloaded and wor
 
 == Is there a web interface to manage the RaSCSI? ==
 
-Glad you asked!  Development is underway on a web interface to manage image images, attaching and detaching images, and managing the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
+Glad you asked!  Yes! A web interface can be setup to attach and detach images, manage the images, and managing the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
 
 == Additional Information ==
 
 === Can I boot my Mac from RaSCSI attached images? ===
 
 We have confirmation of a Quadra 840av booting successfully from a disk image on the with the “1.5” version with no trouble. It should work with other Macintosh computers. This section will be updated as more systems are tested.
+
+=== Who is XReyRobert? ===
+
+XReyRobert was the first one to check in the RaSCSI source code into Github. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
+
+=== What is 68kmla? ===
+
+68kmla is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as part of a forum thread. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
+
+
+
+
 
 ----
 
@@ -87,4 +155,36 @@ Until then, check out the following:
 * [[https://github.com/akuker/RASCSI/blob/master/doc/rascsi_en.txt]]
 * [[https://github.com/akuker/RASCSI/blob/master/doc/x68k_en.txt]]
 
-_These were automatically translated from Japanese to English by Google Translate, so they need some clean-up_
+_The above three documents were automatically translated from Japanese to English by Google Translate, so they need some clean-up_
+
+== Links, links, links, links... ==
+
+[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
+
+[https://wiki.osdev.org/ATAPI ATAPI list of SCSI commands]
+
+[http://www.epicycle.org.uk/pioneercd/SCSI-2%20Command%20Set.pdf Pioneer CD-ROM SCSI command set]
+
+[https://origin-www.seagate.com/files/staticfiles/support/docs/manual/Interface%20manuals/100293068j.pdf Seagate SCSI Commands Reference Manual (maybe 
+too new to use as a reference?)]
+
+[http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-2.html Inside Macintosh "devices" mirror]
+
+
+Mirror of Apple's original SCSI Manager documentation  
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-119.html OG SCSI Manager]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-151.html SCSI Manager 4.3]
+
+PDF versions of the SCSI Manager documentation
+* [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager.pdf OG SCSI Manager]
+* [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager_4.3.pdf SCSI Manager 4.3]
+
+[https://siber-sonic.com/mac/Vintage/CD_DVDdriver.html Apple CD-ROM and Apple CD/DVD Driver Reference]
+
+[https://www.vintageapple.org/macdrivers/disk.shtml CD-ROM Drivers]
+
+[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NetworkSetup.pdf Inside Macintosh "Network Setup" (mirror)]
+
+[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/CommToolbox.pdf Inside Macintosh "Communications Toolbox" (mirror)]
+
+[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
