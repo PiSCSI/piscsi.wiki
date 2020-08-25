@@ -1,12 +1,6 @@
 {|
 |== Introduction - What is RaSCSI ==
 RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It can emulate several SCSI devices at one time. There is a control interface to attach / detach drives during runtime, as well as insert and eject removable media. Simply launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
-<BR><BR>
-RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS], with additional X68000 details [https://en.wikipedia.org/wiki/X68000 here]. As GIMON's web site is in Japanese, an english translation of GIMON's website in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
-<BR><BR>
-This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
-<BR><BR>
-RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
 |[[images/rascsi_logo2.png]]
 |}
 
