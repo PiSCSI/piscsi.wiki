@@ -1,25 +1,16 @@
 {|
-| style="float:right; margin-left: 10px;" | [[images/rascsi_logo2_scaled_2.png]] RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It can emulate several SCSI devices at one time. There is a control interface to attach / detach drives during runtime, as well as insert and eject removable media. Simply launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
+|== Introduction - What is RaSCSI ==
+RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It can emulate several SCSI devices at one time. There is a control interface to attach / detach drives during runtime, as well as insert and eject removable media. Simply launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
 <BR><BR>
 RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS], with additional X68000 details [https://en.wikipedia.org/wiki/X68000 here]. As GIMON's web site is in Japanese, an english translation of GIMON's website in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
 <BR><BR>
 This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 <BR><BR>
 RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
-| __TOC__
+|[[images/rascsi_logo2.png]]
 |}
 
-== Introduction - What is RaSCSI ==
-
-RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It can emulate several SCSI devices at one time. There is a control interface to attach / detach drives during runtime, as well as insert and eject removable media. Simply launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
-
-[[images/Block_diagram.png]]
-
-RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS], with additional X68000 details [https://en.wikipedia.org/wiki/X68000 here]. As GIMON's web site is in Japanese, an english translation of GIMON's website in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
-
-This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
-
-RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
+__TOC__
 
 == Project Comparison ==
 
@@ -112,12 +103,15 @@ The RaSCSI software does not have any special software requirements beyond a Lin
 
 Note: It has only been tested on 32-bit operating systems.
 
+[[images/Block_diagram.png]]
+
 == Connection Method ==
-RaSCSI uses the GPIO pins to read/control the SCSI signals. However, the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v. Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
-
+{|
+|RaSCSI uses the GPIO pins to read/control the SCSI signals. However, the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v. Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
+<BR><BR>
 The RaSCSI interface boards use [https://www.ti.com/lit/ds/symlink/sn74ls641.pdf?HQS=TI-null-null-mousermode-df-pf-null-wwe&ts=1594246034595&ref_url=https%253A%252F%252Fwww.mouser.com%252F 74LS641] bus transceivers to allow the Raspberry Pi to safely communicate with the 5v SCSI signal. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As this development continues, a comparison of different transceivers has been compiled, and can be found [https://github.com/akuker/RASCSI/wiki/Transceiver-Comparison here]. 
-
-[[images/rascsi.png|RaSCSI picture]]
+|[[images/rascsi.png]]
+|}
 
 == Benchmarks ==
 
