@@ -125,13 +125,11 @@ The RaSCSI board has had an additional header installed exposing the I2C bus. Wi
 
 Once you have an RaSCSI board, instructions on how to download, install and use the software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
 
-== I've got RaSCSI up and running, how do I manage images? ==
+== I've got RaSCSI up and running, how do I manage it? ==
 
 Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
 
-== Is there a web interface to manage the RaSCSI? ==
-
-Glad you asked!  Yes! A web interface can be setup to attach and detach images, manage the images, and managing the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
+A web interface can be used to attach and detach images, manage the images, and the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
 
 == Additional Information ==
 
@@ -145,7 +143,7 @@ XReyRobert was the first one to check in the RaSCSI source code into Github. It 
 
 === What is 68kmla? ===
 
-68kmla is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as part of a forum thread. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
+[https://68kmla.org/forums/ 68kmla] is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as part of a forum thread. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
 
 
 
