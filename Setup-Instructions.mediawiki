@@ -76,3 +76,18 @@ Restart rsyslog with the following command
  sudo systemctl restart rsyslog
 
 If you re-start RaSCSI again, you should see data in the /var/log/rascsi.log file
+
+== (Optional) Cross-Compile Instructions ==
+This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
+  sudo apt install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm-linux-gnueabihf
+
+To build for whatever target you're currently on
+  make ARCH= CROSS_COMPILE= 
+
+To build for x86_64 linux
+  make ARCH=x86_64 CROSS_COMPILE=x86_64-linux-gnu-cpp
+
+To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
+  make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
+
+
