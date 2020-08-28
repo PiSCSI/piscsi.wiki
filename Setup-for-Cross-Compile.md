@@ -3,7 +3,7 @@
 
 # To compile....
 ## To build for whatever target you're currently on
-`make ARCH= CROSS_COMPILE= 
+`make ARCH= CROSS_COMPILE= `
 
 ## To build for x86_64 linux
 `make ARCH=x86_64 CROSS_COMPILE=x86_64-linux-gnu-cpp`
