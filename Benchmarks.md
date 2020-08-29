@@ -51,3 +51,5 @@ Macintosh Quadra 840av
 * Firmware version 4.8.04
 * Samsung 32GB EVO Plus SD Card
 
+# Other benchmark datapoings
+helfire ran SCSI2SD v6 on a PowerMac G3 with Norton version 5 and received a score of 247. This high score was probably influenced by a much faster computer than a Quadra 840av, which was used on the other tests. But, its also likely that the SCSI2SD v6 also has a lot better performance.
