@@ -23,7 +23,7 @@ Macintosh Quadra 840av
 * Seagate ST3600N 500MB HD w/stock Apple firmware
 * MacOS 8.1
 * Drive cache configured at 128KB
-* Norton System Info 3.5 (Part of Norton Utilities)
+* Norton System Info 3.5 [Part of Norton Utilities](http://macintoshgarden.org/apps/norton-utilities-353)
 
 ## RaSCSI - Raspberry Pi 4
 * 1.5GHz ARM Cortex-A72 - Quad core
