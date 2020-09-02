@@ -14,7 +14,7 @@ You should install the RaSCSI service before setting up the web interface. The i
 
 ==Update Sudoers File==
 * Enter the following command to edit your sudoers file:
-  sudo visudo`
+  sudo visudo
 * Add the following lines to your sudoers file:
   # Allow the web server to restart the rascsi service
   www-data ALL=NOPASSWD: /bin/systemctl restart rascsi.service
