@@ -18,11 +18,7 @@ Once you have the Raspberry Pi OS installed, configure the networking. You can u
  git clone https://github.com/akuker/RASCSI.git  
  cd ~/RASCSI/src/raspberrypi 
  make  
- # NOTE: make install is not implemented yet!!!  
- # For now, use the commands:
- sudo cp ~/RASCSI/src/raspberrypi/rascsi /usr/local/bin
- sudo cp ~/RASCSI/src/raspberrypi/rasctl /usr/local/bin
- sudo make install  
+ make install
 
 == Automatically start the RaSCSI software ==
 === Create the Systemd service ===
