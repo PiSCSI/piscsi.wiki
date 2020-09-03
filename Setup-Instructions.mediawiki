@@ -1,7 +1,7 @@
 == Obtain/build RaSCSI board ==
 
 == Install Raspberry Pi OS on a SD card ==
-_It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to_ [[http://retropc.net/gimons/rascsi_bm/index.html]]
+It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. This is only for advanced users.
 
 Any reasonably modern version of Linux should work, but the functionality has been tested on the Raspberry Pi OS (formerly known as "Raspbian). Download the image from the Raspberry Pi foundation and program it to a blank SD card. (8GB or bigger is probably best)
 * https://www.raspberrypi.org/downloads/
@@ -36,11 +36,14 @@ Then add the following contents: (Make sure to remove any extra spaces from copy
  [Service]
  Type=simple
  Restart=always
- ExecStart=/usr/local/bin/rascsi -HD1 /home/pi/HARDDISK.hda
+ ExecStart=/usr/local/bin/rascsi
  ExecStop=/usr/sbin/rasctl -stop
  
  [Install]
  WantedBy=multi-user.target
+
+If you want the rascsi service to attach a specific drive at startup, you can expand the ExecStart line to include the drive name:
+ ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/images/myst.iso
 
 After you've created the rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable rascsi.service
@@ -55,7 +58,7 @@ When you run 'systemctl status rascsi.service', it should be reported that RaSCS
      Tasks: 2 (limit: 4915)
     Memory: 248.0K
     CGroup: /system.slice/rascsi.service
-            └─1203 /usr/local/bin/rascsi -HD1 /home/pi/harddisk.hda
+            └─1203 /usr/local/bin/rascsi -ID1 /home/pi/harddisk.hda
 
 ''Note: If you modify the rascsi.service file, you will need to run "sudo systemctl daemon-reload"''
 
