@@ -10,3 +10,13 @@ sudo pip3 install robotframework
 sudo snap install --classic code
 ```
 
+# Running tests
+To run the test suite, run the following commands:
+```
+git clone https://github.com/akuker/RASCSI.git
+cd RASCSI/test/robot
+robot ./
+```
+# Troubleshooting
+If everything fails and the error message is "timeout: timed out", the IP address of the raspberry pi could be wrong. Check test/robot/Resources/rascsi_utils.resource and linux_services.resource to make sure that Rascsi_Host is set appropriately.
+
