@@ -17,6 +17,9 @@ git clone https://github.com/akuker/RASCSI.git
 cd RASCSI/test/robot
 robot ./
 ```
+If everything works, you should see something like this:
+[[images/robot.png]]
+
 # Troubleshooting
 If everything fails and the error message is "timeout: timed out", the IP address of the raspberry pi could be wrong. Check test/robot/Resources/rascsi_utils.resource and linux_services.resource to make sure that Rascsi_Host is set appropriately.
 
