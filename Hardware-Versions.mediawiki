@@ -9,14 +9,14 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 ! scope="col"| Comments
 |-
 |[https://github.com/fran-cap/RASCSI-68kmlaver fran-cap 1.6d]
-|STANDARD<b>(Target Only)
+|STANDARD<br>(Target Only)
 |[https://github.com/fran-cap/RASCSI-68kmlaver/issues/1 Partial]
 |[https://github.com/fran-cap/RASCSI-68kmlaver/blob/master/design%20files/Din25%20Ver/rascsi_din.sch Eagle]
 |N/A
 |Requires re-mapping of GPIO pins - doesn't match original GIMONS design
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p5 akuker 1.5]
-|STANDARD<b>(Target Only)
+|STANDARD<br>(Target Only)
 |[https://github.com/akuker/RASCSI/issues/10 Yes - with Fix]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch KiCad]
@@ -24,7 +24,7 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |Cut/Jump required to get this board to work
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p6 akuker 1.6]
-|STANDARD<b>(Target Only)
+|STANDARD<br>(Target Only)
 |Not Tested
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch KiCad]
