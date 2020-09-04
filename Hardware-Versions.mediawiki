@@ -9,14 +9,14 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 ! scope="col"| Comments
 |-
 |[https://github.com/fran-cap/RASCSI-68kmlaver fran-cap 1.6d]
-|Target Only
+|STANDARD<b>(Target Only)
 |[https://github.com/fran-cap/RASCSI-68kmlaver/issues/1 Partial]
 |[https://github.com/fran-cap/RASCSI-68kmlaver/blob/master/design%20files/Din25%20Ver/rascsi_din.sch Eagle]
 |N/A
 |Requires re-mapping of GPIO pins - doesn't match original GIMONS design
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p5 akuker 1.5]
-|Target Only
+|STANDARD<b>(Target Only)
 |[https://github.com/akuker/RASCSI/issues/10 Yes - with Fix]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p5/rascsi_din.sch KiCad]
@@ -24,7 +24,7 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |Cut/Jump required to get this board to work
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_1p6 akuker 1.6]
-|Target Only
+|STANDARD<b>(Target Only)
 |Not Tested
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch KiCad]
@@ -32,11 +32,19 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |Same as 1.5, but with fix for [https://github.com/akuker/RASCSI/issues/10 Issue 10]. *Should* work, but is currently untested.
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p1 akuker 2.1]
-|Full Spec<br>Initiator or Target
+|FULLSPEC<br>(Initiator or Target)
 |NO
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_2p1_sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_2p1.sch KiCad]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/gerber/gerber.zip Gerbers]
 |Several issues, including the connector being flipped. Not recommended for ANYONE to use
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p1 akuker 2.2]
+|FULLSPEC<br>(Initiator or Target)
+|YES
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/rascsi_2p2_sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/rascsi_2p2.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
+|No known issues
 |-
 
