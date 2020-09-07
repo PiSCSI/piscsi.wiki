@@ -17,8 +17,8 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 
 {|class="wikitable"
 !scope="col"| 
-!scope="col"| GIMONS RaSCSI
-!scope="col"| RaSCSI - 68kmla edition
+!scope="col"| RaSCSI<BR>(GIMONS)
+!scope="col"| RaSCSI<BR>(68kmla edition)
 !scope="col"| SCSI2SD
 |-
 |Links to more information
