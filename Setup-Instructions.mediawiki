@@ -1,5 +1,3 @@
-== Obtain/build RaSCSI board ==
-
 == Install Raspberry Pi OS on a SD card ==
 It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. This is only for advanced users.
 
