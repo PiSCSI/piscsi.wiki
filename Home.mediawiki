@@ -1,17 +1,17 @@
 == What is RaSCSI ==
 {|
-|RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply launch the software, connect the RaSCSI interface board to your Mac and the devices will be recognized as physical SCSI devices!
+|RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
 __TOC__
 
 == Introduction and history ==
-RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site is in japanese, an english translation in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
+RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site is in Japanese, a PDF version translated to English can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
 
-The purpose of this repository is to take the awesome work by GIMMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
+The purpose of this repository is to take the awesome work by GIMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 
-RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs. Additional testing is appreciated, along with updating the system comparability table.
+RaSCSI could potentially work with other retro PCs that support SCSI, but as of September 2020, testing is primarily performed against Macs. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 == Project Comparison ==
 
@@ -96,14 +96,11 @@ RaSCSI has been tested with several variants of the Raspberry Pi.
 |Yes
 |}
 
-Any of the Raspberry Pis with a 40-pin connector should work fine.
+A Raspberry Pi with a 40-pin connector should work fine. For the best performance, use a Raspberry Pi 4 with a fast SD. However, on the RPi4, performance may be negatively impacted if a heat sink and cooling fan are not used.
 
-The Raspberry Pi 4 with a fast SD card will provide the best performance. However, the performance may be negatively impacted if a heatsink and cooling fan are not used.
-
-The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but has been tested with the [[https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS]] (formerly called Raspbian).
+The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but testing is performed against [[https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS]] (formerly called Raspbian).
 
 Note: It has only been tested on 32-bit operating systems.
-
 
 == System compatibility ==
 This table contains the various systems RaSCSI has been tested with, and the test results.
@@ -136,43 +133,47 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Macintosh Power Macintosh (variety of models)
 |Not tested
 |-
-|Think of something new?
+|Test on something not listed?
 |Add it here!
 |-
 |}
 
+== Benchmarks ==
 
+Benchmark testing has been performed with the RaSCSI on a few different Raspberry Pi models. Included in the results is a comparison to the SCSI2DS for reference. Please check the [https://github.com/akuker/RASCSI/wiki/Benchmarks benchmarks] page for additional details.
 
+== Hardware Component ==
+=== Connection Method ===
 
+The hardware component of RaSCSI uses the Raspberry Pi GPIO pins to read/control the SCSI signals. As the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v, the RaSCSI interface boards uses bus transceivers to allow the Raspberry Pi to safely communicate with the 5v SCSI signal. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As of Sept 2020, the suggested transceiver is the SN74LS641-1 from Texas Instruments. As this development continues, a comparison of different transceivers has been compiled, and can be found [https://github.com/akuker/RASCSI/wiki/Transceiver-Comparison here]. 
 
-
-
-== Connection Method ==
-RaSCSI uses the GPIO pins to read/control the SCSI signals. However, the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v. Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
-<BR><BR>
-The RaSCSI interface boards use [https://www.ti.com/lit/ds/symlink/sn74ls641.pdf?HQS=TI-null-null-mousermode-df-pf-null-wwe&ts=1594246034595&ref_url=https%253A%252F%252Fwww.mouser.com%252F 74LS641] bus transceivers to allow the Raspberry Pi to safely communicate with the 5v SCSI signal. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As this development continues, a comparison of different transceivers has been compiled, and can be found [https://github.com/akuker/RASCSI/wiki/Transceiver-Comparison here]. 
 {|
 |[[images/rascsi.png | width = 275px]]
 |[[images/Block_diagram.png]]
 |}
 
-== Benchmarks ==
+=== Alternate Connection Method ===
 
-Benchmark testing has been performed with the RaSCSI on a few different RaspberryPi models. Included in the results is a comparison to the SCSI2DS for reference. More information can be found on the [https://github.com/akuker/RASCSI/wiki/Benchmarks benchmarks] page.
+Note: Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
 
-== Expansion options ==
+=== Expansion options ===
 
 The RaSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Information on how to connect an OLED display to the RaSCSI can be found [https://github.com/akuker/RASCSI/wiki/OLED-Status-Display-(Optional) here].
 
-== Ok, how do I make this thing go!! ==
+=== Assembling your own ===
+Check the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] page for instructions on building your own RaSCSI board. For those who have purchased on Tindie, or procured your own PCBs and components.
 
-Once you have an RaSCSI board, instructions on how to download, install and use the software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
+== Software Component ==
 
-== I've got RaSCSI up and running, how do I manage it? ==
+=== Downloading and installing the software ===
 
-Once you have the hardware assembled and attached, and RaSCSI downloaded and working, additional instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
+Once you have an RaSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the RaSCSI software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
 
-A web interface can be used to attach and detach images, manage the images, and the RPi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
+=== I have the hardware and software, what next? ===
+
+With the RaSCSI board attached to your computer, and RaSCSI downloaded and working, additional instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
+
+Additionally, a web interface can be used to attach and detach images, manage the images, and the Raspberry Pi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
 
 == Additional Information ==
 
