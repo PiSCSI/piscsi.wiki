@@ -96,7 +96,7 @@ RaSCSI has been tested with several variants of the Raspberry Pi.
 |Yes
 |}
 
-A Raspberry Pi with a 40-pin connector should work fine. For the best performance, use a Raspberry Pi 4 with a fast SD. However, on the RPi4, performance may be negatively impacted if a heat sink and cooling fan are not used.
+Any Raspberry Pi with a 40-pin connector should work fine. For the best performance, use a Raspberry Pi 4 with a fast SD card. Please be mindful of cooling your RPi, as the CPU clock may fluctuate due to the influence of heat, leading to unexpected results.
 
 The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but testing is performed against [[https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS]] (formerly called Raspbian).
 
