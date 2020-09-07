@@ -7,11 +7,11 @@
 __TOC__
 
 == Introduction and history ==
-RaSCSI was originally developed for use with the [http://retropc.net/gimons/rascsi/ Sharp X68000 by GIMONS], with additional X68000 details [https://en.wikipedia.org/wiki/X68000 here]. As GIMON's web site is in Japanese, an english translation of GIMON's website in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
+RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site is in japanese, an english translation in PDF format can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
 
-This github repository's purpose was to take the awesome work done by GIMMONS and adapting it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
+The purpose of this repository is to take the awesome work by GIMMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 
-RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs.
+RaSCSI could potentially work with other retro PCs that supported SCSI, but this version has only been tested on Macs. Additional testing is appreciated, along with updating the system comparability table.
 
 == Project Comparison ==
 
@@ -103,6 +103,49 @@ The Raspberry Pi 4 with a fast SD card will provide the best performance. Howeve
 The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but has been tested with the [[https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS]] (formerly called Raspbian).
 
 Note: It has only been tested on 32-bit operating systems.
+
+
+== System compatibility ==
+This table contains the various systems RaSCSI has been tested with, and the test results.
+
+{| class="wikitable"
+! scope="col"| System
+! scope="col"| Tested and working?
+|-
+|Akai Sampler
+|Not tested
+|-
+|Macintosh Plus
+|Not tested
+|-
+|Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
+|Not tested
+|-
+|Macintosh SE, SE FDHD, SE/30
+|Testing underway
+|-
+|Macintosh Classic / Classic II
+|Not tested
+|-
+|Macintosh Color Classic / Color Classic II
+|Not tested
+|-
+|Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
+|Testing underway
+|-
+|Macintosh Power Macintosh (variety of models)
+|Not tested
+|-
+|Think of something new?
+|Add it here!
+|-
+|}
+
+
+
+
+
+
 
 == Connection Method ==
 RaSCSI uses the GPIO pins to read/control the SCSI signals. However, the Raspberry Pi GPIO pins operate at 0-3.3v and the Mac's SCSI signals are 0-5v. Some people have reported being able to directly connect the GPIO pins to the SCSI signals, but ''this is not recommended''.
