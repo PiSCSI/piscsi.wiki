@@ -1,89 +1,16 @@
+# Kit contents
+
 | Quantity | Image | Description | Link |
 |---|---|---|---|
-| ![](./images/assembly/switches.png =250x)  |  ![](./images/assembly/switches.png) |   |   |
-| ![](images/OLED_no_media.jpg=75x)  |   |   |   |
-|   |   |   |   |
-
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
-== Project Comparison ==
-{|class="wikitable"
-!scope="col"| Quantity
-!scope="col"| Image
-!scope="col"| Description
-!scope="col"| Link
-|-
-|Links to more information
-|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI Github]
-|[http://retropc.net/gimons/rascsi/ Homepage]
-|[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
-|-
-|1
-| <img src="./images/assembly/50-pin.png" alt="drawing" width="50"/>
-| RaSCSI board (with resistors/LEDs already installed)
-|
-|-
-|1
-| [[images/assembly/switches.png|100px]]
-| RaSCSI expansion board (bare board)
-|
-|-
-| 2
-| [[images/assembly/switches.png|100px]]
-| DB-25 female connectors
-|
-|-
-| 1
-| [[images/assembly/switches.png|100px]]
-| Surface Mount Switches
-|
-|-
-| 4
-| [[images/assembly/switches.png]]
-| SN74LS641-1 tranceivers
-|
-|-
-| 2
-| [[images/assembly/switches.png|100px]]
-| Breakaway pin headers
-|
-|-
-| 1
-| [[images/assembly/switches.png]]
-| 50-pin female header with extra long pins
-|
-|-
-| 1
-| [[images/assembly/switches.png]]
-| 50-pin male box header
-|
-|-
-| 1
-| [[images/assembly/switches.png]]
-| 40-pin female header
-|
-|-
-| 1
-| [[images/assembly/switches.png]]
-| Micro USB connector
-|
-|-
-
-1x 50-pin female header with extra long pins
-1x 50-pin male receptical
-1x 40-pin female header
-1x Micro USB connector
-Bonus Stickers
-
-
-|Code & Documentation
-|English
-|Japanese
-|English
-|-
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | RaSCSI Main Board with Resistors & LEDs pre-installed  |   |
+| 1 |  <img src="./images/assembly/rascsi_daisy_chain.png" width="100"/> | RaSCSI daisy chain expansion board  |   |
+| 2 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | DB-25 Connector  | [LCSC](https://lcsc.com/product-detail/D-Sub-Connectors_CONNFLY-Elec-DS1037-25FNAKT74-0CC_C77838.html) |
+| 4 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | SN74LS641-1 transceivers  | [Texas Instruments](https://www.ti.com/store/ti/en/p/product/?p=SN74LS641-1DW) |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | Surface mount switches  | [LCSC](https://lcsc.com/product-detail/DIP-Switches_Dongguan-Guangzhu-Industrial-DSHP02TSGET_C40735.html)  |
+| 2 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | Breakaway pin headers  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-2-54mm-1x40P_C2337.html) |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | 50-pin female header with extra long pins  |   |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | 50-pin male box header  | [LCSC](https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html) |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | 40-pin female header  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html) |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | Micro USB connector  |   |
 
 
