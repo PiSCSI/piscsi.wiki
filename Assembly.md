@@ -25,4 +25,6 @@
 
 ## Install USB Port
 
+![](images/assembly/WIN_20200905_19_11_59_Pro.jpg)
+
 ## Solder connectors
