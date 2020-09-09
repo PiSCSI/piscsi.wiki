@@ -29,6 +29,7 @@
 
 ### Fix Solder Bridges
 ![](images/assembly/WIN_20200905_18_42_18_Pro.jpg)
+![](images/assembly/WIN_20200905_18_43_07_Pro.jpg)
 ![](images/assembly/WIN_20200905_18_43_59_Pro.jpg)
 ![](images/assembly/WIN_20200905_18_44_40_Pro.jpg)
 
