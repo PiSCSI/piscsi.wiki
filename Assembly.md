@@ -1,7 +1,7 @@
 | Quantity | Image | Description | Link |
 |---|---|---|---|
 | ![](./images/assembly/switches.png =250x)  |  ![](./images/assembly/switches.png) |   |   |
-| ![](images/OLED_no_media.jpg)  |   |   |   |
+| ![](images/OLED_no_media.jpg=75x)  |   |   |   |
 |   |   |   |   |
 
 |   |   |   |   |   |
