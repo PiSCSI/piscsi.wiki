@@ -20,11 +20,33 @@
 
 # Assembly Instructions
 ## Install Transceivers
+![](images/assembly/WIN_20200905_18_36_37_Pro.jpg)
+![](images/assembly/WIN_20200905_18_37_32_Pro.jpg)
+![](images/assembly/WIN_20200905_18_37_56_Pro.jpg)
+![](images/assembly/WIN_20200905_18_39_11_Pro.jpg)
+![](images/assembly/WIN_20200905_18_39_51_Pro.jpg)
+
+
+### Fix Solder Bridges
+![](images/assembly/WIN_20200905_18_42_18_Pro.jpg)
+![](images/assembly/WIN_20200905_18_43_59_Pro.jpg)
+![](images/assembly/WIN_20200905_18_44_40_Pro.jpg)
+
+
+
+
 
 ## Install Terminator Power Switch
+![](images/assembly/WIN_20200905_18_55_02_Pro.jpg)
+![](images/assembly/WIN_20200905_18_56_09_Pro.jpg)
+![](images/assembly/WIN_20200905_18_58_19_Pro.jpg)
+
 
 ## Install USB Port
 
 ![](images/assembly/WIN_20200905_19_11_59_Pro.jpg)
+![](images/assembly/WIN_20200905_19_12_18_Pro.jpg)
+![](images/assembly/WIN_20200905_19_14_04_Pro.jpg)
+![](images/assembly/WIN_20200905_19_14_59_Pro.jpg)
 
 ## Solder connectors
