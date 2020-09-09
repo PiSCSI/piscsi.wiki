@@ -45,7 +45,7 @@ sudo make install CONNECT_TYPE=STANDARD
 '''Note:''' The following instructions only apply until [https://github.com/akuker/RASCSI/pull/32 Pull Request #32] is approved...
 
 === Create the Systemd service ===
-First we will create the systemd service description file (/etc/systemd/system/rascsi.service) using the following command:
+1. First we will create the systemd service description file (/etc/systemd/system/rascsi.service) using the following command:
 
 ```
 sudo bash -c 'cat <<  EOF > /etc/systemd/system/rascsi.service
@@ -75,17 +75,14 @@ ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/
 
 '''Note:'''  Specifying the the above does not apply if this is your first time setting up RaSCSI. You'll want to follow the instructions on this page to complete the software setup before working with images. Creating and using images is expanded on under the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document.
 
-
-
-With the rascsi.service file created, you'll need to enable the service, and start the service with the following commands.
+2. With the rascsi.service file created, you'll need to enable the service, and start the service with the following commands.
 
 ```
 sudo systemctl enable rascsi.service
 sudo systemctl start rascsi.service
 ```
 
-To verify that the rascsi service is loaded and active, run the following. You should see something similar to the following.
-
+3. To verify that the rascsi service is loaded and active, run the following. You should see something similar to the following.
 
 ```
 pi@rascsi:~ $ sudo systemctl status rascsi.service
