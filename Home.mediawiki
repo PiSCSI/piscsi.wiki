@@ -2,7 +2,7 @@
 {|
 |RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 <BR><BR>
-'''Notice!''': As of 2020-09-04 RaSCSI boards are now available on Tindie! Check the Hardware Component section of this wiki for more information.
+'''Notice!''': As of 2020-09-04 RaSCSI boards are now available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie!] Check the Hardware Component section of this wiki for more information.
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
