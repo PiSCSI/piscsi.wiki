@@ -1,3 +1,14 @@
+| Quantity | Image | Description | Link |
+|---|---|---|---|
+| ![](./images/assembly/switches.png =250x)  |  ![](./images/assembly/switches.png) |   |   |
+| ![](images/OLED_no_media.jpg)  |   |   |   |
+|   |   |   |   |
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 
 == Project Comparison ==
 {|class="wikitable"
@@ -12,7 +23,7 @@
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |-
 |1
-| [[images/assembly/switches.png|20px]]
+| [[Image:images/assembly/switches.png|20px]]
 | RaSCSI board (with resistors/LEDs already installed)
 |
 |-
