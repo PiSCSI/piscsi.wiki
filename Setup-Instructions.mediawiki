@@ -3,20 +3,35 @@ As the RaSCSI software has no special software requirements, and any reasonably 
 
 To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
 
+'''Note:''' Installing the desktop environment on your Raspberry Pi is not required to run RaSCSI. Consider installing Raspberry Pi OS (32-bit) Lite to save on disk space.
+
 == Clone & build the RaSCSI software ==
 The next step is to download the RaSCSI software from GitHub and build it.
 
-1. Log into the Raspberry Pi. (The default username/password are pi/raspberry. You should change the password as soon as you log in!)
+1. Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
+a. If you've installed Raspberry Pi OS with the desktop, open a terminal window.
+b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
 
-2. Open a terminal window
+2. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
 
-3. Enter the following commands to clone the Git repository, build the code, and install it.  
+3. Knowing the information from step 2, enter the following commands. This will clone the RaSCSI Git repository, build the code, and install it on your Raspberry Pi.
+
+If you have the '''FULLSPEC''' board, version 2.1 or 2.2, use this...
+
  cd ~  
  git clone https://github.com/akuker/RASCSI.git  
  cd ~/RASCSI/src/raspberrypi 
  make all CONNECT_TYPE=FULLSPEC 
  sudo make install CONNECT_TYPE=FULLSPEC
-In these commands, you need to know which board type you have, either a "STANDARD" or "FULLSPEC". [[https://github.com/akuker/RASCSI/wiki/Hardware-Versions]]
+
+If you have the '''STANDARD''' board, version 1.5 or 1.6, use this...
+
+ cd ~  
+ git clone https://github.com/akuker/RASCSI.git  
+ cd ~/RASCSI/src/raspberrypi 
+ make all CONNECT_TYPE=STANDARD
+ sudo make install CONNECT_TYPE=STANDARD
+
 
 The following instructions only apply until Pull Request #32 is approved.... [[https://github.com/akuker/RASCSI/pull/32]]
 
