@@ -23,7 +23,7 @@
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |-
 |1
-| [[Image:images/assembly/switches.png|20px]]
+| <img src="./images/assembly/switches.png" alt="drawing" width="200"/>
 | RaSCSI board (with resistors/LEDs already installed)
 |
 |-
