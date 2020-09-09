@@ -1,5 +1,5 @@
 == Raspberry Pi operating system installation ==
-As the RaSCSI software has no special software requirements, and any reasonably modern version of Linux should work. Development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). 
+As the RaSCSI software has no special software requirements, and any reasonably modern version of Linux should work, however development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). The following instructions are written with the assumption you are using Raspberry Pi OS.
 
 To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
 
@@ -7,66 +7,85 @@ To get going, if you haven't already, follow the official [https://www.raspberry
 
 == Clone & build the RaSCSI software ==
 The next step is to download the RaSCSI software from GitHub and build it.
-
+<BR><BR><BR>
 1. Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
-a. If you've installed Raspberry Pi OS with the desktop, open a terminal window.
-b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
 
+1a. If you've installed Raspberry Pi OS with the desktop, open a terminal window.
+
+1b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
+<BR><BR><BR>
 2. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
+<BR><BR><BR>
+3. The next step is to clone the RaSCSI Git repository, build the code, and install it on your Raspberry Pi. Don't skip step 2 as you need to know which model board you're ruinning. Enter the following commands in your terminal/ssh session.
 
-3. Knowing the information from step 2, enter the following commands. This will clone the RaSCSI Git repository, build the code, and install it on your Raspberry Pi.
+If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
 
-If you have the '''FULLSPEC''' board, version 2.1 or 2.2, use this...
+```
+cd ~  
+git clone https://github.com/akuker/RASCSI.git  
+cd ~/RASCSI/src/raspberrypi 
+make all CONNECT_TYPE=FULLSPEC 
+sudo make install CONNECT_TYPE=FULLSPEC
+```
 
- cd ~  
- git clone https://github.com/akuker/RASCSI.git  
- cd ~/RASCSI/src/raspberrypi 
- make all CONNECT_TYPE=FULLSPEC 
- sudo make install CONNECT_TYPE=FULLSPEC
+If you have the '''STANDARD''' board (version 1.6 or older) use this...
 
-If you have the '''STANDARD''' board, version 1.5 or 1.6, use this...
-
- cd ~  
- git clone https://github.com/akuker/RASCSI.git  
- cd ~/RASCSI/src/raspberrypi 
- make all CONNECT_TYPE=STANDARD
- sudo make install CONNECT_TYPE=STANDARD
-
-
-The following instructions only apply until Pull Request #32 is approved.... [[https://github.com/akuker/RASCSI/pull/32]]
+```
+cd ~  
+git clone https://github.com/akuker/RASCSI.git  
+cd ~/RASCSI/src/raspberrypi 
+make all CONNECT_TYPE=STANDARD
+sudo make install CONNECT_TYPE=STANDARD
+```
+<BR><BR>
+4. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
 == Automatically start the RaSCSI software ==
+
+'''Note:''' The following instructions only apply until [https://github.com/akuker/RASCSI/pull/32 Pull Request #32] is approved...
+
 === Create the Systemd service ===
-Create a systemd service description file using the following command:
- sudo nano /etc/systemd/system/rascsi.service
-Then add the following contents: (Make sure to remove any extra spaces from copy/paste)
- 
- [Unit]
- Description=RaSCSI service
- After=network.target
- StandardOutput=syslog
- StandardError=syslog
- SyslogIdentifier=rascsi
- 
- [Service]
- Type=simple
- Restart=always
- ExecStart=/usr/local/bin/rascsi
- ExecStop=/usr/sbin/rasctl -stop
- 
- [Install]
- WantedBy=multi-user.target
+First we will create the systemd service description file (/etc/systemd/system/rascsi.service) using the following command:
 
-If you want the rascsi service to attach a specific drive at startup, you can expand the ExecStart line to include the drive name:
- ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/images/myst.iso
+```
+sudo bash -c 'cat <<  EOF > /etc/systemd/system/rascsi.service
+[Unit]
+Description=RaSCSI service
+After=network.target
+StandardOutput=syslog
+StandardError=syslog
+SyslogIdentifier=rascsi
 
-After you've created the rascsi.service file, you'll need to enable it with the following command:
- sudo systemctl enable rascsi.service
-You can start the service (without rebooting) using the following command:
- sudo systemctl start rascsi.service
-When you run 'systemctl status rascsi.service', it should be reported that RaSCSI is Loaded and Active.
- pi@rascsi:~ $ sudo systemctl status rascsi.service
- ● rascsi.service - RaSCSI service
+[Service]
+Type=simple
+Restart=always
+ExecStart=/usr/local/bin/rascsi
+ExecStop=/usr/sbin/rasctl -stop
+
+[Install]
+WantedBy=multi-user.target
+EOF'
+```
+
+If you have one or more specific disks you want the RaSCSI service to attach at startup, expand the ExecStart line to include the ID# and source files. In the following example, /home/pi/images/HARDDISK.hda will be presented as SCSI ID 1, and /home/pi/images/myst.iso presented as SCSI ID 2.
+
+```
+ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/images/myst.iso
+```
+
+With the rascsi.service file created, you'll need to enable the service, and start the service with the following commands.
+
+```
+sudo systemctl enable rascsi.service
+sudo systemctl start rascsi.service
+```
+
+To verify that the rascsi service is loaded and active, run the following. You should see something similar to the following.
+
+
+```
+pi@rascsi:~ $ sudo systemctl status rascsi.service
+ * rascsi.service - RaSCSI service
     Loaded: loaded (/etc/systemd/system/rascsi.service; enabled; vendor preset: e
     Active: active (running) since Wed 2020-07-08 14:42:11 CDT; 8min ago
   Main PID: 1203 (rascsi)
@@ -74,22 +93,42 @@ When you run 'systemctl status rascsi.service', it should be reported that RaSCS
     Memory: 248.0K
     CGroup: /system.slice/rascsi.service
             └─1203 /usr/local/bin/rascsi -ID1 /home/pi/harddisk.hda
+```
 
-''Note: If you modify the rascsi.service file, you will need to run "sudo systemctl daemon-reload"''
+'''Note:''' If you make any changes to the rascsi.service file, you will need to run "sudo systemctl daemon-reload" for systemctl read in your changes.
 
 === Configure syslog ===
-Create a syslog configuration for RASCSI using the following command:
- sudo nano /etc/rsyslog.d/rascsi.conf
-Add the following content:
- if $programname == 'rascsi' then /var/log/rascsi.log
- & stop
-Configure the permissions to make sure the log is writable
- sudo touch /var/log/rascsi.log
- sudo chown root:adm /var/log/rascsi.log
-Restart rsyslog with the following command
- sudo systemctl restart rsyslog
+1. Create a syslog configuration for RASCSI using the following command:
 
-If you re-start RaSCSI again, you should see data in the /var/log/rascsi.log file
+```
+sudo bash -c 'cat <<  EOF > /etc/rsyslog.d/rascsi.conf
+if $programname == 'rascsi' then /var/log/rascsi.log
+& stop
+EOF'
+```
+
+2. Configure the permissions and ownership to make sure the log is writable
+
+```
+sudo touch /var/log/rascsi.log
+sudo chown root:adm /var/log/rascsi.log
+```
+
+3. With the log file created and permissions set properly, restart rsyslog with the following command
+
+```
+sudo systemctl restart rsyslog
+```
+
+4. Now we restart the RaSCSI service, and check that you have logs entries written to /var/log/rascsi.log file
+
+```
+sudo systemctl restart rascsi.service
+sudo cat /var/log/rascsi.log
+```
+
+5. You have completed setting up logging for the rascsi service with syslog.
+
 
 == (Optional) Cross-Compile Instructions ==
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
