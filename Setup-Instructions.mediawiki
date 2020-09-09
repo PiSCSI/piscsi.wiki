@@ -82,7 +82,13 @@ sudo systemctl enable rascsi.service
 sudo systemctl start rascsi.service
 ```
 
-3. To verify that the rascsi service is loaded and active, run the following. You should see something similar to the following.
+3. To verify that the rascsi service is loaded and active, run the following.
+
+```
+sudo systemctl status rascsi.service
+```
+
+After running the above, you should see something similar to the following.
 
 ```
 pi@rascsi:~ $ sudo systemctl status rascsi.service
@@ -97,6 +103,8 @@ pi@rascsi:~ $ sudo systemctl status rascsi.service
 ```
 
 '''Note:''' If you make any changes to the rascsi.service file, you will need to run "sudo systemctl daemon-reload" for systemctl read in your changes.
+
+4. You have completed configuring rascsi to start on boot. At the next reboot, the rascsi service will start. You can verify this by using the instructions from step 3.
 
 === Configure syslog ===
 1. Create a syslog configuration for RASCSI using the following command:
