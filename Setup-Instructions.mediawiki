@@ -1,14 +1,11 @@
-== Install Raspberry Pi OS on a SD card ==
-It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. This is only for advanced users.
+== Raspberry Pi operating system installation ==
+As the RaSCSI software has no special software requirements, and any reasonably modern version of Linux should work. Development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). 
 
-Any reasonably modern version of Linux should work, but the functionality has been tested on the Raspberry Pi OS (formerly known as "Raspbian). Download the image from the Raspberry Pi foundation and program it to a blank SD card. (8GB or bigger is probably best)
-* https://www.raspberrypi.org/downloads/
-
-You can use the Raspberry Pi Imager software. Or, I used "Rufus"[[https://rufus.ie/]] to program the Raspberry Pi OS image. 
-
-Once you have the Raspberry Pi OS installed, configure the networking. You can use WiFi [[https://www.raspberrypi.org/documentation/configuration/wireless/README.md]] or wired Ethernet [[https://www.raspberrypi.org/documentation/configuration/tcpip/README.md]].
+To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
 
 == Clone & build the RaSCSI software ==
+The next step is to download the RaSCSI software from GitHub and build it.
+
 1. Log into the Raspberry Pi. (The default username/password are pi/raspberry. You should change the password as soon as you log in!)
 
 2. Open a terminal window
@@ -92,4 +89,5 @@ To build for x86_64 linux
 To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 
-
+== Advanced users - bare-metal installation ==
+It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. We hope to flush out this method in the future.
