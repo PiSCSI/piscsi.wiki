@@ -9,6 +9,10 @@ sudo pip3 install robotframework
 ```
 sudo snap install --classic code
 ```
+## Other libraries needed to be installed on the Raspberry Pi
+```
+sudo apt install genisoimage sshpass
+```
 
 # Running tests
 To run the test suite, run the following commands:
