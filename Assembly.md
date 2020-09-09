@@ -8,9 +8,9 @@
 | 4 |  <img src="./images/assembly/SN74LS641.jpg" width="50"/> | SN74LS641-1 transceivers  | [Texas Instruments](https://www.ti.com/store/ti/en/p/product/?p=SN74LS641-1DW) |
 | 1 |  <img src="./images/assembly/switches.png" width="50"/> | Surface mount switches  | [LCSC](https://lcsc.com/product-detail/DIP-Switches_Dongguan-Guangzhu-Industrial-DSHP02TSGET_C40735.html)  |
 | 2 |  <img src="./images/assembly/male-header-pins-40-pins-500x500.jpg" width="50"/> | Breakaway pin headers  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-2-54mm-1x40P_C2337.html) |
-| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | 50-pin female header with extra long pins  |   |
-| 1 |  <img src="./images/assembly/50-pin.png" width="100"/> | 50-pin male box header  | [LCSC](https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html) |
-| 1 |  <img src="./images/assembly/40-pin.png" width="100"/> | 40-pin female header  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html) |
-| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="100"/> | Micro USB connector  |   |
+| 1 |  <img src="./images/assembly/rascsi_main_board.png" width="50"/> | 50-pin female header with extra long pins  |   |
+| 1 |  <img src="./images/assembly/50-pin.png" width="50"/> | 50-pin male box header  | [LCSC](https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html) |
+| 1 |  <img src="./images/assembly/40-pin.png" width="50"/> | 40-pin female header  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html) |
+| 1 |  <img src="./images/assembly/microusb.jpg" width="50"/> | Micro USB connector  |   |
 
 
