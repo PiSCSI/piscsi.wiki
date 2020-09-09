@@ -13,4 +13,16 @@
 | 1 |  <img src="./images/assembly/40-pin.png" width="50"/> | 40-pin female header  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html) |
 | 1 |  <img src="./images/assembly/microusb.jpg" width="50"/> | Micro USB connector  | [LCSC](https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html) |
 
+# Assembly options
+![](images/assembly/Assembly_Options.png)
 
+![](./images/assembly/RaSCSI_Options.png)
+
+# Assembly Instructions
+## Install Transceivers
+
+## Install Terminator Power Switch
+
+## Install USB Port
+
+## Solder connectors
