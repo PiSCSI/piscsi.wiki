@@ -37,7 +37,7 @@ cd ~/RASCSI/src/raspberrypi
 make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
-<BR><BR>
+<BR>
 4. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
 == Automatically start the RaSCSI software ==
@@ -72,6 +72,10 @@ If you have one or more specific disks you want the RaSCSI service to attach at 
 ```
 ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/images/myst.iso
 ```
+
+'''Note:'''  Specifying the the above does not apply if this is your first time setting up RaSCSI. You'll want to follow the instructions on this page to complete the software setup before working with images. Creating and using images is expanded on under the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document.
+
+
 
 With the rascsi.service file created, you'll need to enable the service, and start the service with the following commands.
 
