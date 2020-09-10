@@ -230,3 +230,7 @@ PDF versions of the SCSI Manager documentation
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/CommToolbox.pdf Inside Macintosh "Communications Toolbox" (mirror)]
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
+
+Microchip SCSI documentation
+[https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm SCSI Sense Codes Described]
+[https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm SCSI terms defined]
