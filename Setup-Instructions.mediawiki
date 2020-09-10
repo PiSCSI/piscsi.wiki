@@ -14,9 +14,15 @@ The next step is to download the RaSCSI software from GitHub and build it.
 
 1b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
 <BR><BR><BR>
-2. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
+
+2. Install the git package. This is used to clone the RaSCSI repository to your system so we can build the software. For more information on git, check [https://en.wikipedia.org/wiki/Git this wikipedia article].
+```
+sudo apt-get update && sudo apt-get install --yes git
+```
+
+3. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
 <BR><BR><BR>
-3. The next step is to clone the RaSCSI Git repository, build the software, and install it on your Raspberry Pi. Don't skip step 2 as you need to know which model board you have. Enter the following commands in your terminal/ssh session.
+4. The next step is to clone the RaSCSI Git repository, build the software, and install it on your Raspberry Pi. Don't skip step 3 as you need to know which model board you have. Enter the following commands in your terminal/ssh session.
 
 If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
 
@@ -38,7 +44,7 @@ make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
 <BR>
-4. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
+5. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
 == Automatically start the RaSCSI software ==
 
