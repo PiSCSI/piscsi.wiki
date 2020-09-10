@@ -97,15 +97,15 @@ sudo systemctl status rascsi.service
 After running the above, you should see something similar to the following.
 
 ```
-pi@rascsi:~ $ sudo systemctl status rascsi.service
- * rascsi.service - RaSCSI service
-    Loaded: loaded (/etc/systemd/system/rascsi.service; enabled; vendor preset: e
-    Active: active (running) since Wed 2020-07-08 14:42:11 CDT; 8min ago
-  Main PID: 1203 (rascsi)
-     Tasks: 2 (limit: 4915)
-    Memory: 248.0K
-    CGroup: /system.slice/rascsi.service
-            └─1203 /usr/local/bin/rascsi -ID1 /home/pi/harddisk.hda
+pi@raspberrypi:~/RASCSI/src/raspberrypi $ sudo systemctl status rascsi.service
+● rascsi.service - RaSCSI service
+   Loaded: loaded (/etc/systemd/system/rascsi.service; enabled; vendor preset: enabled)
+   Active: active (running) since Thu 2020-09-10 22:16:02 BST; 1s ago
+ Main PID: 2675 (rascsi)
+   CGroup: /system.slice/rascsi.service
+           └─2675 /usr/local/bin/rascsi
+
+Sep 10 22:16:02 raspberrypi systemd[1]: Started RaSCSI service.
 ```
 
 '''Note:''' If you make any changes to the rascsi.service file, you will need to run "sudo systemctl daemon-reload" for systemctl read in your changes.
