@@ -21,23 +21,28 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 !scope="col"| RaSCSI<BR>(68kmla edition)
 !scope="col"| RaSCSI<BR>(GIMONS)
 !scope="col"| SCSI2SD
+!scope="col"| MacSD
 |-
 |Links to more information
 |[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI Github]
 |[http://retropc.net/gimons/rascsi/ Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
+|[http://macsd.com/index.php]
 |-
 |Code & Documentation
 |English
 |Japanese
 |English
+|English
 |-
 |Primary target systems
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models 1980's and 1990's SCSI Macintosh PCs]
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
 |General SCSI
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |-
 |HD device
+|✅
 |✅
 |✅
 |✅
@@ -46,26 +51,37 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |✅
 |✅
 |✅
+|✅
 |-
 |Floppy device
 |❌
 |❌
 |✅
+|❌
 |-
 |Zip device
 |❌
 |❌
 |✅
+|❌
 |-
 |MO device
 |✅
 |✅
 |✅
+|❌
 |-
 |Net device
 |❌
 |✅
 |❌
+|❌
+|-
+|CD Audio
+|❌
+|❌
+|❌
+|✅
 |}
 
 == Raspberry Pi compatibility ==
