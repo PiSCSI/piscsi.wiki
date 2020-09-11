@@ -14,6 +14,7 @@
 | 1 |  <img src="./images/assembly/microusb.jpg" width="50"/> | Micro USB connector  | [LCSC](https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html) |
 # Caution
 Several people have had a common mistake while assembling their RaSCSI the first time. Please make a special note of the orientation of IC1 and IC2 vs IC3 and IC4 (the transceivers). Don't assume that they are all oriented the same way. Check that the dot on the chip (indicating pin 1) matches the circle on the board.
+
 ![](images/assembly/rotated_transceivers.png)
 
 ![](images/assembly/rascsi_exploded.png)
