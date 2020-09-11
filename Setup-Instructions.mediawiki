@@ -50,7 +50,6 @@ sudo make install CONNECT_TYPE=STANDARD
 
 '''Note:''' The following instructions only apply until [https://github.com/akuker/RASCSI/pull/32 Pull Request #32] is approved...
 
-=== Create the Systemd service ===
 1. First we will create the systemd service description file (/etc/systemd/system/rascsi.service) using the following command:
 
 ```
@@ -112,37 +111,22 @@ Sep 10 22:16:02 raspberrypi systemd[1]: Started RaSCSI service.
 
 4. You have completed configuring rascsi to start on boot. At the next reboot, the rascsi service will start. You can verify this by using the instructions from step 3.
 
-=== Configure syslog ===
-1. Create a syslog configuration for RASCSI using the following command:
+== Reviewing the RaSCSI service logs ==
+
+Logging for the RaSCSI daemon can be found in /var/log/rascsi.log
+
+Once you've completed the steps above, you can confirm the daemon is running by checking /var/log/rascsi.log
 
 ```
-sudo bash -c cat << EOF > /etc/rsyslog.d/rascsi.conf
-if \$programname == 'rascsi' then /var/log/rascsi.log
-& stop
-EOF
+pi@raspberrypi:~/RASCSI/src/raspberrypi $ cat /var/log/rascsi.log
+Sep 11 03:35:55 raspberrypi rascsi[324]: SCSI Target Emulator RaSCSI(*^..^*) version 1.47(Sep 10 2020, 22:10:40)
+Sep 11 03:35:55 raspberrypi rascsi[324]: Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
+Sep 11 03:35:55 raspberrypi rascsi[324]: Connect type : STANDARD
+Sep 11 03:35:55 raspberrypi rascsi[324]: No device is installed.
+pi@raspberrypi:~/RASCSI/src/raspberrypi $                                                                   
 ```
 
-2. Configure the permissions and ownership to make sure the log is writable
-
-```
-sudo touch /var/log/rascsi.log
-sudo chown root:adm /var/log/rascsi.log
-```
-
-3. With the log file created and permissions set properly, restart rsyslog with the following command
-
-```
-sudo systemctl restart rsyslog
-```
-
-4. Now we restart the RaSCSI service, and check that you have logs entries written to /var/log/rascsi.log file
-
-```
-sudo systemctl restart rascsi.service
-sudo cat /var/log/rascsi.log
-```
-
-5. You have completed setting up logging for the rascsi service with syslog.
+If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully.
 
 
 == (Optional) Cross-Compile Instructions ==
