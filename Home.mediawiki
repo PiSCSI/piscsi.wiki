@@ -120,38 +120,48 @@ The RaSCSI software does not have any special software requirements beyond a Lin
 Note: It has only been tested on 32-bit operating systems.
 
 == System compatibility ==
-This table contains the various systems RaSCSI has been tested with, and the test results.
+This table contains the various systems RaSCSI has been tested with, and the test results. It also includes if the system was bootable from the RaSCSI presented SCSI disk.
 
 {| class="wikitable"
 ! scope="col"| System
 ! scope="col"| Tested and working?
+! scope="col"| Bootable from RaSCSI?
 |-
 |Akai Sampler
 |Not tested
+|
 |-
 |Macintosh Plus
 |Not tested
+|
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
 |Not tested
+|
 |-
 |Macintosh SE, SE FDHD, SE/30
+|Yes
 |Yes
 |-
 |Macintosh Classic / Classic II
 |Not tested
+|
 |-
 |Macintosh Color Classic / Color Classic II
 |Not tested
+|
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
 |Yes
+|Yes (Quadra 840av on 1p5 board)
 |-
 |Power Macintosh (variety of models)
 |Not tested
+|
 |-
 |Test on something not listed?
 |Add it here!
+|
 |-
 |}
 
@@ -195,8 +205,6 @@ Additionally, a web interface can be used to attach and detach images, manage th
 -----
 
 == Additional Information ==
-=== Can I boot my Mac from RaSCSI attached images? ===
-We have confirmation of a Quadra 840av booting successfully from a disk image on the with the “1.5” version with no trouble. It should work with other Macintosh computers. This section will be updated as more systems are tested.
 
 === Who is XReyRobert? ===
 XReyRobert was the first one to check in the RaSCSI source code into Github. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
