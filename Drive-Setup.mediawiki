@@ -1,10 +1,10 @@
 = Creating and attaching an empty SCSI hard drive image =
 
-Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesystem as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI bus, and how to use them on your target computer.  
+Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesystem as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.  
 
 == Initial setup ==
 
-These instructions assume you store images in /home/pi/images directory. In the event it does not already exist, lets create it. Run the following commands on your Raspberry Pi to create /home/pi/images
+These instructions assume you store images in <code>/home/pi/images</code> directory. In the event it does not already exist, lets create it. Run the following commands on your Raspberry Pi to create <code>/home/pi/image</code>.
 
 ```
 mkdir /home/pi/images
@@ -21,9 +21,9 @@ drwxr-xr-x 2 pi pi 4096 Sep 11 00:05 /home/pi/images
 With that out of the way, the following steps should work properly.
 
 == Create a new (empty) Hard Drive image ==
-To start , your hew hard drive image can be a file full of zeros. This basic walk through goes over creating a new file using the Linux dd utility on your Pi.  If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 wikipedia article], or read the man page.
+To start, your new hard drive image can be a file full of zeros. This basic walk through goes over creating a new file using the Linux <code>dd</code> utility on your Pi.  If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 wikipedia article], or read the man page.
 
-Run the following commands to create an empty hard drive image named /home/pi/images/new_drive.hda
+Run the following commands to create an empty hard drive image named <code>/home/pi/images/new_drive.hda</code>
 
 ```
 dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
@@ -40,11 +40,11 @@ pi@raspberrypi:~ $ ls -la /home/pi/images/new_drive.hda
 -rw-r--r-- 1 pi pi 419430400 Sep 11 04:50 /home/pi/images/new_drive.hda
 ```
 
-In the above example, ''bs'' is the block size, and ''count'' is the number of blocks. The above command will create an empty 400MB (4M x 100) image located at /home/pi/images/new_drive.hda. If bs is not specified, dd will use the default block size of 512, and you will need to adjust the count. Setting bs to 4M will speed up the file creation significantly. 
+In the above example, ''bs'' is the block size, and ''count'' is the number of blocks. The above command will create an empty 400MB (4M x 100) image located at <code>/home/pi/images/new_drive.hda</code>. If bs is not specified, <code>dd</code> will use the default block size of 512, and you will need to adjust the count. Setting bs to 4M will speed up the file creation significantly. 
 
 == Check existing SCSI IDs ==
 
-Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use rasctl -l to list the current SCSI IDs being used by RaSCSI.
+Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use <code>rasctl -l</code> to list the current SCSI IDs being used by RaSCSI.
 
 ```
 rasctl -l
@@ -59,7 +59,7 @@ No device is installed.
 
 From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
 
-'''Note:''' rasctl -l only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 the onboard SCSI controller.
+'''Note:''' <code>rasctl -l</code> only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 the onboard SCSI controller.
 
 == Attach new image to an unused SCSI ID ==
 
@@ -83,7 +83,7 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-From the rasctl output above, we see new_drive.hda image is now attached to SCSI ID 1. 
+From the <code>rasctl</code> output above, we see <code>new_drive.hda</code> image is now attached to SCSI ID 1. 
 
 With that complete, you can boot up the target computer that has the RaSCSI attached, and initalize or format the new disk. 
 
@@ -140,7 +140,7 @@ Usage: rascsi [-HDn FILE] ...
   iso : SCSI CD image(ISO 9660 image)
 ```
 
-== mounting MO or CD ISO images ==
+== Mounting MO or CD ISO images ==
 
 This section should give steps on mounting .mos or .iso files with rasctl.
 
@@ -148,7 +148,7 @@ This section should give steps on mounting .mos or .iso files with rasctl.
 
 In this section we will review the images currently attached to RaSCSI, and detach one or two.
 
-1. use rasctl -l to get a listing of currently attached images.
+1. use <code>rasctl -l</code> to get a listing of currently attached images.
 
 ```
 pi@raspberrypi:~ $ rasctl -l
@@ -165,7 +165,7 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-We want to detach /home/pi/images/small_drive.hda, which is on SCSI ID6. Use the following commands to detach that new_drive.hda, and run rasctl -l again to show the still mounted images.
+We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands to detach that new_drive.hda, and run <code>rasctl -l</code> again to show the still mounted images.
 
 ```
 rasctl -i 6 -c detach
@@ -193,7 +193,7 @@ pi@raspberrypi:~ $ rasctl -l
 
 In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and has some files copied to it. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
-1. Install the hfsprogs package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the hfsprogs package.
+1. Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
 ```
 sudo apt-get install --yes hfsprogs
@@ -228,6 +228,7 @@ pi@raspberrypi:~ $
 With the hfsprogs package installed, we are ready to proceed.
 
 2. Install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+
 ```
 sudo modprobe -a hfs
 lsmod | grep hfs
@@ -246,10 +247,10 @@ hfs                    65536  0
 sudo mkdir /mnt/RaSCSI
 ```
 
-'''Note:''' sudo is being used with the above command as /mnt is not writeable by the pi user. You are welcome to create a target directory somewhere the pi user already has permissions, and would not need to prepend sudo to mkdir
+'''Note:''' sudo is being used with the above command as <code>/mnt</code> is not writeable by the pi user. You are welcome to create a target directory somewhere the Pi user already has permissions, and would not need to prepend sudo to mkdir
 
 
-4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in /home/pi/images, you can simply list the contents of that directory and decide which you want. In this example we will use /home/pi/images/small_drive.hda.
+4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in <code>/home/pi/images</code>, you can simply list the contents of that directory and decide which you want. In this example we will use <code>/home/pi/images/small_drive.hda</code>.
 
 ```
 ls -la /home/pi/images
@@ -293,6 +294,7 @@ drwxr-xr-x 1 root root      2 Sep 10 23:43  Downloads
 drwxr-xr-x 1 root root      4 Jun 26  2019 'SCSIProbe 4.3 folder'
 drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
 ```
+
 6. You can now access this disk like any other drive mounted with the HFS filesystem. 
 
 7. Once you are done working on the mounted image, use the following command to unmount the hard disk image.
@@ -302,7 +304,7 @@ sudo umount /mnt/RaSCSI
 mount | grep RaSCSI
 ```
 
-The above will umount the HFS disk image, and show the output from 'mount', confirming the image is no longer mounted.
+The above will umount the HFS disk image, and show the output from <code>mount</code>, confirming the image is no longer mounted.
 
 ```
 pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
