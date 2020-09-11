@@ -83,17 +83,185 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-From the rasctl output above, we see new_drive.hda image is now attached to SCSI ID 1. With that complete, you can boot up the target computer that has the RaSCSI attached, and initalize or format the new disk. On a Macintosh you would next open Drive Setup and it should show your new drive in the list as <nowiki><not initialized></nowiki>. 
-[[images/initialize_drive3.png]]
+From the rasctl output above, we see new_drive.hda image is now attached to SCSI ID 1. 
 
-In the warning dialog box, click "Initialize".
+With that complete, you can boot up the target computer that has the RaSCSI attached, and initalize or format the new disk. 
 
-'''Note:''' Be careful to initialize the correct drive!!
+== Initializing a new disk on Classic MacOS ==
 
-[[images/initialize_drive2.png]]
+The following images show this process on a Macintosh running MacOS 8 (I think)
 
-After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
+{|class="wikitable"
+|[[images/initialize_drive3.png]]
+|On a Macintosh running Classic MacOS you would open Apple's Drive Setup.<BR>Once open, you should see your new drive in the list<BR>as <nowiki><not initialized></nowiki>.<BR><BR>'''Note:''' If you have issues initializing the drive, Consider trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe].<BR>They can be more forgiving than Apple's Drive Setup.
 
-[[images/initialize_drive1.png]]
+|-
+|[[images/initialize_drive2.png]]
+|In the warning dialog box, click "Initialize".<BR><BR>'''Note:''' Be careful to initialize the correct drive!
+|-
+|[[images/initialize_drive1.png]]
+|After the drive initialization completes, you should have a drive<BR>called "Untitled" with approximately the same amount of space<BR>as the .HDA you created.
+|}
 
-If you have issues initializing the drive, I'd recommend trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe]. They can be more forgiving than Apple's Drive Setup.
+= Understanding and doing more things with RaSCSI =
+
+This section will cover the following.
+== What else can RaSCSI do? ==
+
+As the RaSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help
+
+```
+pi@raspberrypi:~ $ rascsi --help
+SCSI Target Emulator RaSCSI(*^..^*) version 1.47(Sep 11 2020, 03:44:06)
+Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
+Connect type : STANDARD
+
+Usage: rascsi [-IDn FILE] ...
+
+ n is SCSI identification number(0-7).
+ FILE is disk image file.
+
+Usage: rascsi [-HDn FILE] ...
+
+ n is X68000 SASI HD number(0-15).
+ FILE is disk image file.
+
+ Image type is detected based on file extension.
+  hdf : SASI HD image(XM6 SASI HD image)
+  hds : SCSI HD image(XM6 SCSI HD image)
+  hdn : SCSI HD image(NEC GENUINE)
+  hdi : SCSI HD image(Anex86 HD image)
+  nhd : SCSI HD image(T98Next HD image)
+  hda : SCSI HD image(APPLE GENUINE)
+  mos : SCSI MO image(XM6 SCSI MO image)
+  iso : SCSI CD image(ISO 9660 image)
+```
+== mounting MO images ==
+== mounting CD ISO images ==
+
+= Mounting images on your Raspberry Pi locally =
+
+This section will cover the following.
+== How to detach an image with rasctl ==
+
+
+== How to mount a hard disk image on your raspberry Pi ==
+
+In the following example, we will take a hard drive image that has already been presented to a Macintosh computer, and has some files copied to it. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or thereabouts.
+
+1. The first step is to install the hfsprogs package on your Raspberry Pi. This package contains the required modules to mount HFS formatted disks (and images). Run the following command to install the hfsprogs package.
+
+```
+sudo apt-get install --yes hfsprogs
+```
+You should see something similar to the following.
+```
+pi@raspberrypi:~ $ sudo apt-get install --yes hfsprogs
+Reading package lists... Done
+Building dependency tree
+Reading state information... Done
+The following additional packages will be installed:
+  libssl1.0.2
+The following NEW packages will be installed:
+  hfsprogs libssl1.0.2
+0 upgraded, 2 newly installed, 0 to remove and 11 not upgraded.
+Need to get 0 B/1,011 kB of archives.
+After this operation, 2,767 kB of additional disk space will be used.
+Preconfiguring packages ...
+Selecting previously unselected package libssl1.0.2:armhf.
+(Reading database ... 41077 files and directories currently installed.)
+Preparing to unpack .../libssl1.0.2_1.0.2q-2_armhf.deb ...
+Unpacking libssl1.0.2:armhf (1.0.2q-2) ...
+Selecting previously unselected package hfsprogs.
+Preparing to unpack .../hfsprogs_332.25-11+b1_armhf.deb ...
+Unpacking hfsprogs (332.25-11+b1) ...
+Setting up libssl1.0.2:armhf (1.0.2q-2) ...
+Setting up hfsprogs (332.25-11+b1) ...
+Processing triggers for man-db (2.8.5-2) ...
+Processing triggers for libc-bin (2.28-10+rpi1) ...
+pi@raspberrypi:~ $
+```
+With the hfsprogs package installed, we are ready to proceed.
+
+2. Install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+```
+sudo modprobe -a hfs
+lsmod | grep hfs
+```
+From running the above, you should see the following.
+
+```
+pi@raspberrypi:~ $ sudo modprobe -a hfs
+pi@raspberrypi:~ $ lsmod | grep hfs
+hfs                    65536  0
+```
+
+3. Create a directory to mount the hard disk image to. This can be any directory, and we are using /mnt/RaSCSI as an example.
+
+```
+sudo mkdir /mnt/RaSCSI
+```
+
+'''Note:''' sudo is being used with the above command as /mnt is not writeable by the pi user. You are welcome to create a target directory somewhere the pi user already has permissions, and would not need to prepend sudo to mkdir
+
+
+4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in /home/pi/images, you can simply list the contents of that directory and decide which you want. In this example, we will use one of the images detached in the previous section, /home/pi/images/small_drive.hda.
+
+```
+ls -la /home/pi/images
+```
+
+On the test instillation looks like this.
+
+```
+pi@raspberrypi:~ $ ls -la /home/pi/images
+total 542732
+drwxr-xr-x 2 pi pi      4096 Sep 10 23:51 .
+drwxr-xr-x 7 pi pi      4096 Sep 11 00:45 ..
+-rw-r--r-- 1 pi pi 419430400 Sep 10 23:34 new_drive.hda
+-rw-r--r-- 1 pi pi  52428800 Sep 10 23:49 small_drive.hda
+```
+
+5. Mount the image. The following command will use a loop device to mount the image, treating it like a typical block device (hard drive, usb storage, optical drive, etc). You can do more reading on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
+
+```
+sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
+mount | grep RaSCSI
+ls -la /mnt/RaSCSI
+```
+
+If the mount was successful, you will see the mount information, and get a directory listing of the contents from your hard disk image.
+
+```
+pi@raspberrypi:~ $ sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
+pi@raspberrypi:~ $ mount | grep RaSCSI
+/home/pi/images/small_drive.hda on /mnt/RaSCSI type hfs (rw,relatime,uid=0,gid=0)
+pi@raspberrypi:~ $ ls -la /mnt/RaSCSI
+total 130
+drwxr-xr-x 1 root root     10 Sep 10 23:43  .
+drwxr-xr-x 3 root root   4096 Sep 11 01:00  ..
+-rw-r--r-- 1 root root     31 Oct  1  1993 'ClarisWorks 2.0'
+-rw-r--r-- 1 root root  14336 Jun 26  2019 'Desktop DB'
+-rw-r--r-- 1 root root 113304 Jun 26  2019 'Desktop DF'
+drwxr-xr-x 1 root root      4 Jun 26  2019 'DiskCopy 6.3.3'
+-rw-r--r-- 1 root root      0 Apr 27  1994 'Disk First Aid'
+drwxr-xr-x 1 root root      2 Sep 10 23:43  Downloads
+drwxr-xr-x 1 root root      4 Jun 26  2019 'SCSIProbe 4.3 folder'
+drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
+```
+6. You can now access this disk like any other drive mounted with the HFS filesystem. 
+
+7. Once you are done working on the image, use the following command to unmount the hard disk image.
+
+```
+sudo umount /mnt/RaSCSI
+mount | grep RaSCSI
+```
+
+The above will umount the HFS disk image, and show the output from 'mount', showing that the image is no longer mounted.
+
+```
+pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
+pi@raspberrypi:~ $ mount | grep RaSCSI
+```
+
