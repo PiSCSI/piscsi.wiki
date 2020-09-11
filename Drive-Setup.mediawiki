@@ -105,10 +105,13 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 
 = Understanding and doing more things with RaSCSI =
 
-This section will cover the following.
+The instructions up to this point are great for new users of the RaSCSI software. The following sections dig deeper into things you can do with RaSCSI.
+
 == What else can RaSCSI do? ==
 
-As the RaSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help
+Seriously, who named this section ?  :)
+
+As the RaSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help. The list of supported image types is at the bottom.
 
 ```
 pi@raspberrypi:~ $ rascsi --help
@@ -136,20 +139,61 @@ Usage: rascsi [-HDn FILE] ...
   mos : SCSI MO image(XM6 SCSI MO image)
   iso : SCSI CD image(ISO 9660 image)
 ```
-== mounting MO images ==
-== mounting CD ISO images ==
+
+== mounting MO or CD ISO images ==
+
+This section should give steps on mounting .mos or .iso files with rasctl.
+
+== How to detach an image with rasctl ==
+
+In this section we will review the images currently attached to RaSCSI, and detach one or two.
+
+1. use rasctl -l to get a listing of currently attached images.
+
+```
+pi@raspberrypi:~ $ rasctl -l
+
++----+----+------+-------------------------------------
+| ID | UN | TYPE | DEVICE STATUS
++----+----+------+-------------------------------------
+|  1 |  0 | SCHD | /home/pi/images/new_drive.hda
+|  2 |  0 | SCHD | /home/pi/images/lando.hda
+|  3 |  0 | SCHD | /home/pi/images/griffin.hda
+|  4 |  0 | SCHD | /home/pi/images/is.hda
+|  5 |  0 | SCHD | /home/pi/images/awesome.hda
+|  6 |  0 | SCHD | /home/pi/images/small_drive.hda
++----+----+------+-------------------------------------
+```
+
+We want to detach /home/pi/images/small_drive.hda, which is on SCSI ID6. Use the following commands to detach that new_drive.hda, and run rasctl -l again to show the still mounted images.
+
+```
+rasctl -i 6 -c detach
+rasctl -l
+```
+
+And the output should look like this..
+
+```
+pi@raspberrypi:~ $ rasctl -i 6 -c detach
+pi@raspberrypi:~ $ rasctl -l
+
++----+----+------+-------------------------------------
+| ID | UN | TYPE | DEVICE STATUS
++----+----+------+-------------------------------------
+|  1 |  0 | SCHD | /home/pi/images/new_drive.hda
+|  2 |  0 | SCHD | /home/pi/images/lando.hda
+|  3 |  0 | SCHD | /home/pi/images/griffin.hda
+|  4 |  0 | SCHD | /home/pi/images/is.hda
+|  5 |  0 | SCHD | /home/pi/images/awesome.hda
++----+----+------+-------------------------------------
+```
 
 = Mounting images on your Raspberry Pi locally =
 
-This section will cover the following.
-== How to detach an image with rasctl ==
+In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and has some files copied to it. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
-
-== How to mount a hard disk image on your raspberry Pi ==
-
-In the following example, we will take a hard drive image that has already been presented to a Macintosh computer, and has some files copied to it. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or thereabouts.
-
-1. The first step is to install the hfsprogs package on your Raspberry Pi. This package contains the required modules to mount HFS formatted disks (and images). Run the following command to install the hfsprogs package.
+1. Install the hfsprogs package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the hfsprogs package.
 
 ```
 sudo apt-get install --yes hfsprogs
@@ -205,7 +249,7 @@ sudo mkdir /mnt/RaSCSI
 '''Note:''' sudo is being used with the above command as /mnt is not writeable by the pi user. You are welcome to create a target directory somewhere the pi user already has permissions, and would not need to prepend sudo to mkdir
 
 
-4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in /home/pi/images, you can simply list the contents of that directory and decide which you want. In this example, we will use one of the images detached in the previous section, /home/pi/images/small_drive.hda.
+4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in /home/pi/images, you can simply list the contents of that directory and decide which you want. In this example we will use /home/pi/images/small_drive.hda.
 
 ```
 ls -la /home/pi/images
@@ -222,7 +266,7 @@ drwxr-xr-x 7 pi pi      4096 Sep 11 00:45 ..
 -rw-r--r-- 1 pi pi  52428800 Sep 10 23:49 small_drive.hda
 ```
 
-5. Mount the image. The following command will use a loop device to mount the image, treating it like a typical block device (hard drive, usb storage, optical drive, etc). You can do more reading on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
+5. Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
 
 ```
 sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
@@ -251,17 +295,18 @@ drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
 ```
 6. You can now access this disk like any other drive mounted with the HFS filesystem. 
 
-7. Once you are done working on the image, use the following command to unmount the hard disk image.
+7. Once you are done working on the mounted image, use the following command to unmount the hard disk image.
 
 ```
 sudo umount /mnt/RaSCSI
 mount | grep RaSCSI
 ```
 
-The above will umount the HFS disk image, and show the output from 'mount', showing that the image is no longer mounted.
+The above will umount the HFS disk image, and show the output from 'mount', confirming the image is no longer mounted.
 
 ```
 pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
 pi@raspberrypi:~ $ mount | grep RaSCSI
 ```
 
+From here you can use rasctl to attach the image and present it on the SCSI bus.
