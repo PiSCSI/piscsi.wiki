@@ -59,7 +59,7 @@ No device is installed.
 
 From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
 
-'''Note:''' rasctl only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 for its onboard controller.
+'''Note:''' rasctl -l only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 for its onboard controller.
 
 == Attach new image to unused SCSI ID ==
 
