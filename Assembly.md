@@ -57,3 +57,16 @@ Several people have had a common mistake while assembling their RaSCSI the first
 ![](images/assembly/WIN_20200905_19_14_59_Pro.jpg)
 
 ## Solder connectors
+
+# More pictures.... to be sorted out later
+![](images/assembly/IMG_9510.jpg)
+![](images/assembly/IMG_9514.jpg)
+![](images/assembly/IMG_9517.jpg)
+![](images/assembly/IMG_9521.jpg)
+![](images/assembly/IMG_9512.jpg)
+![](images/assembly/IMG_9515.jpg)
+![](images/assembly/IMG_9519.jpg)
+![](images/assembly/IMG_9522.JPG)
+![](images/assembly/IMG_9513.jpg)
+![](images/assembly/IMG_9516.jpg)
+![](images/assembly/IMG_9520.jpg)
