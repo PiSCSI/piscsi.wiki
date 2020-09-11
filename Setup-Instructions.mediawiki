@@ -129,6 +129,11 @@ pi@raspberrypi:~/RASCSI/src/raspberrypi $
 If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully.
 
 
+== I have the software, what next? ==
+
+With the above steps completed, we move on to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup]. There we will learn about creating and working with disk images.
+
+
 == (Optional) Cross-Compile Instructions ==
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
   sudo apt install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm-linux-gnueabihf
