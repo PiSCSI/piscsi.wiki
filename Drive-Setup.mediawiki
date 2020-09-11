@@ -61,7 +61,7 @@ From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to a
 
 '''Note:''' rasctl -l only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 the onboard SCSI controller.
 
-== Attach new image to unused SCSI ID ==
+== Attach new image to an unused SCSI ID ==
 
 The next two commands will attach the new_drive.hda to SCSI ID 1, then show a list of the currently attached images.
 
@@ -93,14 +93,14 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
-|On a Macintosh running Classic MacOS you would open Apple's Drive Setup.<BR>Once open, you should see your new drive in the list<BR>as <nowiki><not initialized></nowiki>.<BR><BR>'''Note:''' If you have issues initializing the drive, Consider trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe].<BR>They can be more forgiving than Apple's Drive Setup.
+|On a Macintosh running Classic MacOS you would open Apple's Drive Setup.  Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>'''Note:''' If you have issues initializing the drive, Consider trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
 
 |-
 |[[images/initialize_drive2.png]]
 |In the warning dialog box, click "Initialize".<BR><BR>'''Note:''' Be careful to initialize the correct drive!
 |-
 |[[images/initialize_drive1.png]]
-|After the drive initialization completes, you should have a drive<BR>called "Untitled" with approximately the same amount of space<BR>as the .HDA you created.
+|After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
 |}
 
 = Understanding and doing more things with RaSCSI =
