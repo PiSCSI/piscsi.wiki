@@ -20,6 +20,11 @@ The next step is to download the RaSCSI software from GitHub and build it.
 sudo apt-get update && sudo apt-get install --yes git
 ```
 
+RaSCSI uses spdlog for logging purposes. You will need to install this as well using the following command:
+```
+sudo apt-get update && sudo apt-get install --yes libspdlog-dev libspsdlog1
+```
+
 3. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
 <BR><BR><BR>
 4. The next step is to clone the RaSCSI Git repository, build the software, and install it on your Raspberry Pi. Don't skip step 3 as you need to know which model board you have. Enter the following commands in your terminal/ssh session.
