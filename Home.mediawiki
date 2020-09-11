@@ -27,7 +27,7 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI Github]
 |[http://retropc.net/gimons/rascsi/ Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
-|[http://macsd.com/index.php]
+|[http://macsd.com macsd.com]
 |-
 |Code & Documentation
 |English
