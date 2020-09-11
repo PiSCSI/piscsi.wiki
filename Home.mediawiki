@@ -214,16 +214,17 @@ XReyRobert was the first one to check in the RaSCSI source code into Github. It 
 
 ----
 
-As this project still a work in progress... More info to come...
+== Reference ==
 
-Until then, check out the following:
-* [[https://github.com/akuker/RASCSI/blob/master/doc/converter_en.txt]]
-* [[https://github.com/akuker/RASCSI/blob/master/doc/rascsi_en.txt]]
-* [[https://github.com/akuker/RASCSI/blob/master/doc/x68k_en.txt]]
+=== GIMONS documentation ===
+
+[[https://github.com/akuker/RASCSI/blob/master/doc/converter_en.txt]]
+[[https://github.com/akuker/RASCSI/blob/master/doc/rascsi_en.txt]]
+[[https://github.com/akuker/RASCSI/blob/master/doc/x68k_en.txt]]
 
 _The above three documents were automatically translated from Japanese to English by Google Translate, so they need some clean-up_
 
-== Links, links, links, links... ==
+=== Software ===
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
 
@@ -235,7 +236,6 @@ _The above three documents were automatically translated from Japanese to Englis
 too new to use as a reference?)]
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-2.html Inside Macintosh "devices" mirror]
-
 
 Mirror of Apple's original SCSI Manager documentation  
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-119.html OG SCSI Manager]
@@ -255,6 +255,11 @@ PDF versions of the SCSI Manager documentation
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
 
+=== Hardware ===
+
 Microchip SCSI documentation
 * [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm SCSI Sense Codes Described]
 * [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm SCSI terms defined]
+
+
+
