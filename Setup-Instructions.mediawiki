@@ -116,7 +116,7 @@ Sep 10 22:16:02 raspberrypi systemd[1]: Started RaSCSI service.
 1. Create a syslog configuration for RASCSI using the following command:
 
 ```
-sudo bash -c cat <<  EOF > /etc/rsyslog.d/rascsi.conf
+sudo bash -c cat << EOF > /etc/rsyslog.d/rascsi.conf
 if \$programname == 'rascsi' then /var/log/rascsi.log
 & stop
 EOF
