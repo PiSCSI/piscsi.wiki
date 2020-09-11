@@ -1,5 +1,5 @@
 == Raspberry Pi operating system installation ==
-The RaSCSI software has no special software requirements, and should work on any reasonably modern version of Linux. However, development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). The following instructions are written with the assumption you are using Raspberry Pi OS.
+The RaSCSI software some basic software requirements, and should work on any reasonably modern version of Linux. However, development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). The following instructions are written with the assumption you are using Raspberry Pi OS.
 
 To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
 
@@ -15,14 +15,9 @@ The next step is to download the RaSCSI software from GitHub and build it.
 1b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
 <BR><BR><BR>
 
-2. Install the git package. This is used to clone the RaSCSI repository to your system so we can build the software. For more information on git, check [https://en.wikipedia.org/wiki/Git this wikipedia article].
+2. Install the git and libspdlog-dev packages. Git is used to clone the RaSCSI repository to your system so we can build the software. For more information on git, check [https://en.wikipedia.org/wiki/Git this wikipedia article]. spdlog is a logging library which is used by the RaSCSI software. More information on spdlog can be [https://github.com/gabime/spdlog/wiki found here].
 ```
-sudo apt-get update && sudo apt-get install --yes git
-```
-
-RaSCSI uses spdlog for logging purposes. You will need to install this as well using the following command:
-```
-sudo apt-get update && sudo apt-get install --yes libspdlog-dev
+sudo apt-get update && sudo apt-get install --yes git libspdlog-dev
 ```
 
 3. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
