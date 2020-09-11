@@ -165,7 +165,7 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands to detach that new_drive.hda, and run <code>rasctl -l</code> again to show the still mounted images.
+We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>rasctl -l</code> again to show the still mounted images.
 
 ```
 rasctl -i 6 -c detach
@@ -191,7 +191,7 @@ pi@raspberrypi:~ $ rasctl -l
 
 = Mounting images on your Raspberry Pi locally =
 
-In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and has some files copied to it. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
+In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
 1. Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
