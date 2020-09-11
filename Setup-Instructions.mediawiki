@@ -148,7 +148,7 @@ To build for whatever target you're currently on
   make ARCH= CROSS_COMPILE= 
 
 To build for x86_64 linux
-  make ARCH=x86_64 CROSS_COMPILE=x86_64-linux-gnu-cpp
+  make ARCH=x86_64 CROSS_COMPILE=x86_64-linux-gnu-
 
 To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
