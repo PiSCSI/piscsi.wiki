@@ -80,6 +80,9 @@ ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/
 
 '''Note:'''  Specifying the the above does not apply if this is your first time setting up RaSCSI. You'll want to follow the instructions on this page to complete the software setup before working with images. Creating and using images is expanded on under the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document.
 
+'''Note:''' If in the future you make any changes to the rascsi.service file like the above, you will need to run "sudo systemctl daemon-reload" for systemd to read your changes.
+
+
 2. With the rascsi.service file created, you'll need to enable the service, and start the service with the following commands.
 
 ```
@@ -106,8 +109,6 @@ pi@raspberrypi:~/RASCSI/src/raspberrypi $ sudo systemctl status rascsi.service
 
 Sep 10 22:16:02 raspberrypi systemd[1]: Started RaSCSI service.
 ```
-
-'''Note:''' If you make any changes to the rascsi.service file, you will need to run "sudo systemctl daemon-reload" for systemctl read in your changes.
 
 4. You have completed configuring rascsi to start on boot. At the next reboot, the rascsi service will start. You can verify this by using the instructions from step 3.
 
