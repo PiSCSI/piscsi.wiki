@@ -72,7 +72,7 @@ WantedBy=multi-user.target
 EOF'
 ```
 
-If you have one or more specific disks you want the RaSCSI service to attach at startup, expand the ExecStart line to include the ID# and source files. In the following example, /home/pi/images/HARDDISK.hda will be presented as SCSI ID 1, and /home/pi/images/myst.iso presented as SCSI ID 2.
+If you have one or more specific disks you want RaSCSI to present at startup, expand the ExecStart line to include the relevant SCSI ID# and source files. In the following example, /home/pi/images/HARDDISK.hda will be presented as SCSI ID 1, and /home/pi/images/myst.iso presented as SCSI ID 2.
 
 ```
 ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/HARDDISK.hda -ID2 /home/pi/images/myst.iso
