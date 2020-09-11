@@ -4,7 +4,7 @@ Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesy
 
 == Initial setup ==
 
-These instructions assume you store images in /home/pi/images directory. Lets create one, in the event it does not already exist. Run the following commands on your Raspberry Pi.
+These instructions assume you store images in /home/pi/images directory. In the event it does not already exist, lets create it. Run the following commands on your Raspberry Pi to create /home/pi/images
 
 ```
 mkdir /home/pi/images
