@@ -136,7 +136,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Not tested
 |-
 |Macintosh SE, SE FDHD, SE/30
-|Testing underway
+|Yes
 |-
 |Macintosh Classic / Classic II
 |Not tested
@@ -145,9 +145,9 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Not tested
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
-|Testing underway
+|Yes
 |-
-|Macintosh Power Macintosh (variety of models)
+|Power Macintosh (variety of models)
 |Not tested
 |-
 |Test on something not listed?
