@@ -198,7 +198,9 @@ In the following steps, we will take a hard drive image that has already been fo
 ```
 sudo apt-get install --yes hfsprogs
 ```
+
 You should see something similar to the following.
+
 ```
 pi@raspberrypi:~ $ sudo apt-get install --yes hfsprogs
 Reading package lists... Done
@@ -225,14 +227,17 @@ Processing triggers for man-db (2.8.5-2) ...
 Processing triggers for libc-bin (2.28-10+rpi1) ...
 pi@raspberrypi:~ $
 ```
+
 With the hfsprogs package installed, we are ready to proceed.
 
 2. Install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+
 
 ```
 sudo modprobe -a hfs
 lsmod | grep hfs
 ```
+
 From running the above, you should see the following.
 
 ```
@@ -311,4 +316,4 @@ pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
 pi@raspberrypi:~ $ mount | grep RaSCSI
 ```
 
-From here you can use rasctl to attach the image and present it on the SCSI bus.
+8. From here you could use rasctl to re-attach the image and present it on the SCSI bus.
