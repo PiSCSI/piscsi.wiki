@@ -22,7 +22,7 @@ sudo apt-get update && sudo apt-get install --yes git
 
 RaSCSI uses spdlog for logging purposes. You will need to install this as well using the following command:
 ```
-sudo apt-get update && sudo apt-get install --yes libspdlog-dev libspdlog1
+sudo apt-get update && sudo apt-get install --yes libspdlog-dev
 ```
 
 3. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer.
