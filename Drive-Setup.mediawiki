@@ -1,20 +1,38 @@
-= How to add a new (empty) Hard Drive =
+= Drive Setup, or Working with disk images and RaSCSI =
 
-== Create the target directory and empty hard drive image ==
-To start with, your "HDA" file can just be a file full of zeros. This basic walkthrough goes over creating a new file using the Linux dd command on your Pi. The following step uses dd utility. If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 wikipedia article], or read the man page. ''If used incorrectly, dd can corrupt the drive on your Pi''
+Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesystem as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI bus, and how to use them on your target computer.  
 
-First we create an 'images' directory to store images, followed by dd which will create a 400MB file named new_drive.hda
+== Initial setup ==
+
+These instructions assume you store images in /home/pi/images directory. Lets create one, in the event it does not already exist. Run the following commands on your Raspberry Pi.
 
 ```
 mkdir /home/pi/images
+ls -lad /home/pi/images
+```
+
+You should see the following after running the above.
+
+```
+pi@raspberrypi:~ $ mkdir /home/pi/images
+pi@raspberrypi:~ $ ls -lad /home/pi/images
+drwxr-xr-x 2 pi pi 4096 Sep 11 00:05 /home/pi/images
+```
+With that out of the way, the following steps should work properly.
+
+== Create a new (empty) Hard Drive image ==
+To start , your hew hard drive image can be a file full of zeros. This basic walk through goes over creating a new file using the Linux dd utility on your Pi.  If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 wikipedia article], or read the man page.
+
+Run the following commands to create an empty hard drive image named /home/pi/images/new_drive.hda
+
+```
 dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
 ls -la /home/pi/images/new_drive.hda
 ```
 Output from the above commands should look like this...
 
 ```
-pi@raspberrypi:~ $ mkdir /home/pi/images
-ome/pi/images/new_drive.hda bs=4M count=100pi@raspberrypi:~ $ dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
+pi@raspberrypi:~ $ dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
 100+0 records in
 100+0 records out
 419430400 bytes (419 MB, 400 MiB) copied, 39.3795 s, 10.7 MB/s
@@ -26,49 +44,51 @@ In the above example, ''bs'' is the block size, and ''count'' is the number of b
 
 == Check existing SCSI IDs ==
 
-Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use rasctl -l to list the current device statuses including the used SCSI IDs.
+Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use rasctl -l to list the current SCSI IDs being used by RaSCSI.
 
 ```
 rasctl -l
 ```
 
-You should see an output similar to the following.
+For a new installation, you should see an output similar to the following.
 
 ```
 pi@raspberrypi:~ $ rasctl -l
 No device is installed.
 ```
 
-From the output above, we see no images are installed and no SCSI IDs are in use.  We will use ID 0 to attach our newly created 400MB image. When choosing a SCSI ID, remember that SCSI ID 7 is reserved for the Mac.
+From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
 
+'''Note:''' rasctl only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 for its onboard controller.
 
 == Attach new image to unused SCSI ID ==
 
-We will now use rasctl to attach the newly created new_drive.hda to SCSI ID 0.
+The next two commands will attach the new_drive.hda to SCSI ID 1, then show a list of the currently attached images.
 
 ```
-rasctl -i 0 -c attach -t hd -f /home/pi/images/new_drive.hda
+rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
 rasctl -l
 ```
 
-The above will attach /home/pi/images/new_drive.hda as a Hard Drive on SCSI ID 0. We can confirm this by running rasctl -l again.
+And once done, you should see something similar to ...
 
 ```
-pi@raspberrypi:~ $ rasctl -i 0 -c attach -t hd -f /home/pi/images/new_drive.hda
+pi@raspberrypi:~ $ rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
 pi@raspberrypi:~ $ rasctl -l
 
 +----+----+------+-------------------------------------
 | ID | UN | TYPE | DEVICE STATUS
 +----+----+------+-------------------------------------
-|  0 |  0 | SCHD | /home/pi/images/new_drive.hda
+|  1 |  0 | SCHD | /home/pi/images/new_drive.hda
 +----+----+------+-------------------------------------
 ```
 
-From the rasctl output above, we see new_drive.hda image is now attached to SCSI ID 0. With that complete, you can boot up the Mac that has the RaSCSI attached. Open up Drive Setup and it should show your new drive in the list as <nowiki><not initialized></nowiki>. Be careful to initialize the correct drive!!
-
+From the rasctl output above, we see new_drive.hda image is now attached to SCSI ID 1. With that complete, you can boot up the target computer that has the RaSCSI attached, and initalize or format the new disk. On a Macintosh you would next open Drive Setup and it should show your new drive in the list as <nowiki><not initialized></nowiki>. 
 [[images/initialize_drive3.png]]
 
 In the warning dialog box, click "Initialize".
+
+'''Note:''' Be careful to initialize the correct drive!!
 
 [[images/initialize_drive2.png]]
 
