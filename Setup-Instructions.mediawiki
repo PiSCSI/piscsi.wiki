@@ -1,11 +1,11 @@
-== Raspberry Pi operating system installation ==
+= Raspberry Pi operating system installation =
 The RaSCSI software some basic software requirements, and should work on any reasonably modern version of Linux. However, development and testing for this project is done on [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian). The following instructions are written with the assumption you are using Raspberry Pi OS.
 
 To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
 
 '''Note:''' Installing the desktop environment on your Raspberry Pi is not required to run RaSCSI. Consider installing Raspberry Pi OS (32-bit) Lite to save on disk space.
 
-== Clone & build the RaSCSI software ==
+= Clone & build the RaSCSI software =
 The next step is to download the RaSCSI software from GitHub and build it.
 <BR><BR><BR>
 1. Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
@@ -46,7 +46,7 @@ sudo make install CONNECT_TYPE=STANDARD
 <BR>
 5. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
-== Automatically start the RaSCSI software ==
+= Automatically start the RaSCSI software =
 
 '''Note:''' The following instructions only apply until [https://github.com/akuker/RASCSI/pull/32 Pull Request #32] is approved...
 
@@ -112,7 +112,7 @@ Sep 10 22:16:02 raspberrypi systemd[1]: Started RaSCSI service.
 
 4. You have completed configuring rascsi to start on boot. At the next reboot, the rascsi service will start. You can verify this by using the instructions from step 3.
 
-== Reviewing the RaSCSI service logs ==
+= Reviewing the RaSCSI service logs =
 
 Logging for the RaSCSI daemon can be found in /var/log/rascsi.log
 
@@ -130,12 +130,12 @@ pi@raspberrypi:~/RASCSI/src/raspberrypi $
 If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully.
 
 
-== I have the software, what next? ==
+= I have the software, what next? =
 
 With the above steps completed, we move on to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup]. There we will learn about creating and working with disk images.
 
 
-== (Optional) Cross-Compile Instructions ==
+= (Optional) Cross-Compile Instructions =
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
   sudo apt install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm-linux-gnueabihf
 
@@ -148,5 +148,5 @@ To build for x86_64 linux
 To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 
-== Advanced users - bare-metal installation ==
+= Advanced users - bare-metal installation =
 It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. We hope to flush out this method in the future.
