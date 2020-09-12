@@ -29,7 +29,8 @@ Run the following commands to create an empty hard drive image named <code>/home
 dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
 ls -la /home/pi/images/new_drive.hda
 ```
-Output from the above commands should look like this...
+
+Output from the above commands should look like this
 
 ```
 pi@raspberrypi:~ $ dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
