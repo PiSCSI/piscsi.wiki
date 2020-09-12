@@ -148,7 +148,7 @@ This section should give steps on mounting .mos or .iso files with rasctl.
 
 In this section we will review the images currently attached to RaSCSI, and detach one or two.
 
-1. use <code>rasctl -l</code> to get a listing of currently attached images.
+'''1.''' use <code>rasctl -l</code> to get a listing of currently attached images.
 
 ```
 pi@raspberrypi:~ $ rasctl -l
@@ -165,7 +165,7 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>rasctl -l</code> again to show the still mounted images.
+'''2.''' We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>rasctl -l</code> again to show the still mounted images.
 
 ```
 rasctl -i 6 -c detach
@@ -189,11 +189,79 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
+== Presenting SCSI disks when the RaSCSI service starts ==
+
+At this point we can start the RaSCSI service and attach images to it. But if you want RaSCSI to present disks on the SCSI bus when the service starts up, it is easy to configure. The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
+
+On a new installation, the line looks like this..
+
+```
+pi@raspberrypi:~ $ grep ExecStart /etc/systemd/system/rascsi.service
+ExecStart=/usr/local/bin/rascsi
+```
+
+To load disk images on startup, make the following changes.
+
+'''1.''' Determine what image you want to present, and what SCSI IDs you want to use.  In this example we will mount two images.
+
+```
+/home/pi/images/400MB-system-disk.hda will be on SCSI ID 1
+/home/pi/images/this-house-is-a-prison.hda will be on SCSI ID 2
+/home/pi/images/simcity.iso will be on SCSI ID 5
+```
+
+'''2.''' Open <code>/etc/systemd/system/rascsi.service</code> with your favotite editor, making sure to prepend sudo to your command.
+
+```
+sudo vi /etc/systemd/system/rascsi.service
+```
+
+'''3.''' Find the line starting with <code>ExecStart</code>, and comment it out by adding <code>#</code> to the beginning of the line. It should look like this.
+
+```
+#ExecStart=/usr/local/bin/rascsi
+
+```
+
+'''4.''' Below that line, add a new one as follows...
+
+```
+ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 /home/pi/images/this-house-is-a-prison.hda -ID5 /home/pi/images/simcity.iso
+```
+
+'''5.''' Save the file and exit the editor.
+
+'''Note:''' If in the future you make any changes to the rascsi.service file like the above, you will need to run "sudo systemctl daemon-reload" for systemd to read your changes.
+
+
+'''6.''' With that completed, we will instruct systemd to re-read the configuration file, restart the rascsi service, then confirm our intended images are attached.
+
+```
+sudo systemctl daemon-reload
+sudo systemctl restart rascsi.service
+rasctl -l
+```
+
+If everything worked, you should see the following
+```
+pi@raspberrypi:~ $ sudo systemctl daemon-reload
+pi@raspberrypi:~ $ sudo systemctl restart rascsi.service
+pi@raspberrypi:~ $ rasctl -l
+
++----+----+------+-------------------------------------
+| ID | UN | TYPE | DEVICE STATUS
++----+----+------+-------------------------------------
+|  1 |  0 | SCHD | /home/pi/images/400MB-system-disk.hda
+|  2 |  0 | SCHD | /home/pi/images/this-house-is-a-prison.hda
+|  5 |  0 | SCCD | /home/pi/images/3d-atlas.iso(WRITEPROTECT)
++----+----+------+-------------------------------------
+```
+
 = Mounting images on your Raspberry Pi locally =
 
 In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
-1. Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
+'''1.''' Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
 ```
 sudo apt-get install --yes hfsprogs
@@ -228,9 +296,9 @@ Processing triggers for libc-bin (2.28-10+rpi1) ...
 pi@raspberrypi:~ $
 ```
 
-With the hfsprogs package installed, we are ready to proceed.
 
-2. Install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+
+'''2.''' With the hfsprogs package installed, we are to install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
 
 
 ```
@@ -246,7 +314,7 @@ pi@raspberrypi:~ $ lsmod | grep hfs
 hfs                    65536  0
 ```
 
-3. Create a directory to mount the hard disk image to. This can be any directory, and we are using /mnt/RaSCSI as an example.
+'''3.''' Create a directory to mount the hard disk image to. This can be any directory, and we are using /mnt/RaSCSI as an example.
 
 ```
 sudo mkdir /mnt/RaSCSI
@@ -255,7 +323,7 @@ sudo mkdir /mnt/RaSCSI
 '''Note:''' sudo is being used with the above command as <code>/mnt</code> is not writeable by the pi user. You are welcome to create a target directory somewhere the Pi user already has permissions, and would not need to prepend sudo to mkdir
 
 
-4. Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in <code>/home/pi/images</code>, you can simply list the contents of that directory and decide which you want. In this example we will use <code>/home/pi/images/small_drive.hda</code>.
+'''4.''' Find the hard disk image you want to mount on the Raspberry Pi. Assuming your disk images are in <code>/home/pi/images</code>, you can simply list the contents of that directory and decide which you want. In this example we will use <code>/home/pi/images/small_drive.hda</code>.
 
 ```
 ls -la /home/pi/images
@@ -272,7 +340,7 @@ drwxr-xr-x 7 pi pi      4096 Sep 11 00:45 ..
 -rw-r--r-- 1 pi pi  52428800 Sep 10 23:49 small_drive.hda
 ```
 
-5. Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
+'''5.''' Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
 
 ```
 sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
@@ -300,9 +368,9 @@ drwxr-xr-x 1 root root      4 Jun 26  2019 'SCSIProbe 4.3 folder'
 drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
 ```
 
-6. You can now access this disk like any other drive mounted with the HFS filesystem. 
+'''6.''' You can now access this disk like any other drive mounted with the HFS filesystem. 
 
-7. Once you are done working on the mounted image, use the following command to unmount the hard disk image.
+'''7.''' Once you are done working on the mounted image, use the following command to unmount the hard disk image.
 
 ```
 sudo umount /mnt/RaSCSI
@@ -316,4 +384,4 @@ pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
 pi@raspberrypi:~ $ mount | grep RaSCSI
 ```
 
-8. From here you could use rasctl to re-attach the image and present it on the SCSI bus.
+'''8.''' From here you could use rasctl to re-attach the image and present it on the SCSI bus.
