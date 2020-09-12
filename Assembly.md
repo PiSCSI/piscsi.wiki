@@ -12,12 +12,17 @@
 | 1 |  <img src="./images/assembly/50-pin.png" width="50"/> | 50-pin male box header  | [LCSC](https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html) |
 | 1 |  <img src="./images/assembly/40-pin.png" width="50"/> | 40-pin female header  | [LCSC](https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html) |
 | 1 |  <img src="./images/assembly/microusb.jpg" width="50"/> | Micro USB connector  | [LCSC](https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html) |
+
 # Caution
 Several people have had a common mistake while assembling their RaSCSI the first time. Please make a special note of the orientation of IC1 and IC2 vs IC3 and IC4 (the transceivers). Don't assume that they are all oriented the same way. Check that the dot on the chip (indicating pin 1) matches the circle on the board.
 
 ![](images/assembly/rotated_transceivers.png)
 
 ![](images/assembly/rascsi_exploded.png)
+
+## Optional Components
+
+M2.5 standoffs between Pi board and RaSCSI | [Amazon](https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/)
 
 # Assembly options
 ![](images/assembly/Assembly_Options.png)
