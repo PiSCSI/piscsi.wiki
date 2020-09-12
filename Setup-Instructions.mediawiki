@@ -5,6 +5,8 @@ To get going, if you haven't already, follow the official [https://www.raspberry
 
 '''Note:''' Installing the desktop environment on your Raspberry Pi is not required to run RaSCSI. Consider installing Raspberry Pi OS (32-bit) Lite to save on disk space.
 
+In the spirit of not running unnecessary cables, if you need to setup a WiFi conection on your Raspberry Pi, follow [https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md these steps]
+
 = Clone & build the RaSCSI software =
 The next step is to download the RaSCSI software from GitHub and build it.
 <BR><BR><BR>
@@ -13,8 +15,6 @@ The next step is to download the RaSCSI software from GitHub and build it.
 1a. If you've installed Raspberry Pi OS with the desktop, open a terminal window.
 
 1b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
-
-1c. If you need to setup a WiFi conection follow [https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md these steps]
 
 <BR><BR><BR>
 
