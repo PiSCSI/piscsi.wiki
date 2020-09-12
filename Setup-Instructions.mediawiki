@@ -46,6 +46,14 @@ cd ~/RASCSI/src/raspberrypi
 make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
+
+Lastly for both configure systemd to enable logging and stat rasci at boot 
+
+```
+sudo systemctl restart rsyslog
+sudo systemctl enable rascsi # optional - start rascsi at boot
+sudo systemctl start rascsi
+```
 <BR>
 5. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
