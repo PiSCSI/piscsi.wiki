@@ -9,23 +9,21 @@ In the spirit of not running unnecessary cables, if you need to setup a WiFi con
 
 = Clone & build the RaSCSI software =
 The next step is to download the RaSCSI software from GitHub and build it.
-<BR><BR><BR>
-1. Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
 
-1a. If you've installed Raspberry Pi OS with the desktop, open a terminal window.
+'''1.''' Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
 
-1b. If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
+'''1a.''' If you've installed Raspberry Pi OS with the desktop, open a terminal window.
 
-<BR><BR><BR>
+'''1b.''' If you've installed Raspberry Pi OS Lite, ssh into your Raspberry Pi.
 
-2. Install the git and libspdlog-dev packages. Git is used to clone the RaSCSI repository to your system so we can build the software. For more information on git, check [https://en.wikipedia.org/wiki/Git this wikipedia article]. spdlog is a logging library which is used by the RaSCSI software. More information on spdlog can be [https://github.com/gabime/spdlog/wiki found here].
+'''2.''' Install the git and libspdlog-dev packages. Git is used to clone the RaSCSI repository to your system so we can build the software. For more information on git, check [https://en.wikipedia.org/wiki/Git this wikipedia article]. spdlog is a logging library which is used by the RaSCSI software. More information on spdlog can be [https://github.com/gabime/spdlog/wiki found here].
 ```
 sudo apt-get update && sudo apt-get install --yes git libspdlog-dev
 ```
 
-3. Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards.
-<BR><BR><BR>
-4. The next step is to clone the RaSCSI Git repository, build the software, and install it on your Raspberry Pi. Don't skip step 3 as you need to know which model board you have. Enter the following commands in your terminal/ssh session.
+'''3.''' Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards.
+
+'''4.''' The next step is to clone the RaSCSI Git repository, build the software, and install it on your Raspberry Pi. Don't skip step 3 as you need to know which model board you have. Enter the following commands in your terminal/ssh session.
 
 If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
 
@@ -47,15 +45,14 @@ make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
 
-Lastly for both configure systemd to enable logging and stat rasci at boot 
+'''5.''' The last step is to restart the rsyslog daemon (which enables logging), configure systemd to start RaSCSI at boot, and start the RaSCSI service.
 
 ```
 sudo systemctl restart rsyslog
 sudo systemctl enable rascsi # optional - start rascsi at boot
 sudo systemctl start rascsi
 ```
-<BR>
-5. If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
+'''6.''' If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
 = Reviewing the RaSCSI service logs =
 
