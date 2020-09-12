@@ -54,7 +54,7 @@ For a new installation, you should see an output similar to the following.
 
 ```
 pi@raspberrypi:~ $ rasctl -l
-No device is installed.
+No images currently attached.
 ```
 
 From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
