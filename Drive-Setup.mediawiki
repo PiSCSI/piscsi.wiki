@@ -299,7 +299,7 @@ pi@raspberrypi:~ $
 
 
 
-'''2.''' With the hfsprogs package installed, we are to install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+'''2.''' With the hfsprogs package installed, next is to install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
 
 
 ```
