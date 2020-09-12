@@ -66,6 +66,7 @@ Several people have had a common mistake while assembling their RaSCSI the first
 ![](images/assembly/IMG_9512.jpg)
 ![](images/assembly/IMG_9515.jpg)
 ![](images/assembly/IMG_9519.jpg)
+**NOTE**: the image below (IMG_9522) the 50 pin female header is show backwards:
 ![](images/assembly/IMG_9522.JPG)
 ![](images/assembly/IMG_9513.jpg)
 ![](images/assembly/IMG_9516.jpg)
