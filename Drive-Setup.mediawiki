@@ -262,6 +262,8 @@ pi@raspberrypi:~ $ rasctl -l
 
 In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
+'''Note!''' Make sure the image you're about to mount is NOT attached with RaSCSI. You may be able to mount a currently attached disk image, but chances are high the filesystem will be damaged, leading to data loss. Use the <code>rasctl</code> commands covered earlier to confirm the image is not attached.
+
 '''1.''' Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
 ```
