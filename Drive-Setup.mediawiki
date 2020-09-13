@@ -261,7 +261,11 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-= Mounting images on your Raspberry Pi locally =
+= I have the hardware and software, what next? =
+
+If you've made it this far, you're awesome!!  The next part is how to make mounting/unmounting images easier. A web interface for RaSCSI has been developed to help in this area. Proceed to the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page. There we will learn about setting up the RaSCSI management web page, and how to use it.
+
+= Mounting images on your Raspberry Pi locally (advanced) =
 
 In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
 
