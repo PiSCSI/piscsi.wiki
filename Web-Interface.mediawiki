@@ -63,10 +63,24 @@ upload_max_filesize = 1200M
 
 The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document. If you haven't done so already, follow the instructions in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document before proceeding.
 
-For Apache to have permissions to read and write to /home/pi/images, we will adjust the permission using <code>chmod</code> Run the following command to make that change.
+For Apache to have permissions to read and write to /home/pi/images, we will adjust permissions on <code>/home/pi/images</code> and add the <code>www-data</code> account to the <code>pi</code> group. Run the following command to make these changes.
 
 ```
-chmod -R 756 /home/pi/images
+chmod -R 775 /home/pi/images
+groups www-data
+sudo usermod -a -G pi www-data
+groups www-data
+```
+
+After running the above, you should see...
+
+```
+pi@raspberrypi:~ $ chmod -R 775 images
+pi@raspberrypi:~ $ groups www-data
+www-data : www-data
+pi@raspberrypi:~ $ sudo usermod -a -G pi www-data
+pi@raspberrypi:~ $ groups www-data
+www-data : www-data pi
 ```
 
 '''9.''' The web interface is now ready to use.
