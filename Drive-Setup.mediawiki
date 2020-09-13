@@ -94,7 +94,7 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
-|On a Macintosh running Classic MacOS you would open Apple's Drive Setup.  Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>'''Note:''' If you have issues initializing the drive, Consider trying [https://www.macintoshrepository.org/1239-lido-7-5-6 Lido] or [https://www.macintoshrepository.org/2125-scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
+|On a Macintosh running Classic MacOS you would open Apple's Drive Setup.  Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>'''Note:''' If you have issues initializing the drive, Consider trying [https://macintoshgarden.org/apps/lido-756 Lido] or [https://macintoshgarden.org/apps/scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
 
 |-
 |[[images/initialize_drive2.png]]
