@@ -1,75 +1,114 @@
-<table>
-<tr><td>
-Currently, there is no user authentication for the RaSCSI web interface!! Do NOT use this on a public network. Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
-</td>
-</tr>
-</table>
+= Security Notice! =
 
-=Setup RaSCSI Web Interface=
-You should install the RaSCSI service before setting up the web interface. The instructions are available here: [[Setup-Instructions]].
+As of 2020-09-10, there is no user authentication for the RaSCSI web interface! Do NOT use this on a public network.<BR>Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
 
-==Install Web Server & PHP==
-* Make sure you have apache and php installed using the following command:
-  sudo apt install apache2 php libapache2-mod-php -y
+__TOC__
 
-==Update Sudoers File==
-* Enter the following command to edit your sudoers file:
-  sudo visudo
-* Add the following lines to your sudoers file:
-  # Allow the web server to restart the rascsi service
-  www-data ALL=NOPASSWD: /bin/systemctl restart rascsi.service
-  www-data ALL=NOPASSWD: /bin/systemctl stop rascsi.service
-  # Allow the web server to reboot the raspberry pi
-  www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
 
-==Install the Web Page==
-* If you haven't already, clone the RaSCSI git repository
-  cd ~
-  git clone https://github.com/akuker/RASCSI.git
-* Copy the contents of the php source directory to /var/www/html
-  sudo cp ~/RASCSI/src/php/* /var/www/html
+= Setup RaSCSI Web Interface =
 
-==Update php to support large file uploads==
-PHP by default has a very low limit on the size of files that can be uploaded. If you're uploading .ISO files, this can be a problem.
+These instructions assume you've worked through the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] and [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] articles. If you have not done so already, start [https://github.com/akuker/RASCSI/wiki/Setup-Instructions here], as there are dependencies in this article that rely on those instructions being completed already.
 
-Open a shell on your Raspberry Pi and use the following command to edit your php.ini file. Note that your version of php could be different, so the path could be slightly different.
+The RaSCSI web interface is written in PHP and served up with the Apache HTTP Server. Information on PHP can be found [https://en.wikipedia.org/wiki/PHP here], while information on the Apache HTTP Server can be found [https://en.wikipedia.org/wiki/Apache_HTTP_Server here].
 
-  sudo nano /etc/php/7.3/apache2/php.ini
+'''1.''' To install Apache and PHP, run the following commands
+```
+sudo apt install apache2 php libapache2-mod-php -y
+```
 
-Go to the File Uploads section and ensure that the following two settings are set:
+'''2.''' With Apache and PHP installed, next is to update the sudoers list. This gives Apache the needed permissions to manage the RaSCSI service and reboot the Rasbperry Pi. Enter the following command to edit your sudoers file
 
-  file_uploads = On
-  upload_max_filesize = 1200M
+```
+sudo visudo
+```
 
-==Setup the Images Directory==
-The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. Use the following commands to create the directory and set the permissions so that the <code>www-data</code> user can read/write the files.
-  cd ~
-  mkdir -p /home/pi/images
-  sudo chown -R www-data:www-data /home/pi/images/
+'''3.''' Add the following lines to the bottom of the sudoers file
 
-You should upload all of your drive images to the <code>/home/pi/images</code> directory.
+```
+# Allow the web server to restart the rascsi service
+www-data ALL=NOPASSWD: /bin/systemctl restart rascsi.service
+www-data ALL=NOPASSWD: /bin/systemctl stop rascsi.service
+# Allow the web server to reboot the raspberry pi
+www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
+```
 
-=Using the Web Control Interface=
-Using the web interface is pretty straight forward.
+'''4.''' Once done, save your changes and exit.
 
-First, determine the IP address of the Raspberry Pi using the ifconfig command (or <code>ip addr show</code> if ifconfig is not installed). In this example, the IPv4 IP address of the Pi is 192.168.1.200
-  pi@rascsi:~ $ ifconfig
-  eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
-          inet 192.168.1.200  netmask 255.255.255.0  broadcast 192.168.68.255
-          inet6 fe80::7aa0:9d8:23dc:3791  prefixlen 64  scopeid 0x20<link>
-          ether dc:a6:32:1c:4e:69  txqueuelen 1000  (Ethernet)
-          RX packets 1214068  bytes 1732176079 (1.6 GiB)
-  ...
+'''5.''' Copy the web interface contents to the default Apache web site directory.
 
-In a web browser, type in the IP address that you just found, followed by 'rascsi.html'
+```
+sudo cp ~/RASCSI/src/php/* /var/www/html
+```
+
+'''6.''' By default the upload file size limit in PHP is very low. This is good for security, but poses a problem if you are uploading large files like CD ISOs or hard drive images of multiple megabytes in the RaSCSI web interface. This next change bumps the limit so you don't run into errors uploading larger files to use with RaSCSI.
+
+'''Note:''' As of 2020-09-10 these instructions are written assuming we're using PHP version 7.3. As this article simply installs the current release of PHP, if the currently released version of PHP changes, please update this document. 
+
+Open /etc/php/7.3/apache2/php.ini in your favorite editor. In this example we are using nano.
+
+```
+sudo nano /etc/php/7.3/apache2/php.ini
+```
+
+Search for and change the value of upload_max_filesize from the default value of 2M (2 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>upload_max_filesize = 1200M</code>. When done the changes should look like this.
+
+```
+#upload_max_filesize = 2M
+upload_max_filesize = 1200M
+```
+
+'''7.''' Once done, save your changes and exit the editor.
+
+'''8.''' Adjust permissions on the Images Directory
+
+The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document. If you haven't done so already, follow the instructions in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document before proceeding.
+
+For Apache to have permissions to read and write to /home/pi/images, we will adjust the permission using <code>chmod</code> Run the following command to make that change.
+
+```
+chmod -R 756 /home/pi/images
+```
+
+'''9.''' The web interface is now ready to use.
+
+= Using the Web Control Interface =
+
+Using the web interface is pretty straight forward. The next steps help you find the IP address of your Raspberry Pi, and provide some screenshots on what it should look like.
+
+'''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different if you're using a wired or wireless network connection, or depending on your Raspberry Pi model. In this example we are using a Rasberry Pi Zero W, so it has a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are look for the <code>inet</code> value.
+
+```
+pi@raspberrypi:~/images $ ip addr show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host
+       valid_lft forever preferred_lft forever
+2: usb0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc pfifo_fast state DOWN group default qlen 1000
+    link/ether ae:96:5a:b9:16:8b brd ff:ff:ff:ff:ff:ff
+3: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP group default qlen 1000
+    link/ether b8:27:eb:f2:16:61 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.1.200/24 brd 192.168.1.255 scope global dynamic noprefixroute wlan0
+       valid_lft 4625sec preferred_lft 3468sec
+    inet6 fe80::dc21:27d8:58c8:4521/64 scope link
+       valid_lft forever preferred_lft forever
+```
+
+In our example, the IPv4 IP address of the Pi is 192.168.1.200
+
+'''2.''' In a web browser, use the IP address you just found like this <code>http://<YOUR IP>/rascsi.html</code>. In our example above, the IP is 192.168.1.200, so we would enter <code>http://192.168.1.200/rascsi.html</code> into our web browser.
 
 [[images/rascsi_address.png | height = 100px]]
 
-From here, you can do things like insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images. It should look similar to the following screenshot:
+'''3.''' You've arrived!  From here, you can insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images. It should look similar to the following screenshot:
 
 [[images/rascsi_ui_example.png| height = 600px]]
 
-=Using directly from your Macintosh=
+= Using the web interface directly from your Macintosh =
+
+If your computer has a network connection, and can communicate with your Raspberry Pi, you can manage RaSCSI from that computer. 
+
 The functionality of the web interface has been tested with the following "vintage" web browsers. The formatting doesn't look as good as a modern browser, but its still fully usable!
 * Netscape 3.x
 * Netscape 4.8.x
