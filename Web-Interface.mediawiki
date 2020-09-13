@@ -75,7 +75,7 @@ chmod -R 756 /home/pi/images
 
 Using the web interface is pretty straight forward. The next steps help you find the IP address of your Raspberry Pi, and provide some screenshots on what it should look like.
 
-'''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different if you're using a wired or wireless network connection, or depending on your Raspberry Pi model. In this example we are using a Rasberry Pi Zero W, so it has a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are look for the <code>inet</code> value.
+'''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different depending on your Raspberry Pi model, and if you're using a wired or wireless network connection. In this example we are using a Rasberry Pi Zero W, with a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are looking for the <code>inet</code> value.
 
 ```
 pi@raspberrypi:~/images $ ip addr show
