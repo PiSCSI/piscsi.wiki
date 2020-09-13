@@ -99,15 +99,19 @@ In our example, the IPv4 IP address of the Pi is 192.168.1.200
 
 '''2.''' In a web browser, use the IP address you just found like this <code>http://<YOUR IP>/rascsi.html</code>. In our example above, the IP is 192.168.1.200, so we would enter <code>http://192.168.1.200/rascsi.html</code> into our web browser.
 
-[[images/rascsi_address.png | height = 100px]]
+{|
+|[[images/rascsi_address.png | height = 100px]]
+|}
 
 '''3.''' You've arrived!  From here, you can insert/eject CD-ROM images, upload new disk images to the Raspberry Pi, or create new blank hard disk images. It should look similar to the following screenshot:
 
-[[images/rascsi_ui_example.png| height = 600px]]
+{|
+|[[images/rascsi_ui_example.png| height = 600px]]
+|}
 
-= Using the web interface directly from your Macintosh =
+= Using the web interface directly from your Mac =
 
-If your computer has a network connection, and can communicate with your Raspberry Pi, you can manage RaSCSI from that computer. 
+If your Mac has a network connection, and can communicate with your Raspberry Pi, you can manage RaSCSI from that computer.
 
 The functionality of the web interface has been tested with the following "vintage" web browsers. The formatting doesn't look as good as a modern browser, but its still fully usable!
 * Netscape 3.x
