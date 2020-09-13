@@ -192,7 +192,9 @@ pi@raspberrypi:~ $ rasctl -l
 
 == Presenting SCSI disks when the RaSCSI service starts ==
 
-At this point we can start the RaSCSI service and attach images to it. But if you want RaSCSI to present disks on the SCSI bus when the service starts up, it is easy to configure. The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
+At this point we can start the RaSCSI service and attach images to it. If you want RaSCSI to present disks on the SCSI bus when the service starts up, follow the next few steps. 
+
+The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
 
 On a new installation, the line looks like this..
 
@@ -244,6 +246,7 @@ rasctl -l
 ```
 
 If everything worked, you should see the following
+
 ```
 pi@raspberrypi:~ $ sudo systemctl daemon-reload
 pi@raspberrypi:~ $ sudo systemctl restart rascsi.service
@@ -301,7 +304,7 @@ pi@raspberrypi:~ $
 
 
 
-'''2.''' With the hfsprogs package installed, next is to install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+'''2.''' With the hfsprogs package installed, next we install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
 
 
 ```
@@ -317,7 +320,7 @@ pi@raspberrypi:~ $ lsmod | grep hfs
 hfs                    65536  0
 ```
 
-'''3.''' Create a directory to mount the hard disk image to. This can be any directory, and we are using /mnt/RaSCSI as an example.
+'''3.''' Create a directory to mount the hard disk image to. This can be any directory. We are using /mnt/RaSCSI in this example.
 
 ```
 sudo mkdir /mnt/RaSCSI
