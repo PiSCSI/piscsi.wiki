@@ -1,8 +1,8 @@
 = Congratulations on your purchase! =
 
-If you are reading this page, it is most likely because you have purchased the RaSCSI kit, or ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. If you have not yet purchased the RaSCSI board, information on doing so can be found on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
+If you are reading this page, it is most likely because you have purchased the RaSCSI kit. Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI board.
 
-These instructions dig into some technical details on assembling your new RaSCSI board.
+If you have not yet purchased the RaSCSI board, you can pick up your very own RaSCSI board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
 
 __TOC__
 
@@ -11,13 +11,13 @@ __TOC__
 If you're building from a kit, or purchased your own parts, confirm you have the following components before assembly. 
 
 {|
-|Quantity
-|Image
-|Description
-|Link
+|'''Quantity'''
+|'''Image'''
+|'''Description'''
+|'''Link'''
 |-
 |1 of each
-|[[images/assembly/rascsi_main_board.png | width = 200px]]
+|[[images/assembly/rascsi_main_board.png | width = 200px]] 
 [[images/assembly/rascsi_daisy_chain.png | width = 200px]]
 |RaSCSI Main Board with Resistors & LEDs pre-installed,<BR>and RaSCSI daisy chain expansion board
 |[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]
@@ -65,7 +65,7 @@ If you're building from a kit, or purchased your own parts, confirm you have the
 
 == Optional Components ==
 
-Mounting holes in the RaSCSI board have been placed to attach the RaSCSI securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the RaspberryPi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
+Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the RaspberryPi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
 == Orientation options ==
 
