@@ -16,57 +16,69 @@ If you're building from a kit, or purchased your own parts, confirm you have the
 |Description
 |Link
 |-
-|1
-|[[images/assembly/rascsi_main_board.png | width = 250px]]
-|RaSCSI Main Board with Resistors & LEDs pre-installed
-|
-|-
-|1
-|[[images/assembly/rascsi_daisy_chain.png | width = 250px]]
-|RaSCSI daisy chain expansion board 
-|
+|1 of each
+|[[images/assembly/rascsi_main_board.png | width = 200px]]
+[[images/assembly/rascsi_daisy_chain.png | width = 200px]]
+|RaSCSI Main Board with Resistors & LEDs pre-installed,<BR>and RaSCSI daisy chain expansion board
+|[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]
 |-
 |2
-|[[images/assembly/db25_connector.jpg | width = 250px]]
+|[[images/assembly/db25_connector.jpg | width = 200px]]
 |DB-25 Connector
 |[https://lcsc.com/product-detail/D-Sub-Connectors_CONNFLY-Elec-DS1037-25FNAKT74-0CC_C77838.html LCSC]
 |-
 |4
-|[[images/assembly/SN74LS641.jpg | width = 250px]]
+|[[images/assembly/SN74LS641.jpg | width = 200px]]
 |SN74LS641-1 transceivers
 |[https://www.ti.com/store/ti/en/p/product/?p=SN74LS641-1DW Texas Instruments]
 |-
 |1
-|[[images/assembly/switches.png | width = 250px]]
+|[[images/assembly/switches.png | width = 200px]]
 |Surface mount switches
 |[https://lcsc.com/product-detail/DIP-Switches_Dongguan-Guangzhu-Industrial-DSHP02TSGET_C40735.html LCSC]
 |-
 |2
-|[[images/assembly/male-header-pins-40-pins-500x500.jpg | width = 250px]]
+|[[images/assembly/male-header-pins-40-pins-500x500.jpg | width = 200px]]
 |Breakaway pin headers
 |[https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-2-54mm-1x40P_C2337.html LCSC]
 |-
 |1
-|[[images/assembly/50_pin_long.jpg | width = 250px]]
+|[[images/assembly/50_pin_long.jpg | width = 200px]]
 |50-pin female header with extra long pins
 |[https://www.aliexpress.com/item/32994167835.html?spm=a2g0s.9042311.0.0.48d64c4drthCXv Aliexpress]
 |-
 |1
-|[[images/assembly/50-pin.png | width = 250px]]
+|[[images/assembly/50-pin.png | width = 200px]]
 |50-pin male box header
 |[https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html LCSC]
 |-
 |1
-|[[images/assembly/40-pin.png | width = 250px]]
+|[[images/assembly/40-pin.png | width = 200px]]
 |40-pin female header
 |[https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html LCSC]
 |-
 |1
-|[[images/assembly/microusb.jpg | width = 250px]]
+|[[images/assembly/microusb.jpg | width = 200px]]
 |Micro USB connector
 |[https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html LCSC]
 |}
 
+== Optional Components ==
+
+Mounting holes in the RaSCSI board have been placed to attach the RaSCSI securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the RaspberryPi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
+
+== Orientation options ==
+
+{|
+|The RaSCSI has been designed to work with multiple Raspberry Pi models.<BR>With that, you have two options on how to attached the RaSCSI pHAT<BR>to the Raspberry Pi. This image shows these two options, one with the<BR>RaSCSI mounted above and the other showing the RaSCSI mounting below. 
+|[[images/assembly/Assembly_Options.png]]
+|}
+
+
+
+
+
+[[images/assembly/RaSCSI_Options.png | width = 200px]]
 
 
 
@@ -77,63 +89,55 @@ Several people have had a common mistake while assembling their RaSCSI the first
 [[images/assembly/rotated_transceivers.png]]
 [[images/assembly/rascsi_exploded.png]]
 
-== Optional Components ==
-
-M2.5 standoffs between Pi board and RaSCSI | [Amazon](https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/)
-
-== Orientation options ==
-
-[[images/assembly/Assembly_Options.png | width = 250px]]
-[[images/assembly/RaSCSI_Options.png | width = 250px]]
 
 = Assembly Instructions =
 
 == Install Transceivers ==
 
-[[images/assembly/WIN_20200905_18_36_37_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_37_32_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_37_56_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_39_11_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_39_51_Pro.jpg | width = 250px]]
+[[images/assembly/WIN_20200905_18_36_37_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_37_32_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_37_56_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_39_11_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_39_51_Pro.jpg | width = 200px]]
 
 == Fix Solder Bridges ==
 
-[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_43_07_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_43_59_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_44_40_Pro.jpg | width = 250px]]
+[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_43_07_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_43_59_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_44_40_Pro.jpg | width = 200px]]
 
 == Install Terminator Power Switch ==
 
-[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_56_09_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_18_58_19_Pro.jpg | width = 250px]]
+[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_56_09_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_18_58_19_Pro.jpg | width = 200px]]
 
 == Install USB Port ==
 
-[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 250px]]
-[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 250px]]
+[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 200px]]
+[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 200px]]
 
 == Solder connectors ==
 
 '''Note!''' Below are more pictures to be sorted out later
 
 
-[[images/assembly/IMG_9510.jpg | width = 250px]]
-[[images/assembly/IMG_9514.jpg | width = 250px]]
-[[images/assembly/IMG_9517.jpg | width = 250px]]
-[[images/assembly/IMG_9521.jpg | width = 250px]]
-[[images/assembly/IMG_9512.jpg | width = 250px]]
-[[images/assembly/IMG_9515.jpg | width = 250px]]
-[[images/assembly/IMG_9519.jpg | width = 250px]]
+[[images/assembly/IMG_9510.jpg | width = 200px]]
+[[images/assembly/IMG_9514.jpg | width = 200px]]
+[[images/assembly/IMG_9517.jpg | width = 200px]]
+[[images/assembly/IMG_9521.jpg | width = 200px]]
+[[images/assembly/IMG_9512.jpg | width = 200px]]
+[[images/assembly/IMG_9515.jpg | width = 200px]]
+[[images/assembly/IMG_9519.jpg | width = 200px]]
 
 
 '''Note!''' The image below the 50 pin female header is show backwards:
 
 
-[[images/assembly/IMG_9522.JPG | width = 250px]]
-[[images/assembly/IMG_9513.jpg | width = 250px]]
-[[images/assembly/IMG_9516.jpg | width = 250px]]
-[[images/assembly/IMG_9520.jpg | width = 250px]]
+[[images/assembly/IMG_9522.JPG | width = 200px]]
+[[images/assembly/IMG_9513.jpg | width = 200px]]
+[[images/assembly/IMG_9516.jpg | width = 200px]]
+[[images/assembly/IMG_9520.jpg | width = 200px]]
