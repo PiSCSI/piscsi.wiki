@@ -181,7 +181,6 @@ With the first transceiver attached, do it three more times.  But please ''pleas
 |Clean the pads for S1 making sure there is no debris.<BR><BR>
 Apply flux as you did when installing the transceivers. <BR>
 In this image, the flux is barely visible, almost like it's not there.<BR>
-When you assemble your board, don't use invisible flux.
 |[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 500px]]
 |-
 |Locate the switch on the pads. and solder it in place.
