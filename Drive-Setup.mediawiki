@@ -94,21 +94,15 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
-|On a Macintosh running Classic MacOS you would open<BR>
-Apple's Drive Setup. Once open, you should see your<BR>
-new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
-'''Note:''' If you have issues initializing the drive,<BR>
-Consider trying [https://macintoshgarden.org/apps/lido-756 Lido] or [https://macintoshgarden.org/apps/scsiprobe SCSI Probe].<BR><BR>
-They can be more forgiving than Apple's Drive Setup.
+|On a Macintosh running Classic MacOS you would open Apple's Drive Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
+'''Note:''' If you have issues initializing the drive, Consider trying [https://macintoshgarden.org/apps/lido-756 Lido] or [https://macintoshgarden.org/apps/scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
 
 |-
 |[[images/initialize_drive2.png]]
 |In the warning dialog box, click "Initialize".<BR><BR>'''Note:''' Be careful to initialize the correct drive!
 |-
 |[[images/initialize_drive1.png]]
-|After the drive initialization completes, you should<BR>
-have a drive called<BR>"Untitled" with approximately<BR>
-the same amount of space as the .HDA you created.
+|After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
 |}
 
 = Understanding and doing more things with RaSCSI =
