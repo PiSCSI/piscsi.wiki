@@ -77,38 +77,51 @@ Mounting holes have been placed in the RaSCSI board to attach it securely to any
 = Orientation options =
 
 {|
-|The RaSCSI has been designed to work with multiple<BR>
-Raspberry Pi models. With that, you have two options<BR>
-on how to attached the RaSCSI pHAT to the Raspberry Pi.<BR>
-This image shows these two options, one with the RaSCSI<BR>
-mounted above and the other showing the RaSCSI mounting<BR>
-below.<BR><BR><BR>
+|<PRE>
 
-Deciding how you want to orient your Raspberry Pi to the<BR>
-RaSCSI impacts which way you install the 50-pin female<BR>
-header with extra long pins''' listed in under Kit contents.
+The RaSCSI has been designed to work with multiple
+Raspberry Pi models. With that, you have two options on how to
+attach the RaSCSI pHAT to the Raspberry Pi. 
+
+This image shows these two options, one with the RaSCSI mounted
+above and the other showing the RaSCSI mounting below.
+
+Deciding how you want to orient your Raspberry Pi to the RaSCSI
+impacts which way you install the 50-pin female header listed
+under Kit contents.
+
+</PRE>
 |[[images/assembly/Assembly_Options.png]]
 |}
 
 = Board layout and connections =
 
 {|
-|Before assembling, you should get<BR>
-familiar with the circuit board.<BR>
-The following image shows some<BR>
-important connection points on the board. 
+|<PRE>
+
+Before assembling, you should get familiar with the circuit
+board. This image shows some important connection points
+on the RaSCSI board.
+
+</PRE>
 |[[images/assembly/RaSCSI_Options.png]]
 |}
 
 = Assembly Instructions =
 
 {|
-|This image shows all of the components we will attach to the main PCB.<BR>
-<BR>
-A good workflow when assembling electronics is to attach the smallest<BR>
-components first and finish up with the largest components.<BR>
-<BR>
+|<PRE>
+
+This image shows all of the components we will attach to
+the main PCB.
+
+A good workflow when assembling electronics is to attach
+the smallest components first and finish up with the largest
+components.
+
 The following instructions will follow that workflow.
+
+</PRE>
 |[[images/assembly/rascsi_exploded.png]]
 |}
 
@@ -153,11 +166,9 @@ The following instructions will follow that workflow.
 '''Note!''' Below are more pictures to be sorted out later
 
 
-[[images/assembly/IMG_9510.jpg | width = 200px]]
 [[images/assembly/IMG_9514.jpg | width = 200px]]
 [[images/assembly/IMG_9517.jpg | width = 200px]]
 [[images/assembly/IMG_9521.jpg | width = 200px]]
-[[images/assembly/IMG_9512.jpg | width = 200px]]
 [[images/assembly/IMG_9515.jpg | width = 200px]]
 [[images/assembly/IMG_9519.jpg | width = 200px]]
 
