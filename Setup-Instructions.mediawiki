@@ -69,13 +69,16 @@ Sep 11 03:35:55 raspberrypi rascsi[324]: No device is installed.
 pi@raspberrypi:~/RASCSI/src/raspberrypi $                                                                   
 ```
 
-If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully.
+If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully. Note that the RaSCSI service doesn't log very much information right now, except for the startup banner. Future versions will provide additional information. (See https://github.com/akuker/RASCSI/issues/19)
 
+= MacOS set up =
+The Apple CD-ROM drivers will NOT work with RaSCSI. (Reference: https://github.com/akuker/RASCSI/issues/1 ) A patch is needed in order MacOS to recognize the drive. 3rd party CD-ROM drivers may also work as well.
+
+ResExcellence's CD-ROM driver hack (https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml)
 
 = I have the software, what next? =
 
 With the above steps completed, we move on to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup]. There we will learn about creating and working with disk images.
-
 
 = (Optional) Cross-Compile Instructions =
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
