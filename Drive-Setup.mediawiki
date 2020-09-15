@@ -108,6 +108,14 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 
 The instructions up to this point are great for new users of the RaSCSI software. The following sections dig deeper into things you can do with RaSCSI.
 
+== Mounting CD ISO or MO images ==
+
+RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. 
+
+'''Note:''' The Apple CD-ROM drivers in classic versions of MacOS will NOT work with RaSCSI. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order MacOS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack], or check out 3rd party CD-ROM drivers like [https://www.macintoshrepository.org/22253-cd-sunrise CD-Sunrise] which may also work. 
+
+RaSCSI also supports mounting MO images. As of 2020-09-14, we have not tested this with an image directly from an MO disk. An article on the [https://nfggames.com/forum2/index.php?topic=4917.msg32235#msg32235 NFGames forum] indicates MO images need to be 228518400 bytes in size to work properly. This still needs testing.
+
 == What else can RaSCSI do? ==
 
 Seriously, who named this section ?  :)
@@ -140,10 +148,6 @@ Usage: rascsi [-HDn FILE] ...
   mos : SCSI MO image(XM6 SCSI MO image)
   iso : SCSI CD image(ISO 9660 image)
 ```
-
-== Mounting MO or CD ISO images ==
-
-This section should give steps on mounting .mos or .iso files with rasctl.
 
 == How to detach an image with rasctl ==
 
