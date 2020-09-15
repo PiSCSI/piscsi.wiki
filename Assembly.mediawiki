@@ -86,9 +86,10 @@ header with extra long pins''' listed in under Kit contents.
 == Board layout and connections ==
 
 {|
-|Before assembling, it is good to get<BR>
+|Before assembling, you should get<BR>
 familiar with the circuit board.<BR>
-The following image shows some<BR>important connection points on the board. 
+The following image shows some<BR>
+important connection points on the board. 
 |[[images/assembly/RaSCSI_Options.png]]
 |}
 
