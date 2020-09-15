@@ -77,7 +77,9 @@ Mounting holes have been placed in the RaSCSI board to attach it securely to any
 == Board layout and connections ==
 
 {|
-|Before assembling, it is good to get familiar with<BR>the circuit board. The following image shows some<BR>important connection points on the board. 
+|Before assembling, it is good to get<BR>
+familiar with the circuit board.<BR>
+The following image shows some<BR>important connection points on the board. 
 |[[images/assembly/RaSCSI_Options.png]]
 |}
 
