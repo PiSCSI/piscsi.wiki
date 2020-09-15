@@ -205,24 +205,46 @@ This should also center the pins on the pads nicely.
 |-
 |}
 
+== Checking your work ==
+
+{|
+|With the above components in place, you're on the home stretch.<BR>
+Check over the board for any solder bridges now, as they're easy<BR>
+to remove now then later when the unit gets plugged into your computer.<BR><BR>
+The board should look similar to this.
+|[[images/assembly/IMG_9515.jpg]]
+|}
+
 
 == Solder connectors ==
 
-'''Note!''' Below are more pictures to be sorted out later
+Now we proceed soldering up the ...
+
+{|
+|Place the 50-pin male box header and DB25 connector.
+|[[images/assembly/IMG_9516.jpg | width = 500px]]
+|-
+|And solder them in from the bottom.
+|[[images/assembly/IMG_9517.jpg | width = 500px]]
+|-
+|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|[[images/assembly/IMG_9521.jpg | width = 500px]]
+|-
+|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|[[images/assembly/IMG_9519.jpg | width = 500px]]
+|-
+|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|[[images/assembly/IMG_9522.JPG | width = 500px]]
+|-
+|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|[[images/assembly/IMG_9520.jpg | width = 500px]]
+|-
+|}
 
 
-[[images/assembly/IMG_9514.jpg | width = 200px]]
-[[images/assembly/IMG_9517.jpg | width = 200px]]
-[[images/assembly/IMG_9521.jpg | width = 200px]]
-[[images/assembly/IMG_9515.jpg | width = 200px]]
-[[images/assembly/IMG_9519.jpg | width = 200px]]
+---------
 
+extra assets
 
-'''Note!''' The image below the 50 pin female header is show backwards:
-
-
-[[images/assembly/IMG_9522.JPG | width = 200px]]
-[[images/assembly/IMG_9513.jpg | width = 200px]]
-[[images/assembly/IMG_9516.jpg | width = 200px]]
-[[images/assembly/IMG_9520.jpg | width = 200px]]
-
+[[images/assembly/IMG_9514.jpg | width = 500px]]
+[[images/assembly/IMG_9513.jpg | width = 500px]]
