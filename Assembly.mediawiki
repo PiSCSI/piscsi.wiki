@@ -11,7 +11,7 @@ __TOC__
 The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following.
 
 {|
-|[[images/assembly/IMG_9510.jpg | width = 400px]]
+|[[images/assembly/IMG_9510.jpg | width = 500px]]
 |[[images/assembly/IMG_9512.jpg | height = 533px]]
 |}
 
@@ -119,7 +119,7 @@ A good workflow when assembling electronics is to attach
 the smallest components first and finish up with the largest
 components.
 
-The following instructions will follow that workflow.
+These instructions will follow that workflow.
 
 </PRE>
 |[[images/assembly/rascsi_exploded.png]]
@@ -128,38 +128,83 @@ The following instructions will follow that workflow.
 
 == Install Transceivers ==
 
-'''Note:''' Several people have had a common mistake while assembling their RaSCSI the first time. Please make a special note of the orientation of IC1 and IC2 vs IC3 and IC4 (the transceivers). Don't assume that they are all oriented the same way. Check that the dot on the chip (indicating pin 1) matches the circle on the board.
+{|
+|'''Note:''' Several people have had a common mistake while<BR>
+assembling their RaSCSI the first time. Please make a special<BR>
+note of the orientation of IC1 and IC2 vs IC3 and IC4<BR>
+(the transceivers). Don't assume that they are all oriented the<BR>
+same way. Check that the dot on the chip (indicating pin 1)<BR>
+matches the circle on the board.
+|[[images/assembly/rotated_transceivers.png]]
+|-
+|Make sure the PCB is clean of debris.<BR><BR>A quick wipe down with Isopropyl Alcohol 99% will work.
+|[[images/assembly/WIN_20200905_18_36_37_Pro.jpg | width = 500px]]
+|-
+|Apply some flux to the pads you're affixing the transceiver to.
+|[[images/assembly/WIN_20200905_18_37_32_Pro.jpg | width = 500px]]
+|-
+|An even coating is good.
+|[[images/assembly/WIN_20200905_18_37_56_Pro.jpg | width = 500px]]
+|-
+|Place the component, checking that the pins line up with the pads nicely.<BR><BR>
+'''Note:''' Also ensure the dimple on the transceiver matches up with the<BR>
+circle on the silkscreen. This is discussed at the top of this section.
+|[[images/assembly/WIN_20200905_18_39_11_Pro.jpg | width = 500px]]
+|-
+|Tack two corners in place, and double check your alignment<BR><BR>
+If everything looks good, solder the transceiver in place.<BR><BR>
+This process requires very little solder. Loading up your tip<BR>
+or the pins with lots of solder will make extra work when you<BR>
+have to remove solder bridges.
+|[[images/assembly/WIN_20200905_18_39_51_Pro.jpg | width = 500px]]
+|-
+|Check all of your solder joints for bridges.
+|[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width = 500px]]
+|-
+|Uee some solder braid, or your favorite desoldering tool<BR>
+to remove the extra solder.
+|[[images/assembly/WIN_20200905_18_43_07_Pro.jpg | width = 500px]]
+|-
+|Check for any additional solder bridges and remove if necessary.
+|[[images/assembly/WIN_20200905_18_43_59_Pro.jpg | width = 500px]]
+|-
+|Admire your handy work.  Good job!
+|[[images/assembly/WIN_20200905_18_44_40_Pro.jpg | width = 500px]]
+|-
+|}
 
-[[images/assembly/rotated_transceivers.png]]
+With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/akuker/RASCSI/wiki/Assembly/_edit#Install_Transceivers top of this section]. 
 
+== Install Terminator Power Switch and USB Port ==
 
+{|
+|Clean the pads for S1 making sure there is no debris.<BR><BR>
+Apply flux as you did when installing the transceivers. <BR>
+In this image, the flux is barely visible, almost like it's not there.<BR>
+When you assemble your board, don't use invisible flux.
+|[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 500px]]
+|-
+|Locate the switch on the pads. and solder it in place.
+|[[images/assembly/WIN_20200905_18_56_09_Pro.jpg | width = 500px]]
+|-
+|You're doing great!  Keep going!
+|[[images/assembly/WIN_20200905_18_58_19_Pro.jpg | width = 500px]]
+|-
+|Clean and prep the pads for the USB connector, and apply flux.
+|[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
+|-
+|Locate the USB connector in the holes.<BR>
+This should also center the pins on the pads nicely.
+|[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 500px]]
+|-
+|Solder the top pins in place.
+|[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 500px]]
+|-
+|And finally solder the bottom pins in place.
+|[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 500px]]
+|-
+|}
 
-
-[[images/assembly/WIN_20200905_18_36_37_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_37_32_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_37_56_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_39_11_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_39_51_Pro.jpg | width = 200px]]
-
-== Fix Solder Bridges ==
-
-[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_43_07_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_43_59_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_44_40_Pro.jpg | width = 200px]]
-
-== Install Terminator Power Switch ==
-
-[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_56_09_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_18_58_19_Pro.jpg | width = 200px]]
-
-== Install USB Port ==
-
-[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 200px]]
-[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 200px]]
 
 == Solder connectors ==
 
