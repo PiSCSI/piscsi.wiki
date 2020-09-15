@@ -70,7 +70,16 @@ Mounting holes have been placed in the RaSCSI board to attach it securely to any
 == Orientation options ==
 
 {|
-|The RaSCSI has been designed to work with multiple Raspberry Pi models.<BR>With that, you have two options on how to attached the RaSCSI pHAT<BR>to the Raspberry Pi. This image shows these two options, one with the<BR>RaSCSI mounted above and the other showing the RaSCSI mounting below.<BR><BR><BR>Deciding how you want to orient your Raspberry Pi to the RaSCSI impacts<BR>which way you install the 50-pin female header with extra long pins'''<BR>listed in under Kit contents.
+|The RaSCSI has been designed to work with multiple<BR>
+Raspberry Pi models. With that, you have two options<BR>
+on how to attached the RaSCSI pHAT to the Raspberry Pi.<BR>
+This image shows these two options, one with the RaSCSI<BR>
+mounted above and the other showing the RaSCSI mounting<BR>
+below.<BR><BR><BR>
+
+Deciding how you want to orient your Raspberry Pi to the<BR>
+RaSCSI impacts which way you install the 50-pin female<BR>
+header with extra long pins''' listed in under Kit contents.
 |[[images/assembly/Assembly_Options.png]]
 |}
 
