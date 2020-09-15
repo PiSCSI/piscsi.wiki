@@ -8,7 +8,14 @@ __TOC__
 
 = Kit contents =
 
-If you're building from a kit, or purchased your own parts, confirm you have the following components before assembly. 
+The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following.
+
+{|
+|[[images/assembly/IMG_9510.jpg | width = 400px]]
+|[[images/assembly/IMG_9512.jpg | height = 533px]]
+|}
+
+Regardless if you are building from a kit, or purchased your own parts, confirm you have the following components before assembly. 
 
 {|
 |'''Quantity'''
@@ -67,7 +74,7 @@ If you're building from a kit, or purchased your own parts, confirm you have the
 
 Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the RaspberryPi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
-== Orientation options ==
+= Orientation options =
 
 {|
 |The RaSCSI has been designed to work with multiple<BR>
@@ -83,7 +90,7 @@ header with extra long pins''' listed in under Kit contents.
 |[[images/assembly/Assembly_Options.png]]
 |}
 
-== Board layout and connections ==
+= Board layout and connections =
 
 {|
 |Before assembling, you should get<BR>
@@ -93,19 +100,27 @@ important connection points on the board.
 |[[images/assembly/RaSCSI_Options.png]]
 |}
 
-
-
-== A word of warning! ==
-
-Several people have had a common mistake while assembling their RaSCSI the first time. Please make a special note of the orientation of IC1 and IC2 vs IC3 and IC4 (the transceivers). Don't assume that they are all oriented the same way. Check that the dot on the chip (indicating pin 1) matches the circle on the board.
-
-[[images/assembly/rotated_transceivers.png]]
-[[images/assembly/rascsi_exploded.png]]
-
-
 = Assembly Instructions =
 
+{|
+|This image shows all of the components we will attach to the main PCB.<BR>
+<BR>
+A good workflow when assembling electronics is to attach the smallest<BR>
+components first and finish up with the largest components.<BR>
+<BR>
+The following instructions will follow that workflow.
+|[[images/assembly/rascsi_exploded.png]]
+|}
+
+
 == Install Transceivers ==
+
+'''Note:''' Several people have had a common mistake while assembling their RaSCSI the first time. Please make a special note of the orientation of IC1 and IC2 vs IC3 and IC4 (the transceivers). Don't assume that they are all oriented the same way. Check that the dot on the chip (indicating pin 1) matches the circle on the board.
+
+[[images/assembly/rotated_transceivers.png]]
+
+
+
 
 [[images/assembly/WIN_20200905_18_36_37_Pro.jpg | width = 200px]]
 [[images/assembly/WIN_20200905_18_37_32_Pro.jpg | width = 200px]]
@@ -154,3 +169,4 @@ Several people have had a common mistake while assembling their RaSCSI the first
 [[images/assembly/IMG_9513.jpg | width = 200px]]
 [[images/assembly/IMG_9516.jpg | width = 200px]]
 [[images/assembly/IMG_9520.jpg | width = 200px]]
+
