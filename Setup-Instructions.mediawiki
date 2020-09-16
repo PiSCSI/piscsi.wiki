@@ -45,14 +45,51 @@ make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
 
-'''5.''' The last step is to restart the rsyslog daemon (which enables logging), configure systemd to start RaSCSI at boot, and start the RaSCSI service.
+'''5.''' The last step is to restart the rsyslog daemon (which enables logging), configure systemd to start RaSCSI at boot, start the RaSCSI service, and verify that it is running.
 
 ```
 sudo systemctl restart rsyslog
 sudo systemctl enable rascsi # optional - start rascsi at boot
 sudo systemctl start rascsi
+sudo systemctl status rascsi
 ```
 '''6.''' If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
+
+== Upgrading an existing installation to the latest ==
+
+As this project is still under active development, many of you will want to upgrade your existing RaSCSI software.  That's super easy, just follow these steps.
+
+'''Note:''' Performing the following will stop and restart the RaSCSI software.  
+
+If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
+
+```
+cd ~/RASCSI
+sudo systemctl stop rascsi
+git fetch --all
+cd ~/RASCSI/src/raspberrypi 
+make clean
+make all CONNECT_TYPE=STANDARD
+sudo make install CONNECT_TYPE=STANDARD
+sudo systemctl start rascsi
+sudo systemctl status rascsi
+```
+
+If you have the '''STANDARD''' board (version 1.6 or older) use this...
+
+```
+cd ~/RASCSI
+sudo systemctl stop rascsi
+git fetch --all
+cd ~/RASCSI/src/raspberrypi 
+make clean
+make all CONNECT_TYPE=STANDARD
+sudo make install CONNECT_TYPE=FULLSPEC
+sudo systemctl start rascsi
+sudo systemctl status rascsi
+```
+
+
 
 = Reviewing the RaSCSI service logs =
 
