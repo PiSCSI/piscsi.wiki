@@ -7,6 +7,8 @@ To get going, if you haven't already, follow the official [https://www.raspberry
 
 In the spirit of not running unnecessary cables, if you need to setup a WiFi conection on your Raspberry Pi, follow [https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md these steps]
 
+__TOC__
+
 = Clone & build the RaSCSI software =
 The next step is to download the RaSCSI software from GitHub and build it.
 
