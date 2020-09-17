@@ -197,7 +197,10 @@ The RaSCSI board has had an additional header installed exposing the I2C bus. Wi
 == Downloading and installing the software ==
 Once you have an RaSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the RaSCSI software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
 
-== I have the hardware and software, what next? ==
+== Connecting RaSCSI to your computer ==
+Now that you have the RaSCSI board connected to yrou RaspberryPi, and have the software downloaded and installed, next is to connect the RaSCSI device to yoru computer. Details on SCSI devices, termination and cabling can be found on the [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI] page.
+
+== I have the software and everything connected, what next? ==
 With the RaSCSI board attached to your computer, and RaSCSI downloaded and installed, instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
 
 Additionally, a web interface can be used to attach and detach images, manage the images, and the Raspberry Pi itself. More details on the web interface and how to set it up can be found on the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page.
