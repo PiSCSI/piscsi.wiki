@@ -217,7 +217,7 @@ The connector should also center the pins on the pads nicely.
 Check over the board for any solder bridges now, as they're easy<BR>
 to remove now then later when the unit gets plugged into your computer.<BR><BR>
 The board should look similar to this.
-|[[images/assembly/IMG_9515.jpg]]
+|[[images/assembly/IMG_9515.jpg | width = 500px]]
 |}
 
 
