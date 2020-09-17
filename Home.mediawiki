@@ -24,7 +24,7 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 !scope="col"| MacSD
 |-
 |Links to more information
-|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI Github]
+|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
 |[http://retropc.net/gimons/rascsi/ Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
@@ -186,7 +186,7 @@ Through the amazing efforts of akuker, the RaSCSI boards can be purchased fully 
 For those who have purchased the diy kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] page for instructions on building your own RaSCSI board. 
 
 == Alternate Connection Method ==
-Some people have reported successfully connecting the RPi GPIO pins directly to a SCSI interface. This may work, but runs the RPi GPIO beyond the specifications, and ''is not recommended''.
+Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
 
 == Expansion options ==
 The RaSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Information on how to connect an OLED display to the RaSCSI can be found [https://github.com/akuker/RASCSI/wiki/OLED-Status-Display-(Optional) here].
@@ -198,7 +198,7 @@ The RaSCSI board has had an additional header installed exposing the I2C bus. Wi
 Once you have an RaSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the RaSCSI software can be found on the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
 
 == Connecting RaSCSI to your computer ==
-Now that you have the RaSCSI board connected to yrou RaspberryPi, and have the software downloaded and installed, next is to connect the RaSCSI device to yoru computer. Details on SCSI devices, termination and cabling can be found on the [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI] page.
+Now that you have the RaSCSI board connected to your Raspberry Pi, and have the software downloaded and installed, next is to connect the RaSCSI device to your computer. Details on SCSI devices, termination and cabling can be found on the [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI] page.
 
 == I have the software and everything connected, what next? ==
 With the RaSCSI board attached to your computer, and RaSCSI downloaded and installed, instructions on creating and attaching disk images can be found on the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] page.
@@ -213,7 +213,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 [https://68kmla.org/forums/ 68kmla] is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as part of a forum thread. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
 
 == Who is XReyRobert? ==
-XReyRobert was the first one to check in the RaSCSI source code into Github. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
+XReyRobert was the first one to check in the RaSCSI source code into GitHub. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
 
 ----
 
