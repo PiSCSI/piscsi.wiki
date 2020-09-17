@@ -113,9 +113,10 @@ If you see output similar to the above, the RaSCSI service has compiled without 
 
 = I have the software, what next? =
 
-With the above steps completed, we move on to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup]. There we will learn about creating and working with disk images.
+With the above steps completed, we proceed to [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI]. This document covers SCSI devices, termination and how to connect your RaSCSI device to a computer.
 
 = (Optional) Cross-Compile Instructions =
+
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
   sudo apt install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm-linux-gnueabihf
 
