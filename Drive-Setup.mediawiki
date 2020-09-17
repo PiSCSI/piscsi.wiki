@@ -6,7 +6,7 @@ __TOC__
 
 = Creating and attaching an empty SCSI hard drive image =
 
-Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesystem as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.  
+Boiled down, RaSCSI simply presents one or more files on the Raspberry PI file system as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.  
 
 == Initial setup ==
 
@@ -27,7 +27,7 @@ drwxr-xr-x 2 pi pi 4096 Sep 11 00:05 /home/pi/images
 With that out of the way, the following steps should work properly.
 
 == Create a new (empty) Hard Drive image ==
-To start, your new hard drive image can be a file full of zeros. This basic walk through goes over creating a new file using the Linux <code>dd</code> utility on your Pi.  If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 wikipedia article], or read the man page.
+To start, your new hard drive image can be a file full of zeros. This basic walk through goes over creating a new file using the Linux <code>dd</code> utility on your Pi.  If you are looking for additional information on how to use dd, check out the [https://en.wikipedia.org/wiki/Dd_%28Unix%29 Wikipedia article], or read the man page.
 
 Run the following commands to create an empty hard drive image named <code>/home/pi/images/new_drive.hda</code>
 
@@ -92,15 +92,15 @@ pi@raspberrypi:~ $ rasctl -l
 
 From the <code>rasctl</code> output above, we see <code>new_drive.hda</code> image is now attached to SCSI ID 1. 
 
-With that complete, you can boot up the target computer that has the RaSCSI attached, and initalize or format the new disk. 
+With that complete, you can boot up the target computer that has the RaSCSI attached, and initialize or format the new disk. 
 
-== Initializing a new disk on Classic MacOS ==
+== Initializing a new disk on Classic Mac OS ==
 
-The following images show this process on a Macintosh running MacOS 8 (I think)
+The following images show this process on a Macintosh running Mac OS 8 (I think)
 
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
-|On a Macintosh running Classic MacOS you would open Apple's Drive Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
+|On a Macintosh running Classic Mac OS you would open Apple's Drive Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
 '''Note:''' If you have issues initializing the drive, Consider trying [https://macintoshgarden.org/apps/lido-756 Lido] or [https://macintoshgarden.org/apps/scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
 
 |-
@@ -111,7 +111,7 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 |After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
 |}
 
-'''Note:''' This area is for MacOS disk setup application notes. 
+'''Note:''' This area is for Mac OS disk setup application notes. 
 
 
 = Understanding and doing more things with RaSCSI =
@@ -122,7 +122,7 @@ The instructions up to this point are great for new users of the RaSCSI software
 
 RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. 
 
-'''Note:''' The Apple CD-ROM drivers in classic versions of MacOS will NOT work with RaSCSI. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order MacOS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack], or check out 3rd party CD-ROM drivers like [https://www.macintoshrepository.org/22253-cd-sunrise CD-Sunrise] which may also work. 
+'''Note:''' The Apple CD-ROM drivers in classic versions of Mac OS will NOT work with RaSCSI. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order Mac OS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack], or check out 3rd party CD-ROM drivers like [https://www.macintoshrepository.org/22253-cd-sunrise CD-Sunrise] which may also work. 
 
 RaSCSI also supports mounting MO images. As of 2020-09-14, we have not tested this with an image directly from an MO disk. An article on the [https://nfggames.com/forum2/index.php?topic=4917.msg32235#msg32235 NFGames forum] indicates MO images need to be 228518400 bytes in size to work properly. This still needs testing.
 
@@ -227,7 +227,7 @@ To load disk images on startup, make the following changes.
 /home/pi/images/simcity.iso will be on SCSI ID 5
 ```
 
-'''2.''' Open <code>/etc/systemd/system/rascsi.service</code> with your favotite editor, making sure to prepend sudo to your command.
+'''2.''' Open <code>/etc/systemd/system/rascsi.service</code> with your favourite editor, making sure to prepend sudo to your command.
 
 ```
 sudo vi /etc/systemd/system/rascsi.service
@@ -281,9 +281,9 @@ If you've made it this far, you're awesome!!  The next part is how to make mount
 
 = Mounting images on your Raspberry Pi locally (advanced) =
 
-In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS filesystem on MacOS 7 or similar.
+In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS file system on Mac OS 7 or similar.
 
-'''Note!''' Make sure the image you're about to mount is NOT attached with RaSCSI. You may be able to mount a currently attached disk image, but chances are high the filesystem will be damaged, leading to data loss. Use the <code>rasctl</code> commands covered earlier to confirm the image is not attached.
+'''Note!''' Make sure the image you're about to mount is NOT attached with RaSCSI. You may be able to mount a currently attached disk image, but chances are high the file system will be damaged, leading to data loss. Use the <code>rasctl</code> commands covered earlier to confirm the image is not attached.
 
 '''1.''' Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
@@ -322,7 +322,7 @@ pi@raspberrypi:~ $
 
 
 
-'''2.''' With the hfsprogs package installed, next we install the hfs kernel module. This is needed for Linux to understand the HFS filesystem contained in the image file.
+'''2.''' With the hfsprogs package installed, next we install the hfs kernel module. This is needed for Linux to understand the HFS file system contained in the image file.
 
 
 ```
@@ -364,7 +364,7 @@ drwxr-xr-x 7 pi pi      4096 Sep 11 00:45 ..
 -rw-r--r-- 1 pi pi  52428800 Sep 10 23:49 small_drive.hda
 ```
 
-'''5.''' Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this wikipedia article]. 
+'''5.''' Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this Wikipedia article]. 
 
 ```
 sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
@@ -392,7 +392,7 @@ drwxr-xr-x 1 root root      4 Jun 26  2019 'SCSIProbe 4.3 folder'
 drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
 ```
 
-'''6.''' You can now access this disk like any other drive mounted with the HFS filesystem. 
+'''6.''' You can now access this disk like any other drive mounted with the HFS file system. 
 
 '''7.''' Once you are done working on the mounted image, use the following command to unmount the hard disk image.
 
