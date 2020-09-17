@@ -75,7 +75,7 @@ extra long pins
 
 == Optional Components ==
 
-Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the RaspberryPi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
+Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the Raspberry Pi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
 = Orientation options =
 
