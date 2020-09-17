@@ -146,6 +146,9 @@ matches the circle on the board.
 |An even coating is good.
 |[[images/assembly/WIN_20200905_18_37_56_Pro.jpg | width = 500px]]
 |-
+|To speed the process up, you could apply flux to all pads to be soldered.<BR>This may speed up assembly.
+|[[images/assembly/IMG_9514.jpg | width = 500px]]
+|-
 |Place the component, checking that the pins line up with the pads nicely.<BR><BR>
 '''Note:''' Also ensure the dimple on the transceiver matches up with the<BR>
 circle on the silkscreen. This is discussed at the top of this section.
@@ -161,7 +164,7 @@ have to remove solder bridges.
 |Check all of your solder joints for bridges.
 |[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width = 500px]]
 |-
-|Uee some solder braid, or your favorite desoldering tool<BR>
+|Use some solder braid or your favourite desoldering tool<BR>
 to remove the extra solder.
 |[[images/assembly/WIN_20200905_18_43_07_Pro.jpg | width = 500px]]
 |-
@@ -193,7 +196,7 @@ In this image, the flux is barely visible, almost like it's not there.<BR>
 |[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
 |-
 |Locate the USB connector in the holes.<BR>
-This should also center the pins on the pads nicely.
+The connector should also center the pins on the pads nicely.
 |[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 500px]]
 |-
 |Solder the top pins in place.
@@ -220,30 +223,33 @@ The board should look similar to this.
 Now we proceed soldering up the ...
 
 {|
-|Place the 50-pin male box header and DB25 connector.
+|Place the 50-pin male box header and DB-25 connector.<BR><BR>
+'''Note:''' Be sure the key on the 50 pin connector faces the DB-25 connector.  
 |[[images/assembly/IMG_9516.jpg | width = 500px]]
 |-
 |And solder them in from the bottom.
 |[[images/assembly/IMG_9517.jpg | width = 500px]]
 |-
-|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
-|[[images/assembly/IMG_9521.jpg | width = 500px]]
-|-
-|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|Next step is to populate the daughter board.<BR><BR>Place the female 50pin connector and solder in place.
 |[[images/assembly/IMG_9519.jpg | width = 500px]]
 |-
-|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
-|[[images/assembly/IMG_9522.JPG | width = 500px]]
+|Once done, place the second DB-25 connector, and solder in place.
+|[[images/assembly/IMG_9521.jpg | width = 500px]]
 |-
-|THIS IS A WORK IN PROGRESS, INSTRUCTIONS TO BE POPULATED SOON!
+|Once done, clip the extra pin length from the 50pin connector.
 |[[images/assembly/IMG_9520.jpg | width = 500px]]
+|-
+|You're done!<BR><BR>
+Do a quick test fit to make sure the daughter board<BR>
+attaches to the main board properly.<BR><BR>
+In this example the pins were not trimmed.<BR>
+They were trimmed shortly after taking the picture.
+|[[images/assembly/IMG_9522.JPG | width = 500px]]
 |-
 |}
 
+== You're done! ==
 
----------
+If you've gotten to this point, your RaSCSI board and daughter board are ready to use.
 
-extra assets
-
-[[images/assembly/IMG_9514.jpg | width = 500px]]
-[[images/assembly/IMG_9513.jpg | width = 500px]]
+Proceed to the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
