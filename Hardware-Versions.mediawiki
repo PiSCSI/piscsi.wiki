@@ -47,4 +47,12 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
 |No known issues
 |-
-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p3 akuker 2.3]
+|FULLSPEC<br>(Initiator or Target)
+|not yet
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p3/rascsi_2p3.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerbers]
+|2020-09-16: Testing not started yet.
+|-
+||
