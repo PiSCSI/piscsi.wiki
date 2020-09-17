@@ -209,11 +209,11 @@ Additionally, a web interface can be used to attach and detach images, manage th
 
 = Additional Information =
 
-== Who is XReyRobert? ==
-XReyRobert was the first one to check in the RaSCSI source code into Github. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
-
 == What is 68kmla? ==
 [https://68kmla.org/forums/ 68kmla] is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as part of a forum thread. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
+
+== Who is XReyRobert? ==
+XReyRobert was the first one to check in the RaSCSI source code into Github. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
 
 ----
 
