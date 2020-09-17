@@ -1,6 +1,6 @@
 = Connecting your RaSCSI board to a computer =
 
-This document discusses status indicators, termination, and connecting the RaSCSI board to a computer. The following examples will focus on older Macintosh computers, but the RaSCSI is not Mac specific. At it's heart, the RaSCSI software can talk with SCSI controllers on any SCSI bus. You could connect it to Sun workstations, Amigas, audio samplers, keyboards, servers, or any number of other devices.  We can't test and document every system, but don't let that stop you from experimenting on your own.
+This document discusses status indicators, termination, and connecting the RaSCSI board to a computer. The following examples will focus on older Macintosh computers, but the RaSCSI is not Mac specific. At it's heart, the RaSCSI software can talk with SCSI controllers on any SCSI bus. You could connect it to Sun workstations, Amiga computers, audio samplers, keyboards, servers, or any number of other devices.  We can't test and document every system, but don't let that stop you from experimenting on your own.
 
 __TOC__
 
@@ -42,7 +42,7 @@ If your RaSCSI board is the final device on the SCSI chain, you enable terminati
 
 These RaSCSI boards provide both a DB-25 interface for external SCSI connections, and a 50 pin interface for internal SCSI connections. You could easily mount the RaSCSI attached to your Raspberry Pi inside the computer, and connect the 50 pin SCSI interface to the internal cabling on your computer.
 
-As this project was aimed at older Apple Macintosh computers, and those computers use a DB-25 interface for SCSI connections, the PCB design uses a DB-25 connector. However, not all systems use DB-25 connectors for their SCSI interface.  Apple Powerbook laptops of the same era use an HDI-30 connector for which there are adapters available online. You could also purchase adapters to use the RaSCSI with Centronics 50pin or 68 pin SCSI connectors. USing adapters in this manner is untested, but should work.
+As this project was aimed at older Apple Macintosh computers, and those computers use a DB-25 interface for SCSI connections, the PCB design uses a DB-25 connector. However, not all systems use DB-25 connectors for their SCSI interface.  Apple PowerBook laptops of the same era use an HDI-30 connector for which there are adapters available online. You could also purchase adapters to use the RaSCSI with Centronics 50pin or 68 pin SCSI connectors. Using adapters in this manner is untested, but should work.
 
 = Just plug it in? =
 
