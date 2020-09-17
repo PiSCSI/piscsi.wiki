@@ -44,22 +44,13 @@ These RaSCSI boards provide both a DB-25 interface for external SCSI connections
 
 As this project was aimed at older Apple Macintosh computers, and those computers use a DB-25 interface for SCSI connections, the PCB design uses a DB-25 connector. However, not all systems use DB-25 connectors for their SCSI interface.  Apple Powerbook laptops of the same era use an HDI-30 connector for which there are adapters available online. You could also purchase adapters to use the RaSCSI with Centronics 50pin or 68 pin SCSI connectors. USing adapters in this manner is untested, but should work.
 
+= Just plug it in? =
+
+With the RaSCSI attached to your Raspberry Pi, and the Mac computer turned off, connect the RaSCSI board to your Mac.  This may require a short cable to attach the two. Many people are using 3' (90cm) or 6' (180cm) DB-25 Male to Male cables for this connection. Visit your favourite electronics retailer for this if you don't have one already.
+
+Once connected, you can power up the Macintosh.
+
 = Everything is connected, what next? =
 
+If you've made it this far, head to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup page] to create a new disk image and present it to your Mac.
 
-
---------------
-
-
-TODO: This page will discuss how the rascsi board connects to the computer.
-
-- what are the LEDS for, and what do they represent. DONE
-- termination jumpers / switches on the rascsi board. DONE
-- scsi termination and when to use it. DONE
-- scsi bus and having multiple devices. DONE
-- DB-25, what about the 50 pin header?. DONE
-- what about Centronics 50pin, 68 pin or HDI-30 connectors?. DONE
-
-
-this page should be linked to after the assembly page and before the drive setup page.  
-consider how to link re: ppl that bout a pre-assembled board vs. assembling their own.  
