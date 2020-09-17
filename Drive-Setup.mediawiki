@@ -105,6 +105,9 @@ The following images show this process on a Macintosh running MacOS 8 (I think)
 |After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
 |}
 
+'''Note:''' This area is for MacOS disk setup application notes. 
+
+
 = Understanding and doing more things with RaSCSI =
 
 The instructions up to this point are great for new users of the RaSCSI software. The following sections dig deeper into things you can do with RaSCSI.
