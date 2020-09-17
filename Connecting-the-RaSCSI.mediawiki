@@ -1,0 +1,52 @@
+= Connecting your RaSCSI board to a computer =
+
+This page goes over connecting your RaSCSI board to a computer. The following examples will focus on older Macintosh computers, but the RaSCSI is not Mac specific. Basically the RaSCSI software can talk with SCSI devices on any SCSI bus. You could connect it to Sun workstations, Amigas, audio samplers, keyboards, servers, or any number of other devices.  We can't cover every system in this article, but don't let that stop you from experimenting with your own system.
+
+= What are all these green lights? =
+
+The RaSCSI is outfitted with four green LEDs. They are used as diagnostic tools, with one doubling as an activity indicator.
+
+Depending which model of board, the status LEDs will be in different locations. Regardless of their location, they are use to monitor the following.
+* 3.3 volt power
+* 5 volt power
+* ENB/DBG - monitoring if the RaSCSI software is running. On version 2.1 and newer boards are labelled ENB, on older boards this is labelled DBG.
+* ACT - flashes when images presented via RaSCSI are being accessed on the SCSI bus
+
+When the RaSCSI is connected to the Raspberry Pi, and the Pi powered up, the 3v and 5v LEDs should be lit all the time.
+
+The ENB/DNG LED will only illuminate when the RaSCSI daemon is running.  During the initial setup, this LED will not illuminate until the RaSCSI software is installed and running.
+
+The ACT LED flashes only when images presented via RaSCSI are being accessed, and will otherwise stay dark.
+
+= Understanding the a SCSI bus =
+
+* scsi bus and having multiple devices.
+
+
+= Termination =
+
+* scsi termination and when to use it.
+* termination jumpers / switches on the rascsi board
+
+
+= Using different connectors =
+
+* DB-25, what about the 50 pin header?
+* what about Centronics 50pin, 68 pin or HDI-30 connectors?
+
+
+--------------
+
+
+TODO: This page will discuss how the rascsi board connects to the computer.
+
+- what are the LEDS for, and what do they represent. DONE
+- termination jumpers / switches on the rascsi board
+- scsi termination and when to use it.
+- scsi bus and having multiple devices.
+- DB-25, what about the 50 pin header?
+- what about Centronics 50pin, 68 pin or HDI-30 connectors?
+
+
+this page should be linked to after the assembly page and before the drive setup page.  
+consider how to link re: ppl that bout a pre-assembled board vs. assembling their own.  
