@@ -45,7 +45,7 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/rascsi_2p2_sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/rascsi_2p2.sch KiCad]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
-|No known issues
+|No major issues<br>5v/3v silkscreen captions swapped
 |-
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p3 akuker 2.3]
 |FULLSPEC<br>(Initiator or Target)
