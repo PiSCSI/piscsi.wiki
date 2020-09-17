@@ -1,6 +1,8 @@
 = Connecting your RaSCSI board to a computer =
 
-This page goes over connecting your RaSCSI board to a computer. The following examples will focus on older Macintosh computers, but the RaSCSI is not Mac specific. Basically the RaSCSI software can talk with SCSI devices on any SCSI bus. You could connect it to Sun workstations, Amigas, audio samplers, keyboards, servers, or any number of other devices.  We can't cover every system in this article, but don't let that stop you from experimenting with your own system.
+This document goes over connecting your RaSCSI board to a computer. The following examples will focus on older Macintosh computers, but the RaSCSI is not Mac specific. At it's heart, the RaSCSI software can talk with SCSI controllers on any SCSI bus. You could connect it to Sun workstations, Amigas, audio samplers, keyboards, servers, or any number of other devices.  We can't test and document every system, but don't let that stop you from experimenting on your own.
+
+__TOC__
 
 = What are all these green lights? =
 
@@ -12,27 +14,35 @@ Depending which model of board, the status LEDs will be in different locations. 
 * ENB/DBG - monitoring if the RaSCSI software is running. On version 2.1 and newer boards are labelled ENB, on older boards this is labelled DBG.
 * ACT - flashes when images presented via RaSCSI are being accessed on the SCSI bus
 
-When the RaSCSI is connected to the Raspberry Pi, and the Pi powered up, the 3v and 5v LEDs should be lit all the time.
+When the RaSCSI is connected to the Raspberry Pi, and the Pi powered up, the '''3v''' and '''5v''' LEDs should be lit all the time.
 
-The ENB/DNG LED will only illuminate when the RaSCSI daemon is running.  During the initial setup, this LED will not illuminate until the RaSCSI software is installed and running.
+The '''ENB/DNG''' LED will only illuminate when the RaSCSI daemon is running.  During the initial setup, this LED will not illuminate until the RaSCSI software is installed and running.
 
-The ACT LED flashes only when images presented via RaSCSI are being accessed, and will otherwise stay dark.
+The '''ACT''' LED flashes only when images presented via RaSCSI are being accessed, and will otherwise stay dark.
 
 = Understanding the a SCSI bus =
 
-* scsi bus and having multiple devices.
+RaSCSI with the hardware and software components emulate one or more SCSI devices using the Raspberry Pi. We know that, but how does it interact as a device on the SCSI bus?
 
+Thankfully there are many well written articles about the SCSI bus.  [https://computer.howstuffworks.com/scsi.htm This howstuffworks] article gives a good breakdown of the SCSI bus, controllers, connectors and other useful information. 
+
+One benefit to RaSCSI is being able to present multiple devices on the SCSI bus from a single piece of hardware. Where most SCSI devices can present a single SCSI ID, as RaSCSI is software, it can 'present' multiple SCSI IDs on the bus. Examples of this are covered under [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup].
 
 = Termination =
 
-* scsi termination and when to use it.
-* termination jumpers / switches on the rascsi board
+If you haven't already, take a quick read through the [https://computer.howstuffworks.com/scsi.htm This howstuffworks] article, making sure to cover the section on [https://computer.howstuffworks.com/scsi.htm#pt4 Termination].
 
+The SCSI terminators on the RaSCSI board can be turned on or off. Depending on the version of your RaSCSI board, this is handled by jumpers or switches. Regardless of your board version, the settings are the same.  If your RaSCSI board is the final device on the SCSI chain, you enable the terminators.  If your RaSCSI board is plugged into the middle of a SCSI chain, disable the terminators.
+
+On a version 2.1 or newer board, you enable termination by moving switches 1 and 2 the two ON position. The switch is also labelled '''Term Enable''' on the silkscreen.
+
+On a version 1.6 or older board with jumpers, you enable termination by jumping '''JP1''' and '''JP2'''. They are also marked with '''Terminator Enable''' on the silkscreen.
 
 = Using different connectors =
 
-* DB-25, what about the 50 pin header?
-* what about Centronics 50pin, 68 pin or HDI-30 connectors?
+The RaSCSI provides both a DB-25 interface for external SCSI connections, and a 50 pin interface for internal SCSI connections. You could mount the RaSCSI with Raspberry Pi on the internal SCSI connector in your computer. 
+
+As this project was aimed at older macintosh computers, a DB-25 connectors was chosen as those computers use that interface for SCSI connections. However, not all systems use DB-25 connectors for their SCSI interface.  Apple Powerbook laptops of the same era use an HDI-30 connector for which there are adapters available online. You could also purchase adapters to use the RaSCSI with Centronics 50pin or 68 pin SCSI connectors.
 
 
 --------------
