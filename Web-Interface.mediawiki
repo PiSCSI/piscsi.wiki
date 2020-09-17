@@ -16,7 +16,7 @@ The RaSCSI web interface is written in PHP and served up with the Apache HTTP Se
 sudo apt install apache2 php libapache2-mod-php -y
 ```
 
-'''2.''' With Apache and PHP installed, next is to update the sudoers list. This gives Apache the needed permissions to manage the RaSCSI service and reboot the Rasbperry Pi. Enter the following command to edit your sudoers file
+'''2.''' With Apache and PHP installed, next is to update the sudoers list. This gives Apache the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
 
 ```
 sudo visudo
@@ -44,7 +44,7 @@ sudo cp ~/RASCSI/src/php/* /var/www/html
 
 '''Note:''' As of 2020-09-10 these instructions are written assuming we're using PHP version 7.3. As this article simply installs the current release of PHP, if the currently released version of PHP changes, please update this document. 
 
-Open /etc/php/7.3/apache2/php.ini in your favorite editor. In this example we are using nano.
+Open /etc/php/7.3/apache2/php.ini in your favourite editor. In this example we are using nano.
 
 ```
 sudo nano /etc/php/7.3/apache2/php.ini
@@ -89,7 +89,7 @@ www-data : www-data pi
 
 Using the web interface is pretty straight forward. The next steps help you find the IP address of your Raspberry Pi, and provide some screenshots on what it should look like.
 
-'''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different depending on your Raspberry Pi model, and if you're using a wired or wireless network connection. In this example we are using a Rasberry Pi Zero W, with a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are looking for the <code>inet</code> value.
+'''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different depending on your Raspberry Pi model, and if you're using a wired or wireless network connection. In this example we are using a Raspberry Pi Zero W, with a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are looking for the <code>inet</code> value.
 
 ```
 pi@raspberrypi:~/images $ ip addr show
