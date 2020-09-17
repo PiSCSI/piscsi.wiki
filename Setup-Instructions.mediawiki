@@ -45,6 +45,9 @@ make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
 
+'''Note:''' Be sure to select the correct connection type in the above step. If you compile for STANDARD and have a FULLSPEC board, the RaSCSI software will not not behave properly, and you will not see images presented on the SCSI bus.
+
+
 '''5.''' The last step is to restart the rsyslog daemon (which enables logging), configure systemd to start RaSCSI at boot, start the RaSCSI service, and verify that it is running.
 
 ```
