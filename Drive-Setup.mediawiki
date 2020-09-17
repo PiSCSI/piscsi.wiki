@@ -1,3 +1,9 @@
+= Creating and attaching disk images =
+
+This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] of your RaSCSI (if needed), have the software covered in the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page and connected your RaSCSI as described in the [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI] instructions.  If you're starting here, consider checking those documents before proceeding.
+
+__TOC__
+
 = Creating and attaching an empty SCSI hard drive image =
 
 Boiled down, RaSCSI simply presents one or more files on the Raspberry PI filesystem as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.  
