@@ -40,7 +40,7 @@ www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
 sudo cp ~/RASCSI/src/php/* /var/www/html
 ```
 
-'''6.''' By default the upload file size limit in PHP is very low. This is good for security, but poses a problem if you are uploading large files like CD ISOs or hard drive images of multiple megabytes in the RaSCSI web interface. This next change bumps the limit so you don't run into errors uploading larger files to use with RaSCSI.
+'''6.''' By default the upload file size limit in PHP is very low. This is good for security, but poses a problem if you are uploading large files like CD ISOs or hard drive images of multiple megabytes in the RaSCSI web interface. This next change bumps the limits so you don't run into errors uploading larger files to use with RaSCSI.
 
 '''Note:''' As of 2020-09-10 these instructions are written assuming we're using PHP version 7.3. As this article simply installs the current release of PHP, if the currently released version of PHP changes, please update this document. 
 
@@ -50,13 +50,19 @@ Open /etc/php/7.3/apache2/php.ini in your favourite editor. In this example we a
 sudo nano /etc/php/7.3/apache2/php.ini
 ```
 
-Search for and change the value of upload_max_filesize from the default value of 2M (2 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>upload_max_filesize = 1200M</code>. When done the changes should look like this.
+For the first change, search for upload_max_filesize. The default value is 2M (2 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>upload_max_filesize = 1200M</code>. When done the changes should look like this.
 
 ```
 #upload_max_filesize = 2M
 upload_max_filesize = 1200M
 ```
 
+For the second change, search for post_max_size. The default value is 8M (8 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>post_max_size = 1200M</code>. When done the changes should look like this.
+
+```
+#post_max_size = 8M
+post_max_size = 1200M
+```
 '''7.''' Once done, save your changes and exit the editor.
 
 '''8.''' Adjust permissions on the Images Directory
