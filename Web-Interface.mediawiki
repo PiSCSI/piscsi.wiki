@@ -63,6 +63,7 @@ For the second change, search for post_max_size. The default value is 8M (8 mega
 #post_max_size = 8M
 post_max_size = 1200M
 ```
+
 '''7.''' Once done, save your changes and exit the editor.
 
 '''8.''' Adjust permissions on the Images Directory
