@@ -258,6 +258,8 @@ PDF versions of the SCSI Manager documentation
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
 
+[https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
+
 == Hardware ==
 
 Microchip SCSI documentation
