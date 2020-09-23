@@ -6,6 +6,8 @@
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
+[[https://discord.gg/PyS58u6 images/discord_logo.png]] Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage Macintosh users.
+
 __TOC__
 
 = Introduction and history =
