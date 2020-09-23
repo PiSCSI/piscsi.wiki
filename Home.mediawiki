@@ -6,7 +6,7 @@
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
-<a href="https://discord.gg/PyS58u6">[[images/discard_logo.png]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage Macintosh users.
+<a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage Macintosh users.
 
 __TOC__
 
