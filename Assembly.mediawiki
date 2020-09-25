@@ -8,7 +8,7 @@ __TOC__
 
 = Kit contents =
 
-The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following.
+The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy-chain expansion board is an optional add-on. It might not be included in your order.
 
 {|
 |[[images/assembly/IMG_9510.jpg | width = 709px height = 533px]]
@@ -23,15 +23,13 @@ Regardless if you are building from a kit, or purchased your own parts, confirm 
 |'''Description'''
 |'''Link'''
 |-
-|1 of each
+|1
 |[[images/assembly/rascsi_main_board.png | width = 200px]] 
-[[images/assembly/rascsi_daisy_chain.png | width = 200px]]
 |RaSCSI Main Board with Resistors & LEDs<BR>
-pre-installed, and RaSCSI daisy chain<BR>
-expansion board
+pre-installed
 |[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]
 |-
-|2
+|1
 |[[images/assembly/db25_connector.jpg | width = 200px]]
 |DB-25 Connector
 |[https://lcsc.com/product-detail/D-Sub-Connectors_CONNFLY-Elec-DS1037-25FNAKT74-0CC_C77838.html LCSC]
@@ -52,12 +50,6 @@ expansion board
 |[https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-2-54mm-1x40P_C2337.html LCSC]
 |-
 |1
-|[[images/assembly/50_pin_long.jpg | width = 200px]]
-|50-pin female header with<BR>
-extra long pins
-|[https://www.aliexpress.com/item/32994167835.html?spm=a2g0s.9042311.0.0.48d64c4drthCXv Aliexpress]
-|-
-|1
 |[[images/assembly/50-pin.png | width = 200px]]
 |50-pin male box header
 |[https://lcsc.com/product-detail/IDC-Connectors_BOOMELE-Boom-Precision-Elec-C30006_C30006.html LCSC]
@@ -74,7 +66,31 @@ extra long pins
 |}
 
 == Optional Components ==
+=== Daisy chain add-on board ===
+{|
+|'''Quantity'''
+|'''Image'''
+|'''Description'''
+|'''Link'''
+|-
+|1 (Optional)
+|[[images/assembly/rascsi_daisy_chain.png | width = 200px]]
+|RaSCSI daisy chain expansion board
+|[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]
+|-
+|1
+|[[images/assembly/db25_connector.jpg | width = 200px]]
+|DB-25 Connector
+|[https://lcsc.com/product-detail/D-Sub-Connectors_CONNFLY-Elec-DS1037-25FNAKT74-0CC_C77838.html LCSC]
+|-
+|1
+|[[images/assembly/50_pin_long.jpg | width = 200px]]
+|50-pin female header with<BR>
+extra long pins
+|[https://www.aliexpress.com/item/32994167835.html?spm=a2g0s.9042311.0.0.48d64c4drthCXv Aliexpress]
+|}
 
+=== Stand-offs ===
 Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the Raspberry Pi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
 = Orientation options =
