@@ -93,6 +93,9 @@ extra long pins
 === Stand-offs ===
 Mounting holes have been placed in the RaSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your RaSCSI to the Raspberry Pi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
+=== OLED Screen ===
+A header is included for mounting an optional OLED screen to the RaSCSI board. Other models may be compatible, but this version has been tested with the python script included in the [https://github.com/akuker/RASCSI/tree/master/src/oled_monitor RaSCSI github repo]. [https://smile.amazon.com/dp/B079BN2J8V/ref=cm_sw_em_r_mt_dp_h2HBFbSQYJC5A Amazon]
+
 = Orientation options =
 
 {|
