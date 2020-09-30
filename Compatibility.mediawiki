@@ -53,7 +53,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |Macintosh Plus
-|Yes
+|✅Yes
 |No
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
@@ -61,8 +61,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |Macintosh SE, SE FDHD, SE/30
-|Yes
-|Yes
+|✅Yes
+|✅Yes
 |-
 |Macintosh Classic / Classic II
 |Not tested
@@ -73,19 +73,23 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
-|Yes
-|Yes (Quadra 840av on 1p5 board)
+|✅Yes
+|✅Yes (Quadra 840av on 1p5 board)
 |-
 |Macintosh LCI/II/III
-|Yes
-|Yes
+|✅Yes
+|✅Yes
 |-
 |Power Macintosh (variety of models)
 |Not tested
 |
 |-
+|PowerMac G4 Quicksilver w/ Adaptec PCI SCSI Controller Card AHA-2930CU
+|✅Yes
+|Not tested
+|-
 |Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
-|Yes
+|✅Yes
 |Not tested
 |-
 |Test on something not listed?
