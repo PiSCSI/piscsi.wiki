@@ -98,7 +98,9 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |-
 |}
 ✅ = Tested / Working
+
 ❔ = Untested.
+
 ❌ = Known issues
 
 = Testing methods? =
