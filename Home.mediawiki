@@ -263,6 +263,8 @@ PDF versions of the SCSI Manager documentation
 
 [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
 
+[http://www.connectworld.net/cables/scsifaq.html General SCSI FAQ]
+
 == Hardware ==
 
 Microchip SCSI documentation
