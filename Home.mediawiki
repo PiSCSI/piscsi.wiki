@@ -136,7 +136,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |-
 |Macintosh Plus
 |Yes
-|
+|No
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
 |Not tested
@@ -157,6 +157,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
 |Yes
 |Yes (Quadra 840av on 1p5 board)
+|-
+|Macintosh LCI/II/III
+|Yes
+|Yes
 |-
 |Power Macintosh (variety of models)
 |Not tested
