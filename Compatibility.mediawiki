@@ -1,6 +1,6 @@
 = RaSCSI Compatibility details =
 
-Below you will find information around the various compatibility aspects of the RaSCSI hardware and software. As the project is still under active development, the page will get frequent updates. As much as the page lists systems that work with RaSCSI, configurations listed do not indicate an guarantee on the setup, just that someone just like you has tested and verified it works for them.
+Below you will find information around the various compatibility aspects of the RaSCSI hardware and software. As the project is under active development, this page will get frequent updates. As much as the page lists systems that work with RaSCSI, configurations listed do not indicate an guarantee on the setup, just that someone just like you has tested and verified it works for them.
 
 __TOC__
 
