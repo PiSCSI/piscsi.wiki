@@ -73,23 +73,23 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
-|✅Yes
-|✅Yes (Quadra 840av on 1p5 board)
+|✅
+|✅ (Quadra 840av on 1p5 board)
 |-
 |Macintosh LCI/II/III
-|✅Yes
-|✅Yes
+|✅
+|✅
 |-
 |Power Macintosh (variety of models)
 |❔
 |❔
 |-
 |PowerMac G4 Quicksilver w/ Adaptec PCI SCSI Controller Card AHA-2930CU
-|✅Yes
+|✅
 |❔
 |-
 |Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
-|✅Yes
+|✅
 |❔
 |-
 |Test on something not listed?
@@ -97,6 +97,9 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |}
+✅ = Tested / Working
+❔ = Untested.
+❌ = Known issues
 
 = Testing methods? =
 
