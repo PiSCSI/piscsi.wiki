@@ -84,6 +84,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Not tested
 |
 |-
+|Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
+|Yes
+|Not tested
+|-
 |Test on something not listed?
 |Add it here!
 |
