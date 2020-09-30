@@ -53,7 +53,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |-
 |Macintosh Plus
-|✅Yes
+|✅
 |❔
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
@@ -61,8 +61,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |-
 |Macintosh SE, SE FDHD, SE/30
-|✅Yes
-|✅Yes
+|✅
+|✅
 |-
 |Macintosh Classic / Classic II
 |❔
