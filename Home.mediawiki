@@ -135,7 +135,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |Macintosh Plus
-|Not tested
+|Yes
 |
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
