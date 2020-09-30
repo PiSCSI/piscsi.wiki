@@ -89,3 +89,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |}
+
+= Testing methods? =
+
+This section needs work, but basically we need a list of 'things' to test when mating the RaSCSI with a computer.  Examples would be, does the computer see one scsi id, multiple scsi ids, can it boot an operating system from RaSCSI.  The list might be short, but we should have a test plan defined, and subsequently a table to reflect the tests performed for each setup.
