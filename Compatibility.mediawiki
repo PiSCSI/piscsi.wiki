@@ -49,28 +49,28 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 ! scope="col"| Bootable from RaSCSI?
 |-
 |Akai Sampler
-|Not tested
-|
+|❔
+|❔
 |-
 |Macintosh Plus
 |✅Yes
-|No
+|❔
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
-|Not tested
-|
+|❔
+|❔
 |-
 |Macintosh SE, SE FDHD, SE/30
 |✅Yes
 |✅Yes
 |-
 |Macintosh Classic / Classic II
-|Not tested
-|
+|❔
+|❔
 |-
 |Macintosh Color Classic / Color Classic II
-|Not tested
-|
+|❔
+|❔
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
 |✅Yes
@@ -81,16 +81,16 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅Yes
 |-
 |Power Macintosh (variety of models)
-|Not tested
-|
+|❔
+|❔
 |-
 |PowerMac G4 Quicksilver w/ Adaptec PCI SCSI Controller Card AHA-2930CU
 |✅Yes
-|Not tested
+|❔
 |-
 |Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
 |✅Yes
-|Not tested
+|❔
 |-
 |Test on something not listed?
 |Add it here!
