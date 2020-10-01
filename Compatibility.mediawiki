@@ -69,8 +69,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |-
 |Macintosh Color Classic / Color Classic II
-|❔
-|❔
+|✅
+|✅
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
 |✅
