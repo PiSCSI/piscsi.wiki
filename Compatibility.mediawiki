@@ -83,7 +83,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Macintosh LCI/II/III
 |✅
 |✅
--
+|-
 |Macintosh 7600 (With G3 Card)
 |✅
 |✅
