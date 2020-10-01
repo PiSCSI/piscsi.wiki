@@ -65,8 +65,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |-
 |Macintosh Classic / Classic II
-|❔
-|❔
+|✅
+|✅
 |-
 |Macintosh Color Classic / Color Classic II
 |✅
