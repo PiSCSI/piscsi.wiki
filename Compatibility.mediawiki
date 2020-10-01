@@ -72,9 +72,13 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
-|Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840 / 950
+|Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840
 |✅
 |✅ (Quadra 840av on 1p5 board)
+|-
+|Macintosh Quadra 950
+|✅
+|✅ 
 |-
 |Macintosh LCI/II/III
 |✅
