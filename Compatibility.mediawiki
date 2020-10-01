@@ -57,8 +57,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
-|❔
-|❔
+|✅
+|✅
 |-
 |Macintosh SE, SE FDHD, SE/30
 |✅
