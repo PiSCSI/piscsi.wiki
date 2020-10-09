@@ -92,6 +92,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
+|Macintosh PowerBook 540c
+|✅
+|✅
+|-
 |Macintosh PowerBook 3400c
 |✅
 |✅
