@@ -100,6 +100,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
+|Macintosh PowerBook G3 (Wallstreet II)
+|✅
+|✅
+|-
 |Power Macintosh (variety of models)
 |❔
 |❔
