@@ -88,7 +88,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
-|PowerBook 180
+|Macintosh PowerBook 180
 |✅
 |✅
 |-
