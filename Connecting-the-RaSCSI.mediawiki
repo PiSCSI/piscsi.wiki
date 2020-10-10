@@ -20,7 +20,7 @@ The '''ENB/DNG''' LED will only illuminate when the RaSCSI daemon is running.  D
 
 The '''ACT''' LED flashes only when images presented via RaSCSI are being accessed, and will otherwise stay dark.
 
-= Understanding the a SCSI bus =
+= Understanding the SCSI bus =
 
 No need to re-write what many other sites have already covered. [https://computer.howstuffworks.com/scsi.htm This howstuffworks article] gives a good breakdown of the SCSI bus, controllers, connectors and other useful information. 
 
