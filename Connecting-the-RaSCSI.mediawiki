@@ -58,7 +58,7 @@ The most common approach in connecting your RaSCSI to a Macintosh will be with a
 == Internal SCSI Cables ==
 The internal ribbon cables required for connecting your RaSCSI to the internal connector are typically included in any Macintosh that supports this option. However, if not included you need cables [https://www.amazon.com/PC-Accessories-Connectors-Inches-Internal/dp/B01EHB2YVK/ such as these].
 
-== Powering the RaSCSI internally ==
+== Powering the RaSCSI Internally ==
 If you decide to mount your RaSCSI inside your Macintosh, you will need a way to power it. Luckily, Molex to USB cables exist and will do the trick. The cable tested for this wiki article is [https://www.amazon.com/CRJ-4-Pin-Female-Sleeved-Adapter/dp/B07FK7TJG1/ available here]. The Macintosh's power supply has enough juice to power both the Raspberry Pi and RaSCSI with just one cable.
 
 = Everything is connected, what next? =
