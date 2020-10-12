@@ -147,6 +147,23 @@ These instructions will follow that workflow.
 |[[images/assembly/rascsi_exploded.png]]
 |}
 
+== Install the USB Port ==
+
+{|
+|Clean and prep the pads for the USB connector, and apply flux.
+|[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
+|-
+|Locate the USB connector in the holes.<BR>
+The connector should also center the pins on the pads nicely.
+|[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 500px]]
+|-
+|Solder the top pins in place.
+|[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 500px]]
+|-
+|And finally solder the bottom pins in place.
+|[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 500px]]
+|-
+|}
 
 == Install Transceivers ==
 
@@ -200,7 +217,7 @@ to remove the extra solder.
 
 With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/akuker/RASCSI/wiki/Assembly/_edit#Install_Transceivers top of this section]. 
 
-== Install Terminator Power Switch and USB Port ==
+== Install Terminator Power Switch ==
 
 {|
 |Clean the pads for S1 making sure there is no debris.<BR><BR>
@@ -213,19 +230,6 @@ In this image, the flux is barely visible, almost like it's not there.<BR>
 |-
 |You're doing great!  Keep going!
 |[[images/assembly/WIN_20200905_18_58_19_Pro.jpg | width = 500px]]
-|-
-|Clean and prep the pads for the USB connector, and apply flux.
-|[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
-|-
-|Locate the USB connector in the holes.<BR>
-The connector should also center the pins on the pads nicely.
-|[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 500px]]
-|-
-|Solder the top pins in place.
-|[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 500px]]
-|-
-|And finally solder the bottom pins in place.
-|[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 500px]]
 |-
 |}
 
