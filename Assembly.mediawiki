@@ -217,7 +217,7 @@ to remove the extra solder.
 |-
 |}
 
-With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/akuker/RASCSI/wiki/Assembly/_edit#Install_Transceivers top of this section]. 
+With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/akuker/RASCSI/wiki/Assembly#Install_Transceivers top of this section]. 
 
 == Install Terminator Power Switch ==
 
