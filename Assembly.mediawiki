@@ -246,9 +246,9 @@ The board should look similar to this.
 |}
 
 
-== Solder connectors ==
+== Solder 50 pin SCSI connector ==
 
-Now we proceed soldering up the ...
+Now we proceed soldering up the 50 pin SCSI connector
 
 {|
 |Place the 50-pin male box header and DB-25 connector.<BR><BR>
@@ -258,7 +258,14 @@ Now we proceed soldering up the ...
 |And solder them in from the bottom.
 |[[images/assembly/IMG_9517.jpg | width = 500px]]
 |-
-|Next step is to populate the daughter board.<BR><BR>Place the female 50pin connector and solder in place.
+|}
+
+== Solder the Daisy Chain Daughter Board ==
+
+If your kit included, or you purchased it separately, the next steps cover assembling the Daisy Chain Daughter Board.
+
+{|
+|Place the female 50pin connector and solder in place.
 |[[images/assembly/IMG_9519.jpg | width = 500px]]
 |-
 |Once done, place the second DB-25 connector, and solder in place.
@@ -278,6 +285,6 @@ They were trimmed shortly after taking the picture.
 
 = You're done! =
 
-If you've gotten to this point, your RaSCSI board and daughter board are ready to use.
+If you've gotten to this point, your RaSCSI board and optional daughter board are ready to use.
 
 Proceed to the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page.
