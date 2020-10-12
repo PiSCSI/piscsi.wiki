@@ -8,7 +8,7 @@ __TOC__
 
 = Kit contents =
 
-The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy-chain expansion board is an optional add-on. It might not be included in your order.
+The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy Chain Daughter Board is an optional add-on. It might not be included in your order.
 
 {|
 |[[images/assembly/IMG_9510.jpg | width = 709px height = 533px]]
@@ -66,7 +66,7 @@ pre-installed
 |}
 
 == Optional Components ==
-=== Daisy chain add-on board ===
+=== Daisy Chain Daughter Board ===
 {|
 |'''Quantity'''
 |'''Image'''
@@ -75,7 +75,7 @@ pre-installed
 |-
 |1 (Optional)
 |[[images/assembly/rascsi_daisy_chain.png | width = 200px]]
-|RaSCSI daisy chain expansion board
+|RaSCSI Daisy Chain Daughter Board
 |[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]
 |-
 |1
@@ -149,7 +149,7 @@ These instructions will follow that workflow.
 
 == Install the USB Port ==
 
-After receiving some feedback, it was determined to be easier to install the USB port first. By putting the USB port in place first, you have better access to the USB port pins for soldering.  In the images below you will see the Transceivers installed, but fear not, you will want to put the USB port on first, then install the Transceivers, covered in the next step.
+After receiving some feedback, it was determined to be easier to install the USB port first. By putting the USB port in place first, you have better access to the USB port pins for soldering.  In the images below you will see the transceivers installed, but fear not, you will want to put the USB port on first, then install the transceivers, covered in the next step.
 
 {|
 |Clean and prep the pads for the USB connector, and apply flux.
@@ -168,6 +168,8 @@ The connector should also center the pins on the pads nicely.
 |}
 
 == Install Transceivers ==
+
+If you're doing this assembly in order, the previous step covered installing the USB port. The following section covers installing the transceivers. The images show the USB port not installed. These pictures were taken before reorganizing the assembly steps, and you should have already installed the USB port. 
 
 {|
 |'''Note:''' Several people have had a common mistake while<BR>
