@@ -149,6 +149,8 @@ These instructions will follow that workflow.
 
 == Install the USB Port ==
 
+After receiving some feedback, it was determined to be easier to install the USB port first. By putting the USB port in place first, you have better access to the USB port pins for soldering.  In the images below you will see the ICs installed, but fear not, you will want to put the USB port on first, then install the ICs, covered in the next step.
+
 {|
 |Clean and prep the pads for the USB connector, and apply flux.
 |[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
