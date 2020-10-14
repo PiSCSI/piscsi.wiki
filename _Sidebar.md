@@ -11,6 +11,7 @@
   * [Hardware Versions](./Hardware-Versions)
   * [Web Interface](./Web-Interface)
   * [Benchmarks](./Benchmarks)
+  * [Compatibility](./Compatibility)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)
