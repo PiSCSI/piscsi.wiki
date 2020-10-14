@@ -1,10 +1,5 @@
-1
 ![](images/rascsi_logo2_scaled.png)
-2
-([images/rascsi_logo2_scaled.png](https://github.com/akuker/RASCSI/wiki)
-3
-[](images/rascsi_logo2_scaled.png)
-4
+
 * [Home](/akuker/RASCSI/wiki)
 * Initial Setup
   * [Assembly](./Assembly)
