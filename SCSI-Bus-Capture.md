@@ -1,6 +1,6 @@
 This page is intended for developers only. Its no use to anyone else.
 
-= Checkout and build scsimon =
+# Checkout and build scsimon
 Right now, scsimon isn't included in the master branch. When [#7](/akuker/RASCSI/issues/7) is fixed, this page should be updated. I'm assuming scsimon will be merged into master before that issue is closed.
 
 ```
