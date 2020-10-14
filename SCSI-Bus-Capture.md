@@ -13,22 +13,17 @@ cd ~/RASCSI/src/raspberrypi/
 sudo apt install libspdlog-dev
 make all
 ```
-== Special RaSCSI 1.5/1.6 modification ==
+## Special RaSCSI 1.5/1.6 modification
+
 If you're using a RaSCSI version 1.5 or 1.6, you will need to make the following modification to your board. This will force all of the transceivers into a RECEIVE-ONLY mode.
-<img src="images/rascsi_logo2_scaled.png">
-
-<img src="images/rascsi_logo2_scaled.png" width="48">
-
-<img src="./images/scsimon_mods.png" alt="Girl in a jacket" width="50" height="60"> 
-
-<img src="./images/scsimon_mods.png" width="100"/>
+<a href="./images/scsimon_mods.png"><img src="./images/scsimon_mods.png" width="200"/></a>
 
 Note: This tool hasn't been tested with RaSCSI board version 2.x.
 
 
-= Capture data =
+# Capture data
 
 
 
-= Reviewing data =
+# Reviewing data
 
