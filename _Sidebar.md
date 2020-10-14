@@ -1,4 +1,4 @@
-![](images/rascsi_logo2_scaled.png)
+<img src="images/rascsi_logo2_scaled.png" width="48">
 
 * [Home](/akuker/RASCSI/wiki)
 * Initial Setup
