@@ -248,9 +248,9 @@ The board should look similar to this.
 |}
 
 
-== Solder 50 pin SCSI connector ==
+== Solder DB-25 and 50 pin SCSI connectors ==
 
-Now we proceed soldering up the 50 pin SCSI connector
+Now we proceed soldering up both the DB-25 and 50 pin SCSI connectors
 
 {|
 |Place the 50-pin male box header and DB-25 connector.<BR><BR>
