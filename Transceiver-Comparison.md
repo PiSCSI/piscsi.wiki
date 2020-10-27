@@ -102,7 +102,7 @@ Similarly, the following signals are **from** the RPi **to** the SCSI bus:
 
 For SCSI-2, it seems that the drivers should be open-collector/open-drain drivers (ie: they can pull the bus down to ground, and the termination on the bus will pull back high.) 
 
-Finally, these are the signals **from** the RPi **to** the SCSI bus:
+Finally, these are the signals **to** the RPi **from** the SCSI bus:
 
 > ATN, ACK, RST, SEL
 
