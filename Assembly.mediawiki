@@ -36,7 +36,7 @@ pre-installed
 |-
 |4
 |[[images/assembly/SN74LS641.jpg | width = 200px]]
-|SN74LS641-1 transceivers
+|SN74LS641-1DW transceivers
 |[https://www.ti.com/store/ti/en/p/product/?p=SN74LS641-1DW Texas Instruments]
 |-
 |1
