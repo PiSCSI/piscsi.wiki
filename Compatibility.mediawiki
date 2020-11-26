@@ -48,8 +48,12 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 ! scope="col"| Tested and working?
 ! scope="col"| Bootable from RaSCSI?
 |-
-|Akai Sampler
+|Akai S2000 Sampler
+|✅
 |❔
+|-
+|Akai S1100 Sampler
+|✅
 |❔
 |-
 |Macintosh Plus
