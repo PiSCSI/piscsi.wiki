@@ -52,7 +52,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |❔
 |-
-|Akai S1100 Sampler
+|Akai S3000xl Sampler
+|✅
+|❔
+|-|Akai S1100 Sampler
 |✅
 |❔
 |-
