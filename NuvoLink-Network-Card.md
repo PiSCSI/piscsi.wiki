@@ -12,8 +12,8 @@ RaSCSI reads the packets from the SCSI emulation and write then to the virtual n
 
 ```
  
- [  wlan0  ] <----> [   ras0      ] <---- [ RaSCSI + NuvoLink Emulation ] ----> SCSI <--- [ NuvoLink SC Driver ] ---> [ Mac System ]
- [ internet]        [ tun virtual ]       [ read packets from ras0 and  ]
+ [  wlan0   ] <---> [   ras0      ] <---> [ RaSCSI + NuvoLink Emulation ] <---> SCSI <--> [ NuvoLink SC Driver ] <-> [ Mac System ]
+ [ internet ]       [ tun virtual ]       [ read packets from ras0 and  ]
                     [  interface  ]       [ write them to the SCSI.     ]
                                           [ read the packets from SCSI  ]
                                           [ and write them to ras0.     ]
