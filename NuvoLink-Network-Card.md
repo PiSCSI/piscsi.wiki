@@ -1,7 +1,11 @@
 # NuvoLink Network Card emulation
 The aim is to provide network capabilities through SCSI interface emulated by RaSCSI.
 This documentation is for developer who would like to contribute to this project.
-Notice: This is not yet ready and still under development
+
+
+## Current status
+This is not yet ready and still under development.
+Packets go through `ras0` tun/tap and are read by RaSCSI service, and are sent to SCSI. I haven't been able to verify the packet arrived on the Mac yet.
 
 ## How does it work?
 Packets can come from `wlan0` or from localhost, they are sent to a tun/tap virtual interface named `ras0`.
