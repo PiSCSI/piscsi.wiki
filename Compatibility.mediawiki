@@ -48,6 +48,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 ! scope="col"| Tested and working?
 ! scope="col"| Bootable from RaSCSI?
 |-
+|Akai MPC2000xl Sampler
+|✅
+|❔
+|-
 |Akai S2000 Sampler
 |✅
 |❔
