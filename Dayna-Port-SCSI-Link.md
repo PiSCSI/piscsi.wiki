@@ -1,5 +1,5 @@
 # DaynaPort SCSI/Link
-Links:
+## Links:
 - Tiny SCSI Hackaday project - https://hackaday.io/project/18974/logs?sort=oldest
 - Tiny SCSI source code - https://bitbucket.org/tinyscsi/tinyscsiemulator/src/master/
 - Dayna Port Pictures, software & docs - http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/
@@ -8,15 +8,21 @@ Links:
 - Pictures of the inside of the device: https://goughlui.com/2013/07/28/tech-flashback-daynaport-scsilink-t/
 - Archive.org Drivers: https://web.archive.org/web/19961102041429/http://www.dayna.com/Dayna/techsup/drivers.html
 
-Atari Links:
+## Atari Links:
 - "FreeMint" Driver Implementation: https://github.com/freemint/freemint/tree/master/sys/sockets/xif/daynaport
 - Setup instructions: https://sites.google.com/site/probehouse/networking-the-atari/networking-the-atari-st
 
-Models/variants
-- DaynaPORT Pocket SCSI/Link-T DP0901 - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
-DaynaPORT Pocket SCSI/Link-M DP0902 - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
-DaynaPORT SCSI/Link-3 DP0802 - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
-DaynaPORT SCSI/Link-3 PB DP0812 - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
+## Models/variants
+https://web.archive.org/web/19961102041639/http://www.dayna.com/Dayna/techsup/troubleshooting/scsitrouble.html
+
+- DP0800	DaynaPORT SCSI/Link - BNC & AUI - Desktop
+- DP0801	DaynaPORT SCSI/Link-T - 10BASE-T & AUI - Desktop
+- DP0802	DaynaPORT SCSI/Link-3 -	10BASE-T, BNC & AUI - Desktop - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
+- DP0810	DaynaPORT SCSI/Link PB - BNC & AUI - PowerBooks
+- DP0811	DaynaPORT SCSI/Link-T PB - 10BASE-T & AUI - PowerBooks
+- DP0812	DaynaPORT SCSI/Link-3 PB - 10BASE-T, BNC & AUI - PowerBooks - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
+- DP0901	Pocket SCSI/Link-T - 10BASE-T - Desktop & PowerBooks - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
+- DP0902	Packet SCSI/Link-M - 10BASE-T & BNC - Desktop & PowerBooks - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
 
 # Farallon EtherMac SCSI
 - Pictures: http://pictures.kyozou.com/pictures.aspx?id=0&prdet=6313459
