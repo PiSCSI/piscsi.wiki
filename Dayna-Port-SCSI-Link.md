@@ -6,10 +6,17 @@ Links:
 - Users guide: https://www.apple.asimov.net/documentation/macintosh/DaynaPORT_Pocket_SCSI_Link_Users_Guide_Sep95.pdf
 - Drivers: https://vintageapple.org/macdrivers/network.shtml
 - Pictures of the inside of the device: https://goughlui.com/2013/07/28/tech-flashback-daynaport-scsilink-t/
+- Archive.org Drivers: https://web.archive.org/web/19961102041429/http://www.dayna.com/Dayna/techsup/drivers.html
 
 Atari Links:
 - "FreeMint" Driver Implementation: https://github.com/freemint/freemint/tree/master/sys/sockets/xif/daynaport
 - Setup instructions: https://sites.google.com/site/probehouse/networking-the-atari/networking-the-atari-st
+
+Models/variants
+- DaynaPORT Pocket SCSI/Link-T DP0901 - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
+DaynaPORT Pocket SCSI/Link-M DP0902 - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
+DaynaPORT SCSI/Link-3 DP0802 - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
+DaynaPORT SCSI/Link-3 PB DP0812 - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
 
 # Farallon EtherMac SCSI
 - Pictures: http://pictures.kyozou.com/pictures.aspx?id=0&prdet=6313459
