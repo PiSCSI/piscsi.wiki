@@ -6,6 +6,7 @@ The current working copy of the DaynaPort SCSI Link command set is available her
 <a href="images/DaynaPort_3.jpg"><img src="images/DaynaPort_3.jpg" alt="DaynaPort Image 3" width="200"></a>
 <a href="images/DaynaPort_4.jpg"><img src="images/DaynaPort_4.jpg" alt="DaynaPort Image 4" width="200"></a>
 
+The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
 
 ## Links:
 - Tiny SCSI Hackaday project - https://hackaday.io/project/18974/logs?sort=oldest
@@ -25,10 +26,10 @@ https://web.archive.org/web/19961102041639/http://www.dayna.com/Dayna/techsup/tr
 
 - DP0800	DaynaPORT SCSI/Link - BNC & AUI - Desktop
 - DP0801	DaynaPORT SCSI/Link-T - 10BASE-T & AUI - Desktop
-- DP0802	DaynaPORT SCSI/Link-3 -	10BASE-T, BNC & AUI - Desktop - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
+- DP0802	[DaynaPORT SCSI/Link-3 -	10BASE-T, BNC & AUI - Desktop](https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html)
 - DP0810	DaynaPORT SCSI/Link PB - BNC & AUI - PowerBooks
 - DP0811	DaynaPORT SCSI/Link-T PB - 10BASE-T & AUI - PowerBooks
-- DP0812	DaynaPORT SCSI/Link-3 PB - 10BASE-T, BNC & AUI - PowerBooks - https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html
-- DP0901	Pocket SCSI/Link-T - 10BASE-T - Desktop & PowerBooks - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
-- DP0902	Packet SCSI/Link-M - 10BASE-T & BNC - Desktop & PowerBooks - https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html
+- DP0812	[DaynaPORT SCSI/Link-3 PB - 10BASE-T, BNC & AUI - PowerBooks](https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html)
+- DP0901	[Pocket SCSI/Link-T - 10BASE-T - Desktop & PowerBooks](https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html)
+- DP0902	[Packet SCSI/Link-M - 10BASE-T & BNC - Desktop & PowerBooks](https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html)
 
