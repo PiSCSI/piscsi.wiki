@@ -1,6 +1,10 @@
 # DaynaPort SCSI/Link
 The current working copy of the DaynaPort SCSI Link command set is available here: [DaynaPort Command Set](./Dayna-Port-Command-Set).
+
 <a href="images/DaynaPort_1.jpg"><img src="images/DaynaPort_1.jpg" alt="DaynaPort Image 1" width="200"></a>
+<a href="images/DaynaPort_2.jpg"><img src="images/DaynaPort_2.jpg" alt="DaynaPort Image 2" width="200"></a>
+<a href="images/DaynaPort_3.jpg"><img src="images/DaynaPort_3.jpg" alt="DaynaPort Image 3" width="200"></a>
+<a href="images/DaynaPort_4.jpg"><img src="images/DaynaPort_4.jpg" alt="DaynaPort Image 4" width="200"></a>
 
 
 ## Links:
