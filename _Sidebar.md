@@ -18,6 +18,7 @@
   * [SCSI Bus Capture](./SCSI-Bus-Capture)
   * [SCSI Network Card](./SCSI-Network-Card)
     * [DaynaPort](./Dayna-Port-SCSI-Link)
+    * [DaynaPort Command Set](./Dayna-Port-Command-Set)
     * [Nuvolink](./Nuvolink-SCSI-Card)
     * [Others](./Other-SCSI-Network-Cards)
 
