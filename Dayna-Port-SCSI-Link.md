@@ -1,4 +1,8 @@
 # DaynaPort SCSI/Link
+The current working copy of the DaynaPort SCSI Link command set is available here: [DaynaPort Command Set](./Dayna-Port-Command-Set).
+
+
+
 ## Links:
 - Tiny SCSI Hackaday project - https://hackaday.io/project/18974/logs?sort=oldest
 - Tiny SCSI source code - https://bitbucket.org/tinyscsi/tinyscsiemulator/src/master/
