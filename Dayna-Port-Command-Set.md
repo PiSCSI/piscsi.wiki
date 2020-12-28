@@ -1,7 +1,7 @@
 # DaynaPort SCSI/Link: SCSI Command Set
 [Original version](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/SLINKCMD.TXT) Copyright 2002-2005 by Roger Burrows.
 
-The current version is made available under (https://creativecommons.org/licenses/by-sa/4.0/legalcode)[Creative Commons BY-SA]. For additional information, see the end of this document.
+The current version is made available under [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/legalcode). For additional information, see the end of this document.
 
 # SCOPE
 This document applies to the following hardware devices:
