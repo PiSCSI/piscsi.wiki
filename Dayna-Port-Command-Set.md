@@ -62,8 +62,6 @@ Function: Perform a standard SCSI Inquiry command: reference the
 Type:     Input; reference the SCSI spec for the data returned
 
 Example Response:
-  ``03 00 10 00 1E 00 44 65 61 79 6E 61 60 20 20 20``
-  ``53 43 53 49 2F 4C 69 6E 6B 20 20 20 20 31 2E 34 61``
   |Byte Num|Value|Decoded| \| |Byte Num|Value|Decoded| \| |Byte Num|Value|Decoded|
   |--------|-----|-------|---|--------|-----|-------|---|--------|-----|-------|
   |0 | 03| Peripheral Type = 3 (CPU)|\|| 16| 53| S |\|| 32| 31| 1 |
