@@ -1,8 +1,11 @@
-                                                                                                                       │
+
 # DaynaPort SCSI/Link: SCSI Command Set
 [Original version](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/SLINKCMD.TXT) Copyright 2002-2005 by Roger Burrows.
 
 The current version is made available under [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/legalcode). For additional information, see the end of this document.
+
+Some reference data captures are available here:
+https://github.com/akuker/RASCSI/tree/daynaport/doc/data_captures/daynaport
 
 # SCOPE
 This document applies to the following hardware devices:
@@ -143,24 +146,6 @@ Sending an ARPING to the Mac host from an attached Linux device.
     ``00 00 00 00 00 00 00 00 00 00``
     
     ``a1 85 ed ff 5b`` *CRC*
-
-
-CRCs....
-#0 - 1375032 us
-  00 11 2C 6A 46
-
-#1 - 2411912 us
-  08 85 2A AF AD
-
-#2 - 3241516 us
-  00? 3E F9 90 26
-
-#3 - 4278456 us
-  F0 52 E5 47 07
-
-#4 - 5315324 us
-  A1 85 ED FF 5B
-
 
 ## Request Sense (03)
 Command:  `03 00 00 00 00 00`
