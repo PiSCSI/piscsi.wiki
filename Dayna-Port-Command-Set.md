@@ -40,7 +40,7 @@ Function: ***Unknown at this time***
 
 Type:     Input (Transitions to DATAOUT)
 
-Response: `09 07 37 FF FF FF 40` (Unsure about number of FF's. Might end with a lot of `00`s). *This looks like an IP message, similar to a write?*
+Response: `00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
 
 ## Enable/disable Interface (0e)
 Command:  0e 00 00 00 00 XX (XX = 80 or 00)
