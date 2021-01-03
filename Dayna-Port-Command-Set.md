@@ -40,7 +40,7 @@ Function: ***Unknown at this time***
 
 Type:     Input (Transitions to DATAOUT)
 
-Response: `00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
+Host then sends: `00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
 
 ## Enable/disable Interface (0e)
 Command:  0e 00 00 00 00 XX (XX = 80 or 00)
