@@ -42,6 +42,8 @@ Type:     Input (Transitions to DATAOUT)
 
 Host then sends: `00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
 
+Note: The AppleTalk broadcast address is 09:00:07:ff:ff:ff. So this command probably has something to do with setting up AppleTalk?
+
 ## Enable/disable Interface (0e)
 Command:  0e 00 00 00 00 XX (XX = 80 or 00)
 
