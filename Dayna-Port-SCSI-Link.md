@@ -10,6 +10,19 @@ The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https
 
 # **PRELIMINARY** setup and usage instructions
 Some notes:
+- All of the code for this is on the `daynaport` branch. Use the following instructions to download/build this branch:
+```
+cd ~  
+git clone https://github.com/akuker/RASCSI.git  
+cd ~/RASCSI
+git checkout daynaport
+cd ~/RASCSI/src/raspberrypi 
+make all CONNECT_TYPE=FULLSPEC DEBUG=1
+# If you already have the RaSCSI service running, you'll need to run:
+sudo systemctl stop racsi
+sudo make install CONNECT_TYPE=FULLSPEC DEBUG=1
+sudo systemctl start rascsi
+```
 - After you start the RaSCSI service, **but BEFORE YOU POWER ON THE MAC**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
   - During startup, the Mac will 'enable' the interface, which causes RaSCSI to attach the ras0 device to the bridge.
 
