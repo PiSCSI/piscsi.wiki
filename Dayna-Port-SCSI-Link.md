@@ -8,7 +8,29 @@ The current working copy of the DaynaPort SCSI Link command set is available her
 
 The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
 
-## Links:
+# **PRELIMINARY** setup and usage instructions
+Some notes:
+- After you start the RaSCSI service, **but BEFORE YOU POWER ON THE MAC**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
+  - During startup, the Mac will 'enable' the interface, which causes RaSCSI to attach the ras0 device to the bridge.
+
+```
+pi@rascsi:~/RASCSI/src/raspberrypi $ ./setup_bridge.sh 
+Bridge config:
+bridge name	bridge id		STP enabled	interfaces
+rascsi_bridge		8000.dca6321c4e69	no		eth0
+pi@rascsi:~/RASCSI/src/raspberrypi $ 
+```
+
+- After the Mac powers on, you should see ras0 listed under the interfaces when you run 'brctl show' on Linux
+- The setup_bridge.sh script is hard-coded to use eth0 only. You may modify this to use other wired interfaces. Wifi interfaces may not work.
+  - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
+- Only the DEBUG build works. You MUST build with the "DEBUG=1" appended to your make command. 
+- SCSIProbe can see that something is there, but only returns it as a dot. SCSIProbe doesn't understand the Inquiry response
+(The real Daynaport is the same way)
+- To create one at startup, just use the filename "daynaport"... so "rascsi -ID3 daynaport"
+- Right now, its hard coded to use a specific MAC address. Only use one of these on any network at a time (for now)
+
+# Links:
 - Tiny SCSI Hackaday project - https://hackaday.io/project/18974/logs?sort=oldest
 - Tiny SCSI source code - https://bitbucket.org/tinyscsi/tinyscsiemulator/src/master/
 - Dayna Port Pictures, software & docs - http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/
@@ -21,7 +43,7 @@ The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https
 - "FreeMint" Driver Implementation: https://github.com/freemint/freemint/tree/master/sys/sockets/xif/daynaport
 - Setup instructions: https://sites.google.com/site/probehouse/networking-the-atari/networking-the-atari-st
 
-## Models/variants
+# Models/variants
 https://web.archive.org/web/19961102041639/http://www.dayna.com/Dayna/techsup/troubleshooting/scsitrouble.html
 
 - DP0800	DaynaPORT SCSI/Link - BNC & AUI - Desktop
