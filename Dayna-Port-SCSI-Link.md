@@ -37,6 +37,10 @@ pi@rascsi:~/RASCSI/src/raspberrypi $
 ```
 
 - After the Mac powers on, you should see ras0 listed under the interfaces when you run 'brctl show' on Linux
+  - If you need to manually add ras0 to the bridge, you can do so with the following command:
+```
+sudo brctl addif rascsi_bridge ras0
+```
 - The setup_bridge.sh script is hard-coded to use eth0 only. You may modify this to use other wired interfaces. Wifi interfaces may not work.
   - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
 - Only the DEBUG build works. You MUST build with the "DEBUG=1" appended to your make command. 
