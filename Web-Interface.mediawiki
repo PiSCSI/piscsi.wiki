@@ -11,9 +11,11 @@ These instructions assume you've worked through the [https://github.com/akuker/R
 
 The RaSCSI web interface is written in PHP and served up with the Apache HTTP Server. Information on PHP can be found [https://en.wikipedia.org/wiki/PHP here], while information on the Apache HTTP Server can be found [https://en.wikipedia.org/wiki/Apache_HTTP_Server here].
 
+NOTE: This process is not required if you've ran `easyinstall.sh`
+
 '''1.''' To install Apache and PHP, run the following commands
 ```
-sudo apt install apache2 php libapache2-mod-php -y
+sudo apt install genisoimage python3 python3-venv nginxy
 ```
 
 '''2.''' With Apache and PHP installed, next is to update the sudoers list. This gives Apache the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
@@ -34,39 +36,19 @@ www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
 
 '''4.''' Once done, save your changes and exit.
 
-'''5.''' Copy the web interface contents to the default Apache web site directory.
+'''5.''' Create the new service
 
 ```
-sudo cp ~/RASCSI/src/php/* /var/www/html
+    sudo cp -f ~/RASCSI/src/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
+    sudo cp -f ~/RASCSI/src/web/service-infra/502.html /var/www/html/502.html
+
+    sudo cp ~/RASCSI/src/web/service-infra/rascsi-web.service /etc/systemd/system/rascsi-web.service
+    sudo systemctl daemon-reload
+    sudo systemctl enable rascsi-web
+    sudo systemctl start rascsi-web
 ```
 
-'''6.''' By default the upload file size limit in PHP is very low. This is good for security, but poses a problem if you are uploading large files like CD ISOs or hard drive images of multiple megabytes in the RaSCSI web interface. This next change bumps the limits so you don't run into errors uploading larger files to use with RaSCSI.
-
-'''Note:''' As of 2020-09-10 these instructions are written assuming we're using PHP version 7.3. As this article simply installs the current release of PHP, if the currently released version of PHP changes, please update this document. 
-
-Open /etc/php/7.3/apache2/php.ini in your favourite editor. In this example we are using nano.
-
-```
-sudo nano /etc/php/7.3/apache2/php.ini
-```
-
-For the first change, search for upload_max_filesize. The default value is 2M (2 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>upload_max_filesize = 1200M</code>. When done the changes should look like this.
-
-```
-#upload_max_filesize = 2M
-upload_max_filesize = 1200M
-```
-
-For the second change, search for post_max_size. The default value is 8M (8 megabytes). Comment out that line (by adding a # to the beginning of the line) and add a new line below it containing <code>post_max_size = 1200M</code>. When done the changes should look like this.
-
-```
-#post_max_size = 8M
-post_max_size = 1200M
-```
-
-'''7.''' Once done, save your changes and exit the editor.
-
-'''8.''' Adjust permissions on the Images Directory
+'''6.''' Adjust permissions on the Images Directory
 
 The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document. If you haven't done so already, follow the instructions in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document before proceeding.
 
