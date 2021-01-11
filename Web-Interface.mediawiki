@@ -72,7 +72,7 @@ pi@raspberrypi:~ $ groups www-data
 www-data : www-data pi
 ```
 
-'''9.''' The web interface is now ready to use.
+'''7.''' The web interface is now ready to use.
 
 = Using the Web Control Interface =
 
