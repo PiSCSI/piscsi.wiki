@@ -22,6 +22,8 @@ make all CONNECT_TYPE=FULLSPEC DEBUG=1
 sudo systemctl stop racsi
 sudo make install CONNECT_TYPE=FULLSPEC DEBUG=1
 sudo systemctl start rascsi
+./setup_bridge.sh
+rasctl -c attach -i 3 -t daynaport
 ```
 - After you start the RaSCSI service, **but BEFORE YOU POWER ON THE MAC**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
   - During startup, the Mac will 'enable' the interface, which causes RaSCSI to attach the ras0 device to the bridge.
