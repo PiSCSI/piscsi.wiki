@@ -24,6 +24,7 @@ sudo make install CONNECT_TYPE=FULLSPEC DEBUG=1
 # You may also need to run the following command to re-load the daemon configuration. (Linux will warn you if you do)
 sudo systemctl daemon-reload
 sudo systemctl start rascsi
+sudo apt-get install bridge-utils
 ./setup_bridge.sh
 rasctl -c attach -i 3 -t daynaport
 ```
