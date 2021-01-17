@@ -64,6 +64,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |❔
 |-
+|Apple IIe w/ SCSI Sandwich II card
+|✅
+|❔
+|-
 |Macintosh Plus
 |✅
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
