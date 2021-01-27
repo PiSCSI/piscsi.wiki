@@ -3,7 +3,7 @@
 
 <table style="background-color:yellow">
   <tr>
-    <td><b>Work on the Nuvolink emulation has stopped. The Nuvolink relies on the Reselection operation, which is NOT currently supported by RaSCSI. Since the [Dayna-Port-SCSI-Link](Dayna-Port-SCSI-Link) functionality is working, no additional effort is planned for the Nuvolink.<b></td>
+    <td><b>Work on the Nuvolink emulation has stopped. The Nuvolink relies on the Reselection operation, which is NOT currently supported by RaSCSI. Since the [Dayna Port SCSI/Link](./Dayna-Port-SCSI-Link.md)  functionality is working, no additional effort is planned for the Nuvolink.<b></td>
   </tr>
 </table>
 
