@@ -15,12 +15,12 @@ Some notes:
 cd ~  
 git clone https://github.com/akuker/RASCSI.git  
 cd ~/RASCSI
-git checkout daynaport
+git checkout daynaport2
 cd ~/RASCSI/src/raspberrypi 
-make all CONNECT_TYPE=FULLSPEC DEBUG=1
+make all CONNECT_TYPE=FULLSPEC
 # If you already have the RaSCSI service running, you'll need to run:
 sudo systemctl stop rascsi
-sudo make install CONNECT_TYPE=FULLSPEC DEBUG=1
+sudo make install CONNECT_TYPE=FULLSPEC
 # You may also need to run the following command to re-load the daemon configuration. (Linux will warn you if you do)
 sudo systemctl daemon-reload
 sudo systemctl start rascsi
@@ -28,8 +28,7 @@ sudo apt-get install bridge-utils
 ./setup_bridge.sh
 rasctl -c attach -i 3 -t daynaport
 ```
-- After you start the RaSCSI service, **but BEFORE YOU POWER ON THE MAC**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
-  - During startup, the Mac will 'enable' the interface, which causes RaSCSI to attach the ras0 device to the bridge.
+- After you start the RaSCSI service, **but BEFORE you attach the daynaport**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
 
 ```
 pi@rascsi:~/RASCSI/src/raspberrypi $ ./setup_bridge.sh 
@@ -39,14 +38,20 @@ rascsi_bridge		8000.dca6321c4e69	no		eth0
 pi@rascsi:~/RASCSI/src/raspberrypi $ 
 ```
 
-- After the Mac powers on, you should see ras0 listed under the interfaces when you run 'brctl show' on Linux
+- After you create/attach the daynaport in Rascsi, you should be able to see a "ras0" interface attached to the bridge. Run 'brctl show' on Linux to see this
+```
+pi@rascsi-dev:~ $ brctl show
+bridge name	bridge id		STP enabled	interfaces
+rascsi_bridge		8000.4e33d02c675d	no		eth0
+								ras0
+pi@rascsi-dev:~ $ 
+```
   - If you need to manually add ras0 to the bridge, you can do so with the following command:
 ```
 sudo brctl addif rascsi_bridge ras0
 ```
 - The setup_bridge.sh script is hard-coded to use eth0 only. You may modify this to use other wired interfaces. Wifi interfaces may not work.
   - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
-- Only the DEBUG build works. You MUST build with the "DEBUG=1" appended to your make command. 
 - SCSIProbe can see that something is there, but only returns it as a dot. SCSIProbe doesn't understand the Inquiry response
 (The real Daynaport is the same way)
 - To create one at startup, just use the filename "daynaport"... so "rascsi -ID3 daynaport"
