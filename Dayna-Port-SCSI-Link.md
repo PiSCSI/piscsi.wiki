@@ -10,7 +10,7 @@ The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https
 
 # **PRELIMINARY** setup and usage instructions
 Some notes:
-- All of the code for this is on the `daynaport` branch. Use the following instructions to download/build this branch:
+- All of the code for this is on the `daynaport2` branch. Use the following instructions to download/build this branch:
 ```
 cd ~  
 git clone https://github.com/akuker/RASCSI.git  
