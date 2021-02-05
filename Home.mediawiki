@@ -196,3 +196,5 @@ PDF versions of the SCSI Manager documentation
 Microchip SCSI documentation
 * [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm SCSI Sense Codes Described]
 * [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm SCSI terms defined]
+
+* IBM OEM Hard Disk Specifications for 2.5" SCSI drives: [http://ps-2.retropc.se/ppc850tp/scsi-laptop-drive_dprs_spw.pdf]
