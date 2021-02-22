@@ -84,19 +84,21 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 
 Create a systemd service description file using the following command:
  sudo nano /etc/systemd/system/monitor_rascsi.service
-Then add the following contents: (Make sure to remove any extra spaces from copy/paste)
- 
- [Unit]
- Description=Monitor RaSCSI service
- After=network.target rascsi.service
- 
- [Service]
- Type=simple
- Restart=always
- ExecStart=/usr/local/bin/rascsi_oled_monitor.py
- 
- [Install]
- WantedBy=multi-user.target
+Then add the following contents:
+
+```
+[Unit]
+Description=Monitor RaSCSI service
+After=network.target rascsi.service
+
+[Service]
+Type=simple
+Restart=always
+ExecStart=/usr/local/bin/rascsi_oled_monitor.py
+
+[Install]
+WantedBy=multi-user.target
+```
 
 After you've created the monitor_rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable monitor_rascsi.service
