@@ -57,7 +57,7 @@ In this section, we're going to reconfigure the network so that eth0 is just an 
   
   ```denyinterfaces eth0```
 
-- Reboot your PC
+- Reboot the Pi
 - After the reboot, run `ip addr show`. You should see that eth0 does NOT have an IP address, and that rascsi_bridge DOES have an IP address assigned.
 
 <a href="images/daynaport_bridge_config.png"><img src="images/daynaport_bridge_config.png" alt="Example Bridge Configuration" width="400"></a>
