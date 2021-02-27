@@ -28,7 +28,7 @@ sudo apt-get install bridge-utils
 cd ~  
 git clone https://github.com/akuker/RASCSI.git  
 cd ~/RASCSI
-git checkout <branch name>
+git checkout daynaport3
 cd ~/RASCSI/src/raspberrypi 
 make all CONNECT_TYPE=FULLSPEC
 # If you already have the RaSCSI service running, you'll need to run:
