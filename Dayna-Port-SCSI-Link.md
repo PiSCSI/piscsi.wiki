@@ -9,7 +9,7 @@ RaSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for 
 
 The instructions for either of these use cases assume that you're using a DHCP server (which is typical of a home network). If you are using manually assigned IP addresses, you will need to tweak these instructions.
 
-# <img src="images/rpi_logo.png" alt="Raspberry Pi" width="40">Raspberry Pi Setup
+# <img src="images/rpi_logo.png" alt="Raspberry Pi" height="30"> Raspberry Pi Setup
 Depending upon which use case matches your situation, the Raspberry Pi configuration will be slightly different.
 
 <table style="border: 1px solid red"><tr><td>
@@ -54,7 +54,7 @@ sudo systemctl start rascsi
 - Reboot your PC
 - After the reboot, run `ip addr show`. You should see that eth0 does NOT have an IP address, and that rascsi_bridge DOES have an IP address assigned.
 
-<a href="images/daynaport_bridge_config.png"><img src="images/daynaport_bridge_config.png" alt="Example Bridge Configuration" width="200"></a>
+<a href="images/daynaport_bridge_config.png"><img src="images/daynaport_bridge_config.png" alt="Example Bridge Configuration" width="400"></a>
 
 - When you run `brctl show`, you should also see that there is a rascsi_bridge created with eth0 connected to it.
 
@@ -105,7 +105,7 @@ ExecStart=/usr/local/bin/rascsi -ID2 daynaport
 
 
 
-# <img src="images/happy_mac.gif" alt="Happy Mac" width="50"> Macintosh Setup Instructions
+# <img src="images/happy_mac.gif" alt="Happy Mac" height="30"> Macintosh Setup Instructions
 The ***ultimate*** classic Mac networking guide is available on [AppleFool.com](http://www.applefool.com/se30/)
 
 There are two primary methods to configure TCP/IP on vintage Macs:
@@ -158,7 +158,7 @@ After you click Continue, it may take a few seconds for the diagnostics to run. 
 
 <a href="images/daynaport_hw_diagnostics_output.jpg"><img src="images/daynaport_hw_diagnostics_output.jpg" alt="Hw Diagnostics Ooutpu" width="200"></a>
 
-# <img src="images/atari.jpg" alt="Atari Logo" width="100"> Atari ST Setup Instructions
+# <img src="images/atari.jpg" alt="Atari Logo" height="30"> Atari ST Setup Instructions
 
 In theory, the DaynaPort SCSI/Link emulation should also work with the MiNT drivers for the Atari ST. Some instructions for setting this up are available on the archived [Anodyne Software web page](https://web.archive.org/web/20180915114613/http://www.anodynesoftware.com/ethernet/main.htm)
 
