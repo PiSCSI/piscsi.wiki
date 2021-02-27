@@ -1,21 +1,34 @@
 # DaynaPort SCSI/Link
-The current working copy of the DaynaPort SCSI Link command set is available here: [DaynaPort Command Set](./Dayna-Port-Command-Set).
+RaSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for a host to connect to a local area network through the Raspberry Pi's network connection (either wired or wireless)
+<table>
+<tr>
+<td><a href="images/rascsi_daynaport_wired.png"><img src="images/rascsi_daynaport_wired.png" alt="DaynaPort wired diagram" width="200"></a>
+<td><a href="images/rascsi_daynaport_wireless.png"><img src="images/rascsi_daynaport_wireless.png" alt="DaynaPort wireless diagram" width="200"></a>
+</tr>
+</table>
 
-<a href="images/DaynaPort_1.jpg"><img src="images/DaynaPort_1.jpg" alt="DaynaPort Image 1" width="200"></a>
-<a href="images/DaynaPort_2.jpg"><img src="images/DaynaPort_2.jpg" alt="DaynaPort Image 2" width="200"></a>
-<a href="images/DaynaPort_3.jpg"><img src="images/DaynaPort_3.jpg" alt="DaynaPort Image 3" width="200"></a>
-<a href="images/DaynaPort_4.jpg"><img src="images/DaynaPort_4.jpg" alt="DaynaPort Image 4" width="200"></a>
+The instructions for either of these use cases assume that you're using a DHCP server (which is typical of a home network). If you are using manually assigned IP addresses, you will need to tweak these instructions.
 
-The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
+# <img src="images/rpi_logo.png" alt="Raspberry Pi" width="40">Raspberry Pi Setup
+Depending upon which use case matches your situation, the Raspberry Pi configuration will be slightly different.
 
-# **PRELIMINARY** setup and usage instructions
-Some notes:
-- All of the code for this is on the `develop` branch. Use the following instructions to download/build this branch:
+<table style="border: 1px solid red"><tr><td>
+<span style="color:red">Currently the DaynaPort functionality is only on the `daynaport3` branch. You will need to checkout that version of RaSCSI to try it out</span>
+</td></tr></table>
+
+## Basic Raspberry Pi Setup
+
+- Install bridge utilities
+```
+sudo apt-get install bridge-utils
+```
+
+- Download and install latest version of RaSCSI:
 ```
 cd ~  
 git clone https://github.com/akuker/RASCSI.git  
 cd ~/RASCSI
-git checkout develop
+git checkout <branch name>
 cd ~/RASCSI/src/raspberrypi 
 make all CONNECT_TYPE=FULLSPEC
 # If you already have the RaSCSI service running, you'll need to run:
@@ -24,40 +37,151 @@ sudo make install CONNECT_TYPE=FULLSPEC
 # You may also need to run the following command to re-load the daemon configuration. (Linux will warn you if you do)
 sudo systemctl daemon-reload
 sudo systemctl start rascsi
-sudo apt-get install bridge-utils
-./setup_bridge.sh
-rasctl -c attach -i 3 -t daynaport
-```
-- After you start the RaSCSI service, **but BEFORE you attach the daynaport**, you need to run the src/raspberrypi/setup_bridge.sh script. You should see a 'rascsi_bridge' get created. Example output below
-
-```
-pi@rascsi:~/RASCSI/src/raspberrypi $ ./setup_bridge.sh 
-Bridge config:
-bridge name	bridge id		STP enabled	interfaces
-rascsi_bridge		8000.dca6321c4e69	no		eth0
-pi@rascsi:~/RASCSI/src/raspberrypi $ 
 ```
 
-- After you create/attach the daynaport in Rascsi, you should be able to see a "ras0" interface attached to the bridge. Run 'brctl show' on Linux to see this
-```
-pi@rascsi-dev:~ $ brctl show
-bridge name	bridge id		STP enabled	interfaces
-rascsi_bridge		8000.4e33d02c675d	no		eth0
-								ras0
-pi@rascsi-dev:~ $ 
-```
-  - If you need to manually add ras0 to the bridge, you can do so with the following command:
-```
-sudo brctl addif rascsi_bridge ras0
-```
-- The setup_bridge.sh script is hard-coded to use eth0 only. You may modify this to use other wired interfaces. Wifi interfaces may not work.
-  - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
-- SCSIProbe can see that something is there, but only returns it as a dot. SCSIProbe doesn't understand the Inquiry response
-(The real Daynaport is the same way)
-- To create one at startup, just use the filename "daynaport"... so "rascsi -ID3 daynaport"
-- Right now, its hard coded to use a specific MAC address. Only use one of these on any network at a time (for now)
+## Wired Raspberry Pi Setup
+*Only use this section if your Raspberry Pi is connected to a wired network that uses DHCP to assign addresses*
+- Set up linux networking: In this step we will be re-configuring the network to use a bridge device named `rascsi_bridge`
 
-# Links:
+  - Copy the bridge configuration to `/etc/network/interfaces.d/`
+  
+  ```sudo cp ~/RASCSI/src/raspberrypi/os_integration/rascsi_bridge /etc/network/interfaces.d/```
+
+  - Modify the `/etc/dhcpcd.conf` file to add the following line at the bottom
+  
+  ```denyinterfaces eth0```
+
+- Reboot your PC
+- After the reboot, run `ip addr show`. You should see that eth0 does NOT have an IP address, and that rascsi_bridge DOES have an IP address assigned.
+
+<a href="images/daynaport_bridge_config.png"><img src="images/daynaport_bridge_config.png" alt="Example Bridge Configuration" width="200"></a>
+
+- When you run `brctl show`, you should also see that there is a rascsi_bridge created with eth0 connected to it.
+
+
+```
+pi@rascsi:~ $ brctl show 
+bridge name     bridge id          STP enabled   interfaces
+rascsi_bridge   8000.869bacd8de6f  no		         eth0
+```
+
+- After you create/attach the daynaport in Rascsi, you should be able to see a "ras0" interface attached to the bridge. Run 'brctl show' on Linux to validate this. (Note the formatting may be garbled on your terminal)
+```
+pi@rascsi:~ $ brctl show 
+bridge name     bridge id          STP enabled   interfaces
+rascsi_bridge   8000.869bacd8de6f  no		         eth0
+                                                 ras0
+```
+
+- **(Optional)** Modify your service startup script to automatically add the DaynaPort at startup. To do this, open `/etc/systemd/system/rascsi.service`. Modify the ExecStart line to add the ID and device. For example:
+```
+ExecStart=/usr/local/bin/rascsi -ID2 daynaport
+```
+  - If you modified the rascsi.service file, you will need to run 'systemctl daemon-reload` 
+
+
+
+
+## Wireless Raspberry Pi Setup
+*Only use this section if your Raspberry Pi is connected to a wireless network or you want to use [Network Address Translation \(NAT\)](https://en.wikipedia.org/wiki/Network_address_translation)*
+
+<div style="color:Grey">**This section is not complete!!**</div>
+
+<p style="color:Grey">**This section is not complete!!**
+
+<p style="color:Grey">**This section is not complete!!**
+
+<p style="color:Grey">**This section is not complete!!**
+
+<span style="color:Grey">At a high level....</span>
+- <span style="color:Grey">Set up your network on the Raspberry Pi. Make sure you can connect to the internet with a web browser, etc.</span>
+- <span style="color:Grey">You'll want to set up the `rascsi_bridge` to be created at startup. This is what RaSCSI will connect to.</span>
+- <span style="color:Grey">Configure NAT to share your internet connection with the `rascsi_bridge` interface. Some potential starting points:</span>
+  - https://www.glennklockwood.com/sysadmin-howtos/rpi-wifi-island.html
+  - https://gist.github.com/cellularmitosis/8294f0800e6d4b4022772fe8869d8a6f
+
+<span style="color:Grey">Note: AppleTalk *probably* won't work to communicate with other devices on the network. This needs to be validated</span>
+
+
+
+
+# <img src="images/happy_mac.gif" alt="Happy Mac" width="50"> Macintosh Setup Instructions
+The ***ultimate*** classic Mac networking guide is available on [AppleFool.com](http://www.applefool.com/se30/)
+
+There are two primary methods to configure TCP/IP on vintage Macs:
+- "Classic Networking" (MacTCP)
+- Open Transport
+
+Open transport is recommended if you're not sure which one you want to use.
+
+## Classic Networking (MacTCP)
+Note: MacTCP does NOT support DHCP. If you still want to use MacTCP, there is a [68kmla forum post](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/) with screenshots of how it has been previously configured. (Note: A Farallon EtherMac is just a re-branded DaynaPort SCSI/Link)
+
+## Open Transport
+*(Note the following instructions were written for MacOS 7.1 and 7.5. There may be slight differences on other versions)*
+
+- Download and install [Open Transport 1.3](https://macintoshgarden.org/apps/open-transport-13-gold-master)
+- Download and install the [DaynaPort 7.5.3 Drivers](drivers/daynaport-installer-753.hqx)
+  - Mirror: [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
+  - <s>[DaynaPort 7.7.1 Drivers](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/DaynaPORT_7.7.1.iso) - These have not been tested</s>
+
+<a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_1.jpg" alt="DaynaPort Installer 1" width="200"></a>
+
+When you run the DaynaPort installer, it should auto-detect the SCSI/Link device. If not, your installation may not work correctly.
+
+<a href="images/daynaport_installer_2.jpg"><img src="images/daynaport_installer_2.jpg" alt="DaynaPort Installer 2" width="200"></a>
+
+You may get a warning about a later version of a file with a corrupted name. You can ignore this. 
+
+<a href="images/daynaport_installer_3.jpg"><img src="images/daynaport_installer_3.jpg" alt="DaynaPort Installer 3" width="200"></a>
+
+Once the install is complete, reboot the Macintosh.
+
+<a href="images/daynaport_installer_4.jpg"><img src="images/daynaport_installer_4.jpg" alt="DaynaPort Installer 4" width="200"></a>
+
+**TODO: Create .HDA image with all of the needed drivers and upload to [Macintosh Garden](https://macintoshgarden.org/apps/rascsi-68kmla-edition)**
+
+**Optional** Its recomended to also install the diagnostics utilities. These can help in troubleshooting. To install these, run the `diagnostics.sea` file included with the driver installer.
+
+## Software Diagnostics
+This application will verify that you have the drivers correctly instaled and that you are communicating with the virtual DaynaPort SCSI/Link. When you launch the software diagnostics tool, you should see something resembling this output:
+
+<a href="images/daynaport_software_diagnostics.jpg"><img src="images/daynaport_software_diagnostics.jpg" alt="Software Diagnostics" width="200"></a>
+
+## Hardware Diagnostics
+The Hardware Diagnostics tool will disable the DaynaPort interface. **You MUST reboot your Mac after running this utility.** Any ongoing network communication will be interrupted.
+
+When you first launch the application, it will warn you that you MUST reboot after running it. 
+<a href="images/daynaport_hw_diagnostics_warning.jpg"><img src="images/daynaport_hw_diagnostics_warning.jpg" alt="Hw Diagnostics Warning" width="200"></a>
+
+After you click Continue, it may take a few seconds for the diagnostics to run. When they complete, you should see something resembling this:
+
+<a href="images/daynaport_hw_diagnostics_output.jpg"><img src="images/daynaport_hw_diagnostics_output.jpg" alt="Hw Diagnostics Ooutpu" width="200"></a>
+
+# <img src="images/atari.jpg" alt="Atari Logo" width="100"> Atari ST Setup Instructions
+
+In theory, the DaynaPort SCSI/Link emulation should also work with the MiNT drivers for the Atari ST. Some instructions for setting this up are available on the archived [Anodyne Software web page](https://web.archive.org/web/20180915114613/http://www.anodynesoftware.com/ethernet/main.htm)
+
+# Troubleshooting and limitations
+- Right now, the DaynaPort SCSI/Link simulation is hard coded to use a specific MAC address. Only use one of these on any network at a time (for now)
+- SCSIProbe can see that something is there, but only returns it as a dot. SCSIProbe doesn't understand the Inquiry response. (The real Daynaport is the same way)
+<a href="images/daynaport_scsiprobe.jpg"><img src="images/daynaport_scsiprobe.jpg" alt="Scsiprobe screenshot" width="200"></a>
+- Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
+
+# Other background Info
+
+The current working copy of the DaynaPort SCSI Link command set is available here: [DaynaPort Command Set](./Dayna-Port-Command-Set).
+
+## Dyanaport Pictures
+<a href="images/DaynaPort_1.jpg"><img src="images/DaynaPort_1.jpg" alt="DaynaPort Image 1" width="200"></a>
+<a href="images/DaynaPort_2.jpg"><img src="images/DaynaPort_2.jpg" alt="DaynaPort Image 2" width="200"></a>
+<a href="images/DaynaPort_3.jpg"><img src="images/DaynaPort_3.jpg" alt="DaynaPort Image 3" width="200"></a>
+<a href="images/DaynaPort_4.jpg"><img src="images/DaynaPort_4.jpg" alt="DaynaPort Image 4" width="200"></a>
+
+The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
+
+
+## Links:
 - Tiny SCSI Hackaday project - https://hackaday.io/project/18974/logs?sort=oldest
 - Tiny SCSI source code - https://bitbucket.org/tinyscsi/tinyscsiemulator/src/master/
 - Dayna Port Pictures, software & docs - http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/
@@ -70,15 +194,4 @@ sudo brctl addif rascsi_bridge ras0
 - "FreeMint" Driver Implementation: https://github.com/freemint/freemint/tree/master/sys/sockets/xif/daynaport
 - Setup instructions: https://sites.google.com/site/probehouse/networking-the-atari/networking-the-atari-st
 
-# Models/variants
-https://web.archive.org/web/19961102041639/http://www.dayna.com/Dayna/techsup/troubleshooting/scsitrouble.html
-
-- DP0800	DaynaPORT SCSI/Link - BNC & AUI - Desktop
-- DP0801	DaynaPORT SCSI/Link-T - 10BASE-T & AUI - Desktop
-- DP0802	[DaynaPORT SCSI/Link-3 -	10BASE-T, BNC & AUI - Desktop](https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html)
-- DP0810	DaynaPORT SCSI/Link PB - BNC & AUI - PowerBooks
-- DP0811	DaynaPORT SCSI/Link-T PB - 10BASE-T & AUI - PowerBooks
-- DP0812	[DaynaPORT SCSI/Link-3 PB - 10BASE-T, BNC & AUI - PowerBooks](https://web.archive.org/web/19961102041354/http://www.dayna.com/Dayna/specsheets/scsilink3.html)
-- DP0901	[Pocket SCSI/Link-T - 10BASE-T - Desktop & PowerBooks](https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html)
-- DP0902	[Packet SCSI/Link-M - 10BASE-T & BNC - Desktop & PowerBooks](https://web.archive.org/web/19961102041346/http://www.dayna.com/Dayna/specsheets/pktscsi.html)
 
