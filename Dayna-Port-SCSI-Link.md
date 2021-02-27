@@ -175,6 +175,9 @@ In theory, the DaynaPort SCSI/Link emulation should also work with the MiNT driv
 
 <a href="images/daynaport_scsiprobe.jpg"><img src="images/daynaport_scsiprobe.jpg" alt="Scsiprobe screenshot" width="200"></a>
 - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
+- For debugging on a Mac, [AG Net Tools](https://macintoshgarden.org/apps/ag-net-tools) will be your best friend. It includes utilities that report the current network configuration, ping, trace route, etc. 
+
+<a href="images/agnettools.png"><img src="images/agnettools.png" alt="AGNetTools" width="200"></a>
 
 # Other background Info
 
