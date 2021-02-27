@@ -152,6 +152,7 @@ This application will verify that you have the drivers correctly instaled and th
 The Hardware Diagnostics tool will disable the DaynaPort interface. **You MUST reboot your Mac after running this utility.** Any ongoing network communication will be interrupted.
 
 When you first launch the application, it will warn you that you MUST reboot after running it. 
+
 <a href="images/daynaport_hw_diagnostics_warning.jpg"><img src="images/daynaport_hw_diagnostics_warning.jpg" alt="Hw Diagnostics Warning" width="200"></a>
 
 After you click Continue, it may take a few seconds for the diagnostics to run. When they complete, you should see something resembling this:
@@ -165,6 +166,7 @@ In theory, the DaynaPort SCSI/Link emulation should also work with the MiNT driv
 # Troubleshooting and limitations
 - Right now, the DaynaPort SCSI/Link simulation is hard coded to use a specific MAC address. Only use one of these on any network at a time (for now)
 - SCSIProbe can see that something is there, but only returns it as a dot. SCSIProbe doesn't understand the Inquiry response. (The real Daynaport is the same way)
+
 <a href="images/daynaport_scsiprobe.jpg"><img src="images/daynaport_scsiprobe.jpg" alt="Scsiprobe screenshot" width="200"></a>
 - Most wifi routers will prevent multiple MAC addresses from using the same wifi radio. You will likely need to set up NAT on your Raspberry Pi to get this work.
 
