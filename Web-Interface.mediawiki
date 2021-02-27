@@ -9,16 +9,16 @@ __TOC__
 
 These instructions assume you've worked through the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] and [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] articles. If you have not done so already, start [https://github.com/akuker/RASCSI/wiki/Setup-Instructions here], as there are dependencies in this article that rely on those instructions being completed already.
 
-The RaSCSI web interface is written in PHP and served up with the Apache HTTP Server. Information on PHP can be found [https://en.wikipedia.org/wiki/PHP here], while information on the Apache HTTP Server can be found [https://en.wikipedia.org/wiki/Apache_HTTP_Server here].
+The RaSCSI web interface is written in Python and served up with NGINX Server.
 
 NOTE: This process is not required if you've ran `easyinstall.sh`
 
-'''1.''' To install Apache and PHP, run the following commands
+'''1.''' To install dependencies for the web interface:
 ```
-sudo apt install genisoimage python3 python3-venv nginxy
+sudo apt install genisoimage python3 python3-venv nginx
 ```
 
-'''2.''' With Apache and PHP installed, next is to update the sudoers list. This gives Apache the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
+'''2.''' Gives nginx the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
 
 ```
 sudo visudo
@@ -52,7 +52,7 @@ www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
 
 The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document. If you haven't done so already, follow the instructions in the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup] document before proceeding.
 
-For Apache to have permissions to read and write to /home/pi/images, we will adjust permissions on <code>/home/pi/images</code> and add the <code>www-data</code> account to the <code>pi</code> group. Run the following command to make these changes.
+For NGINX to have permissions to read and write to /home/pi/images, we will adjust permissions on <code>/home/pi/images</code> and add the <code>www-data</code> account to the <code>pi</code> group. Run the following command to make these changes.
 
 ```
 chmod -R 775 /home/pi/images
