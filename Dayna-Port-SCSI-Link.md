@@ -41,6 +41,12 @@ sudo systemctl start rascsi
 
 ## Wired Raspberry Pi Setup
 *Only use this section if your Raspberry Pi is connected to a wired network that uses DHCP to assign addresses*
+
+In this section, we're going to reconfigure the network so that eth0 is just an interface to the outside world, but does not have any "Layer 3" functions. 
+|Before   | After  |
+|---------|--------|
+| <a href="images/daynaport_wired_network_before.png"><img src="images/daynaport_wired_network_before.png" alt="Network Before" width="200"></a>        |  <a href="images/daynaport_wired_network_configured.png"><img src="images/daynaport_wired_network_configured.png" alt="Network After" width="200"></a>      |
+
 - Set up linux networking: In this step we will be re-configuring the network to use a bridge device named `rascsi_bridge`
 
   - Copy the bridge configuration to `/etc/network/interfaces.d/`
