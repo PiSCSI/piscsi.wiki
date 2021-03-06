@@ -54,7 +54,7 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
   sudo apt install -y i2c-tools
 * Enable i2c
   sudo raspi-config
-  Select 5 “Interfacing Options”
+  Select 3 “Interfacing Options”
   Highlight the “I2C” option and activate “<Select>”
   reboot
 * Verify your screen is connected
