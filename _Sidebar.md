@@ -4,9 +4,9 @@
 * Initial Setup
   * [Assembly](./Assembly)
   * [Connecting the RaSCSI](./Connecting-the-RaSCSI)
+  * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
-  * [Setup Instructions](./Setup-Instructions)
 * Documentation
   * [Hardware Versions](./Hardware-Versions)
   * [Web Interface](./Web-Interface)
