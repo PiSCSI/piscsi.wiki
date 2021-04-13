@@ -1,0 +1,19 @@
+The Radius PowerView is an external graphics card built on a TMS34010 that has SCSI-in, SCSI-out, and then VGA and DB-15 connectors for you to hook up a PC or Mac monitor to it.
+
+They were all powered by the TMS34010 CPU, a 32bit CPU/GPU hybrid designed by TI in 1986. They ran it at 6.25mhz.
+
+_The Aura Scuzzygraph, Radius PowerView, and Radius SuperView external SCSI graphics cards for Apple Macintosh computers are based on the TMS34010._
+https://en.wikipedia.org/wiki/TMS34010
+
+
+
+
+
+***
+References:
+
+- https://twitter.com/Foone/status/1273041667961040897
+- https://en.wikipedia.org/wiki/TMS34010
+- Masters Thesis: https://ttu-ir.tdl.org/bitstream/handle/2346/13183/31295005958391.pdf;sequence=1
+- MAME TMS34010 Simulator: https://github.com/MisterTea/MAMEHub/blob/master/Sources/Emulator/src/emu/cpu/tms34010/tms34010.c
+- TMS34010 Article: https://www.computer.org/publications/tech-news/chasing-pixels/Famous-Graphics-Chips-IBMs-professional-graphics-the-PGC-and-8514A/Famous-Graphics-Chips-TI-TMS34010-and-VRAM
