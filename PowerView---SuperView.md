@@ -5,7 +5,10 @@ They were all powered by the TMS34010 CPU, a 32bit CPU/GPU hybrid designed by TI
 _The Aura Scuzzygraph, Radius PowerView, and Radius SuperView external SCSI graphics cards for Apple Macintosh computers are based on the TMS34010._
 https://en.wikipedia.org/wiki/TMS34010
 
-
+![](https://pbs.twimg.com/media/EarBuJqUcAAcZhW?format=jpg&name=900x900)
+![](https://pbs.twimg.com/media/Eaq_N7GVAAAyyLE?format=jpg&name=large)
+![](https://pbs.twimg.com/media/EarBDHgUcAAwiNa?format=jpg&name=large)
+![](https://pbs.twimg.com/media/EarAjYbUEAA668V?format=png&name=small)
 
 
 
