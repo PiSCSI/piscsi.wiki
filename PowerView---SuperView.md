@@ -20,3 +20,5 @@ References:
 - Masters Thesis: https://ttu-ir.tdl.org/bitstream/handle/2346/13183/31295005958391.pdf;sequence=1
 - MAME TMS34010 Simulator: https://github.com/MisterTea/MAMEHub/blob/master/Sources/Emulator/src/emu/cpu/tms34010/tms34010.c
 - TMS34010 Article: https://www.computer.org/publications/tech-news/chasing-pixels/Famous-Graphics-Chips-IBMs-professional-graphics-the-PGC-and-8514A/Famous-Graphics-Chips-TI-TMS34010-and-VRAM
+- TMS34010 Graphics Library manual: https://www.ti.com/lit/ug/spvu027/spvu027.pdf
+- TMS34010 Users Guide: https://fabiensanglard.net/nbajamte/t34010_user_guide.pdf
