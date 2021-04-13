@@ -22,3 +22,5 @@ References:
 - TMS34010 Article: https://www.computer.org/publications/tech-news/chasing-pixels/Famous-Graphics-Chips-IBMs-professional-graphics-the-PGC-and-8514A/Famous-Graphics-Chips-TI-TMS34010-and-VRAM
 - TMS34010 Graphics Library manual: https://www.ti.com/lit/ug/spvu027/spvu027.pdf
 - TMS34010 Users Guide: https://fabiensanglard.net/nbajamte/t34010_user_guide.pdf
+- TMS34010 Data Sheet: http://www.farnell.com/datasheets/84292.pdf
+- 68kmla discussion: https://68kmla.org/forums/topic/52647-so-what-is-a-scuzzygraph-exactly/
