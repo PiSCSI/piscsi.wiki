@@ -12,7 +12,6 @@
   * [Web Interface](./Web-Interface)
   * [Benchmarks](./Benchmarks)
   * [Compatibility](./Compatibility)
-  * [Configuring DaynaPort (Only in the daynaport3 branch!)](./Dayna-Port-SCSI-Link)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)
