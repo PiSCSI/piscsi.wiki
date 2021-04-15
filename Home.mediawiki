@@ -13,7 +13,7 @@ __TOC__
 = Introduction and history =
 RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site is in Japanese, a PDF version translated to English can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
 
-The purpose of this repository is to take the awesome work by GIMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases updates, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
+The purpose of this repository is to take the awesome work by GIMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases update, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 
 RaSCSI could potentially work with other retro PCs that support SCSI, but as of September 2020, testing is primarily performed against Macs. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
@@ -112,7 +112,7 @@ Through the amazing efforts of akuker, the RaSCSI boards can be purchased fully 
 |}
 
 == Assembling your own ==
-For those who have purchased the diy kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] page for instructions on building your own RaSCSI board. 
+For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] page for instructions on building your own RaSCSI board. 
 
 == Alternate Connection Method ==
 Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
@@ -139,7 +139,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 = Additional Information =
 
 == What is 68kmla? ==
-[https://68kmla.org/forums/ 68kmla] is the “Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/forums/index.php?app=forums&module=forums&controller=topic&id=30399&app=forums&module=forums&id=30399 part of a forum thread]. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
+[https://68kmla.org/forums/ 68kmla] is the “68k Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/forums/index.php?app=forums&module=forums&controller=topic&id=30399&app=forums&module=forums&id=30399 part of a forum thread]. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc)
 
 == Who is XReyRobert? ==
 XReyRobert was the first one to check in the RaSCSI source code into GitHub. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
