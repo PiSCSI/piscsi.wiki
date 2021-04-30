@@ -65,6 +65,12 @@ I don't have a report of what it looks like with a 21MB disk in the drive becaus
       + Response Data Format = 2
 ```
 
+## Driver
+
+MacOS 6+ driver can be found on the [driver page at vintageapple.org](https://vintageapple.org/macdrivers/disk.shtml).
+
+GS/OS driver can be found on [MacGUI.com](https://macgui.com/downloads/?file_id=11793).
+
 ## Other Notes
 
 Some models have automatic eject (my model Io20S rev PP33 does), but not all.
@@ -75,7 +81,4 @@ The drive cannot read 720KB PC floppies nor 800KB Mac GCR floppies. Iomega was r
 
 If Iomega Zip/Jaz utils are installed they will recognize the drive as an Iomega device but they can't do much with it.
 
-## TODO
-
-* [ ] Find public download link for driver or upload
 
