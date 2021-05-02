@@ -169,6 +169,8 @@ too new to use as a reference?)]
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-2.html Inside Macintosh "devices" mirror]
 
+[http://www.pioneerelectronics.com/pio/pe/images/portal/cit_3424/11898459DVDCommandSet.pdf DVD Command Set]
+
 Mirror of Apple's original SCSI Manager documentation  
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-119.html OG SCSI Manager]
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-151.html SCSI Manager 4.3]
