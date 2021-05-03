@@ -10,7 +10,36 @@ https://en.wikipedia.org/wiki/TMS34010
 ![](https://pbs.twimg.com/media/EarBDHgUcAAwiNa?format=jpg&name=large)
 ![](https://pbs.twimg.com/media/EarAjYbUEAA668V?format=png&name=small)
 
+# Radius Powerview Details
+## Command Set
 
+## Inquiry Response
+Output from [TattleTech 2.17](https://macintoshgarden.org/apps/tattletech):
+```
+¥ SCSI Device# = 3
+   × Device Status = Device Connected
+   × Name = NA
+   × Driver# = -36
+   × Type = 3   (Processor)
+   × Manufacturer = RADIUS
+   × Product = PowerView
+   × Revision = V1.0
+   × ROM Revision = 47D62000408001F7
+   × Device Attributes :
+      + ANSI Compliant = Yes  (SCSI 1)
+      + ECMA-111 Compliant = No
+      + ISO IS 9316 Compliant = No
+      + Wide SCSI (32-bit Transfers) = No
+      + Wide SCSI (16-bit Transfers) = No
+      + Fast SCSI (Synchronous Transfers) = No
+      + Linked Commands = No
+      + Tagged Command Queuing = No
+      + Soft Reset = No
+      + Relative Addressing = No
+      + Terminate I/O Process = No
+      + Asynchronous Event Notification = No
+      + Response Data Format = 1
+```
 
 ***
 References:
