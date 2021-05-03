@@ -31,8 +31,10 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 
 * Repeat for all of the other data and control signals
 
-{|
+ raspi-gpio set <GPIO> op dh # <Signal> output should be around 3v
+ raspi-gpio set <Signal> op dl # <Signal> output should be around 0v
 
+{|
 |Signal   
 |GPIO 
 |Direction Control 
