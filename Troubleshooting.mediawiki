@@ -160,5 +160,13 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 
 
 = Software =
+== Duplicate ID ==
+This is a known bug with the RaSCSI software. You can mitigate it by changing IDs around. 
+* For example,
+ ID 1 - RaSCSI-Boot.hda 
+ ID 2 - DaynaPort SCSI/Link 
 
-
+* would become
+ ID 0 - RaSCSI-Boot.hda
+ ID 1 - DaynaPort SCSI/Link
+This bug will be fixed in a future update. I've seen the most success attaching the DaynaPort on ID 1, as ID 2 gave me the Duplicate ID error. This only seems to be happening with the DaynaPort device. 
