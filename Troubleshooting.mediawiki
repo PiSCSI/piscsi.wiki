@@ -31,6 +31,127 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 
 * Repeat for all of the other data and control signals
 
-# Software 
+{|
+
+|Signal   
+|GPIO 
+|Direction Control 
+|Direction: Pi->SCSI     
+| Direction: SCSI->PI    
+|- 
+|D0 
+|10
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D1 
+|11
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D2 
+|12
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D3 
+|13
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D4 
+|14
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D5 
+|15
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D6 
+|16
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|D7 
+|17
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|DP 
+|18
+|DTD (GPIO 8)
+|<code>raspi-gpio set 8 op dl</code> 
+|<code>raspi-gpio set 8 op dh</code> 
+|- 
+|I/O
+|25
+|TAD (GPIO 7)
+|<code>raspi-gpio set 7 op dh</code> 
+|<code>raspi-gpio set 7 op dl</code> 
+|- 
+|REQ
+|15
+|TAD (GPIO 7)
+|<code>raspi-gpio set 7 op dh</code> 
+|<code>raspi-gpio set 7 op dl</code> 
+|- 
+|C/D
+|18
+|TAD (GPIO 7)
+|<code>raspi-gpio set 7 op dh</code> 
+|<code>raspi-gpio set 7 op dl</code> 
+|- 
+|MSG
+|23
+|TAD (GPIO 7)
+|<code>raspi-gpio set 7 op dh</code> 
+|<code>raspi-gpio set 7 op dl</code> 
+|- 
+|BSY
+|26
+|TAD (GPIO 7)
+|<code>raspi-gpio set 7 op dh</code> 
+|<code>raspi-gpio set 7 op dl</code> 
+|- 
+|SEL
+|27
+|IND (GPIO 6)
+|<code>raspi-gpio set 6 op dh</code> 
+|<code>raspi-gpio set 6 op dl</code> 
+|- 
+|RST
+|20
+|IND (GPIO 6)
+|<code>raspi-gpio set 6 op dh</code> 
+|<code>raspi-gpio set 6 op dl</code> 
+|- 
+|ACK
+|21
+|IND (GPIO 6)
+|<code>raspi-gpio set 6 op dh</code> 
+|<code>raspi-gpio set 6 op dl</code> 
+|- 
+|ATN
+|19
+|IND (GPIO 6)
+|<code>raspi-gpio set 6 op dh</code> 
+|<code>raspi-gpio set 6 op dl</code> 
+|-
+|}
+
+
+
+
+= Software =
 
 
