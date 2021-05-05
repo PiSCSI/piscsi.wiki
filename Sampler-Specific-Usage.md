@@ -51,21 +51,41 @@ We are actively working to get a groovy 3d printed case designed.  Sitting expos
 
 ### Can I mount it inside the sampler?
 
-Sure, but it will probably be better to keep it outside where it can stay fully ventilated.  This is healthy for both the raSCSI and your sampler.
+Sure you could probably figure out how to do this and you'd need to either drill holes or create a custom mount for the floppy bay. Even after all that it is better to keep it outside where the raSCSI can stay cooler - this is healthy for both the raSCSI and your sampler.
 
 ### What SD card should I buy?
 
-A CD-ROM image will have a maximum size of 650MB but most are in the 200-300MB range.  If you want to store 100 CD-ROM images on the Raspberry Pi and a dozen virtual hard drives then a 64 GB SD card will give you room to spare.  A 32 GB card will give you a comfortable amount of space, and 128GB or more will let you store a vast amount of content.
+At the time of writing this, amazon.com is selling a 64GB Sandisk Ultra microSD card for $12, 128GB for $20, and 256GB for $35.  At those prices the 64GB is a no-brainer for a well-spec'ed raSCSI setup.  
 
-Remember that there is an awesome web admin interface that lets you transfer files directly onto the Raspberry Pi, so it's very easy to swap out CD-ROM images if you have a very large library stored on another computer somewhere.  You could also hook up an external USB 3.0 hard drive if you bought the Raspberry Pi 4B and use that as your raSCSI image library location.
+The OS and raSCSI software will take a little over 8GB, leaving you the balance of the card to store disk images.
 
-It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards. Also be aware that counterfeit name-brand SD cards are more common than you might think on auction sites.  Generally speaking, you get what you pay for.
+A CD-ROM image will have a maximum size of 650MB but most are in the 200-300MB range. Roland CD-ROM's are a little different as for some strange reason they specified that all discs must fill up the empty space with zeros, so they're all 650MB no matter what. Let's also assume that the average hard drive for sampler use is 500MB - you can definitely have larger drives but most older samplers don't have folder/subfolder implementations and it's a PITA to scroll through hundreds of banks/multis/programs to find what you're looking for.
+
+Using that logic, a 64GB SD card will give you roughly 56GB of storage.  Let's be conservative and round that down to 52GB so we're not completely running out of space.  52GB will let you store 10 virtual hard drives and 188 CD-ROM images.
+
+If that's not enough for you, spend the extra $8 on the 128GB card and you'll have enough capacity for 20 virtual hard drives and over 400 CD-ROM images.
+
+Also remember that raSCSI has an awesome web admin interface that lets you transfer files directly onto the Raspberry Pi, so it's very easy to swap out CD-ROM images if you have a very large library stored on another computer somewhere.  You could also hook up an external USB 3.0 hard drive if you bought the Raspberry Pi 4B and use that as your local high-speed raSCSI image library location.
+
+It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards, and counterfeit name-brand SD cards are more common than you might think on auction sites.  Generally speaking, you get what you pay for.
 
 ### Can I connect multiple samplers at once?
 
+Sure, the SCSI bus can handle up to eight devices at once with no limitations on what those devices are. Just make sure that everything has a unique SCSI ID, both ends of the chain are terminated, then go to town.  
+
+You could connect two Roland S-760 samplers at ID's 6 and 7, a raSCSI configured with two virtual Roland-formatted hard drives at ID's 0 and 1, then four Roland CD-ROM images from the same raSCSI at ID's 2, 3, 4, and 5.
+
+You could also connect a Kurzweil K2000 as ID 0, an e-mu E6400 Classic as ID 2, an Akai S1000 as ID 4, and a Yamaha A4000 as ID 6.  Then set up the raSCSI with a Kurzweil hard drive on ID 1, an e-mu drive on ID 3, and Akai drive on ID 5, and a Yamaha drive on ID 7.  Of course you'd need a number of SCSI Y-splitters and none of the samplers could access the drives that are formatted using another file system (i.e. Akai can't read Kurzweil) but this is completely possible with only one raSCSI in the chain.
+
+The one universal caution was always to not allow two devices to write to the same SCSI hard drive at the same time, but with a raSCSI there's no danger of physical drive damage so maybe we should test that too.
 
 ### Can I connect my old Zip/Jaz/Hard Drive/CD-ROM at the same time?
 
+Completely 100% totally A-OK.  
+
+If you have content from an old 1GB external hard drive that you'd like to back up, just create a virtual 1GB hard drive in the raSCSI and mount it to a free SCSI ID.  Then use your sampler to copy all of the files from the physical drive to the virtual drive.
+
+You could use the same method to copy content from your favorite physical CD-ROM's or Zip Disks and consolidate them on a virtual hard drive.  Then put them in a box in that dark corner of the garage no one ever looks at, give them to the local tech-friendly recycle depot, or sell them on ebay to people who have never heard of raSCSI.
 
 ### How is this different from a SCSI2SD? What about the BlueSCSI?
 
