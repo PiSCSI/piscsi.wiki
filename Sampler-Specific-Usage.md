@@ -141,11 +141,37 @@ EX5|ver|-|-|Not tested
 Sampler|e-mu E-Synth Ultra (EOS 4.7)
 Sample Library|e-mu Formula 4000 Analog Odyssey
 Raspberry Pi|4B 8GB, Pi Zero
-SD Card|Sandisk Ultra
+SD Card|Sandisk Ultra 32GB
 
-Device|Analog Odyssey (32 MB)|Vintage Combo (16 MB)|Moog Synths (8MB)
+Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 ---|---|---|---
 raSCSI (4B 8GB)|0:31|0:17|0:09
 raSCSI (pi Zero)|0:33|0:19|0:09
 SCSI2SD 5.5|0:58|0:31|0:16
 SCSI2SD 6.0|0:26|0:15|0:08
+
+-|Configuration
+---|---
+Sampler|e-mu E-Synth Classic (EOS 4.62)
+Sample Library|e-mu Formula 4000 Analog Odyssey
+Raspberry Pi|4B 8GB
+SD Card|Sandisk Ultra 32GB
+
+Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
+---|---|---|---
+raSCSI|0:50|0:30|0:16
+SCSI2SD 5.5|1:10|0:41|0:21
+SCSI2SD 6.0|0:51|0:32|0:16
+
+-|Configuration
+---|---
+Sampler|e-mu ESI-4000 Turbo (v 3.02)
+Sample Library|e-mu Formula 4000 Analog Odyssey
+Raspberry Pi|4B 8GB
+SD Card|Sandisk Ultra 32GB
+
+Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
+---|---|---|---
+raSCSI|1:40|0:53|0:27
+SCSI2SD 5.5|1:39|0:53|0:27
+SCSI2SD 6.0|1:39|0:53|0:27
