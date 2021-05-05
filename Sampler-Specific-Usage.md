@@ -14,7 +14,7 @@
 
 3. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
 
-## Is a case available?
+### Is a case available?
 
 At this time there are no cases suitable for raSCSI mounting.  An optimal case would have these features:
 
@@ -141,8 +141,8 @@ Sample Library|e-mu Formula 4000 Analog Odyssey
 Sampler|e-mu E-Synth Ultra EOS 4.7
 Raspberry Pi|4B 8GB, Pi Zero
 SD Card|Sandisk Ultra
-Bank (Size)|Analog Odyssey (32 MB)
 
+Bank (Size)|Analog Odyssey (32 MB)
 Device|Load Time
 ---|---
 raSCSI (4B 8GB)|0:31
@@ -150,13 +150,18 @@ raSCSI (pi Zero)|0:33
 SCSI2SD 5.5|0:58
 SCSI2SD 6.0|0:26
 
-Vintage Combo 16MB
-raSCSI - 0:17
-raSCSI on pi Zero - 0:19
-SCSI2SD 5.5 - 0:31
-SCSI2SD 6.0 - 0:!5
-Moog Synths 8MB
-raSCSI - 0:09
-raSCSI on pi Zero - 0:09
-SCSI2SD 5.5 - 0:16
-SCSI2SD 6.0 - 0:08
+Bank (Size)|Vintage Combo (16 MB)
+Device|Load Time
+---|---
+raSCSI (4B 8GB)|0:17
+raSCSI (pi Zero)|0:19
+SCSI2SD 5.5|0:31
+SCSI2SD 6.0|0:!5
+
+Bank (Size)|Moog Synths (8MB)
+Device|Load Time
+---|---
+raSCSI (4B 8GB)|0:09
+raSCSI (pi Zero)|0:09
+SCSI2SD 5.5|0:16
+SCSI2SD 6.0|0:08
