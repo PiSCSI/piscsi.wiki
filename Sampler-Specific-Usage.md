@@ -136,6 +136,8 @@ EX5|ver|-|-|Not tested
 
 # Performance Tests
 
+##e-mu Tests
+
 -|Configuration
 ---|---
 Sampler|e-mu E-Synth Ultra (EOS 4.7)
