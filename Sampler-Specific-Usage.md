@@ -136,7 +136,7 @@ EX5|ver|-|-|Not tested
 
 # Performance Tests
 
-Property|Value
+ |Configuration
 ---|---
 Sampler|e-mu E-Synth Ultra (EOS 4.7)
 Sample Library|e-mu Formula 4000 Analog Odyssey
