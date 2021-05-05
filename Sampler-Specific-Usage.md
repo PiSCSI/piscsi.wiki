@@ -10,7 +10,26 @@
 
 1. A Raspberry Pi, pretty much any one will do.  The Zero +WH (with Wifi and Headers) works well, or the 4B models will provide a performance boost if you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds.
 
-2. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+2. A micro-SD card, as fast and as large as you are comfortable paying for.  
+
+3. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+
+## Is a case available?
+
+At this time there are no cases suitable for raSCSI mounting.  An optimal case would have these features:
+
+- Can hold both a Pi 4B and the expansion board, with all ports exposed and SD card access
+- Excellent ventilation, perhaps even have a mount for a small fan
+
+This case is really nice but requires custom soldering to get the RaPi connected in this compact size.  It's also limited to the Pi Zero.
+
+https://www.etsy.com/listing/937187339/macintosh-rascsi-zero-case
+
+### What SD card should I buy?
+
+A CD-ROM image will have a maximum size of 650MB but most are in the 200-300MB range.  If you want to store 100 CD-ROM images on the Raspberry Pi and a dozen virtual hard drives then a 64 GB SD card will give you room to spare.  A 32 GB card will give you a comfortable amount of space, and 128GB or more will let you store a vast amount of content.
+
+It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards. Also be aware that counterfeit name-brand SD cards are prevalent from overseas sellers.  Generally speaking, you get what you pay for.
 
 ### Can I connect multiple samplers at once?
 
@@ -20,7 +39,7 @@
 
 ### How is this different from a Gotek (or Lotharek or Nalbanov) emulator?
 
-## Should I buy the kit or preassembled version?
+### Should I buy the kit or preassembled version?
 
 
 
@@ -33,85 +52,110 @@ The tables below show the testing status for all known samplers with SCSI.  It i
 
 ### Akai S/Z Models
 
-Model|Version|Connector|Status
----|---|---|---
-S950|ver|-|Not tested
-S1000/S1000PB|ver|-|Not tested
-S1100|ver|-|Not tested
-S2800/S3000/S3200/CD3000|ver|-|Not tested
-S3000XL/S3200XL/CD3000XL|ver|-|Not tested
-S2000|ver|-|Not tested
-S5000/S6000|ver|HD50|Not tested
-Z4/Z8|ver|HD50|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+S950|ver|-|-|Not tested
+S1000/S1000PB|ver|-|-|Not tested
+S1100|ver|-|-|Not tested
+S2800/S3000/S3200/CD3000|ver|-|-|Not tested
+S3000XL/S3200XL/CD3000XL|ver|-|-|Not tested
+S2000|ver|-|-|Not tested
+S5000/S6000|ver|-|-|Not tested
+Z4/Z8|ver|-|-|Not tested
 
 ### Akai MPC
-Model|Version|Connector|Status
----|---|---|---
-MPC60/MPC60 mk2|ver|-|Not tested
-MPC3000|ver|-|Not tested
-MPC2000|ver|-|Not tested
-MPC2000XL|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+MPC60/MPC60 mk2|ver|-|-|Not tested
+MPC3000|ver|-|-|Not tested
+MPC2000|ver|-|-|Not tested
+MPC2000XL|ver|-|-|Not tested
 
 ### e-mu
-Model|Version|Connector|Status
----|---|---|---
-Emulator III|ver|DB25|Not tested
-Emulator IIIXS/XP|ver|-|Not tested
-Emulator IV Classic|3.00b|CN50|Not tested
-Emulator IV Classic|4.62|CN50|Working
-Emulator IV Ultra|4.7|CN50|Working
-Emax|ver|-|DB25|Not tested
-Emax 2|ver|DB25|Not tested
-ESI-32/ESI-4000/ESI-2000 3.02|ver|CN50|Working
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+Emulator III|ver|-|-|Not tested
+Emulator IIIXS/XP|ver|-|-|Not tested
+Emulator IV Classic|3.00b|-|-|Not tested
+Emulator IV Classic|4.62|Working
+Emulator IV Ultra|4.7|Working
+Emax|ver|-|-|Not tested
+Emax 2|ver|-|-|Not tested
+ESI-32/ESI-4000/ESI-2000 3.02|ver|Working
 
 ### Ensoniq
-Model|Version|Connector|Status
----|---|---|---
-EPS 16+|ver|-|Not tested
-ASR 10/88|ver|-|Not tested
-ASR-X/ASR-X Pro|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+EPS 16+|ver|-|-|Not tested
+ASR 10/88|ver|-|-|Not tested
+ASR-X/ASR-X Pro|ver|-|-|Not tested
 
 ### Fairlight
-Model|Version|Connector|Status
----|---|---|---
-CMI|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+CMI|ver|-|-|Not tested
 
 
 ### Kurzweil
-Model|Version|Connector|Status
----|---|---|---
-K2000|ver|-|Not tested
-K2500|ver|-|Not tested
-K2600/K2661|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+K2000|ver|-|-|Not tested
+K2500|ver|-|-|Not tested
+K2600/K2661|ver|-|-|Not tested
 
 ### Peavey
-Model|Version|Connector|Status
----|---|---|---
-SP/SP Plus/SXII|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+SP/SP Plus/SXII|ver|-|-|Not tested
 
 
 ### Roland
-Model|Version|Connector|Status
----|---|---|---
-S-550|ver|-|Not tested
-W-30|ver|-|Not tested
-S-750/S-770|ver|-|Not tested
-S-760|ver|-|Not tested
-SP-700|ver|-|Not tested
-DJ-70mk2|ver|-|Not tested
-XV-5080|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+S-550|ver|-|-|Not tested
+W-30|ver|-|-|Not tested
+S-750/S-770|ver|-|-|Not tested
+S-760|ver|-|-|Not tested
+SP-700|ver|-|-|Not tested
+DJ-70mk2|ver|-|-|Not tested
+XV-5080|ver|-|-|Not tested
 
 ### Synclavier
-Model|Version|Connector|Status
----|---|---|---
-Synclavier|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+Synclavier|ver|-|-|Not tested
 
 
 ### Yamaha
-Model|Version|Connector|Status
----|---|---|---
-A3000|ver|-|Not tested
-A4000/A5000|ver|-|Not tested
-EX5|ver|-|Not tested
+Model|Version|Connector|Max HD Size|Status
+---|---|---|---|---
+A3000|ver|-|-|Not tested
+A4000/A5000|ver|-|-|Not tested
+EX5|ver|-|-|Not tested
 
 
+# Performance Tests
+
+Sample Library|e-mu Formula 4000 Analog Odyssey
+Sampler|e-mu E-Synth Ultra EOS 4.7
+Raspberry Pi|4B 8GB, Pi Zero
+SD Card|Sandisk Ultra
+
+### Bank (Size)|Analog Odyssey (32 MB)
+Device|Load Time
+---|---
+raSCSI (4B 8GB)|0:31
+raSCSI (pi Zero)|0:33
+SCSI2SD 5.5|0:58
+SCSI2SD 6.0|0:26
+
+Vintage Combo 16MB
+raSCSI - 0:17
+raSCSI on pi Zero - 0:19
+SCSI2SD 5.5 - 0:31
+SCSI2SD 6.0 - 0:!5
+Moog Synths 8MB
+raSCSI - 0:09
+raSCSI on pi Zero - 0:09
+SCSI2SD 5.5 - 0:16
+SCSI2SD 6.0 - 0:08
