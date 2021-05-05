@@ -136,7 +136,7 @@ EX5|ver|-|-|Not tested
 
 # Performance Tests
 
-Sample Library|e-mu Formula 4000 Analog Odyssey
+#Sample Library#|e-mu Formula 4000 Analog Odyssey
 ---|---
 Sampler|e-mu E-Synth Ultra EOS 4.7
 Raspberry Pi|4B 8GB, Pi Zero
@@ -145,6 +145,6 @@ SD Card|Sandisk Ultra
 Device|Analog Odyssey (32 MB)|Vintage Combo (16 MB)|Moog Synths (8MB)
 ---|---|---|---
 raSCSI (4B 8GB)|0:31|0:17|0:09
-raSCSI (pi Zero)|0:33|0:19
-SCSI2SD 5.5|0:58|0:31|0:09
-SCSI2SD 6.0|0:26|0:15||0:08
+raSCSI (pi Zero)|0:33|0:19|0:09
+SCSI2SD 5.5|0:58|0:31|0:16
+SCSI2SD 6.0|0:26|0:15|0:08
