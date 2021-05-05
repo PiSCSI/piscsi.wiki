@@ -4,6 +4,8 @@
 
 This is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
 
+The benefits of using a raSCSI are:
+
 * Easy to use with a web-based admin interface
 * Low cost ($60 for a basic setup, $150 for a high-end setup)
 * Use wifi to transfer and back up files
@@ -16,6 +18,7 @@ If you want to learn more about the best mass storage solution for vintage sampl
 
 ### Where do I buy one?
 
+The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get.
 
 https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 
