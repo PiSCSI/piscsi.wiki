@@ -142,26 +142,9 @@ Sampler|e-mu E-Synth Ultra EOS 4.7
 Raspberry Pi|4B 8GB, Pi Zero
 SD Card|Sandisk Ultra
 
-Bank (Size)|Analog Odyssey (32 MB)
-Device|Load Time
----|---
-raSCSI (4B 8GB)|0:31
-raSCSI (pi Zero)|0:33
-SCSI2SD 5.5|0:58
-SCSI2SD 6.0|0:26
-
-Bank (Size)|Vintage Combo (16 MB)
-Device|Load Time
----|---
-raSCSI (4B 8GB)|0:17
-raSCSI (pi Zero)|0:19
-SCSI2SD 5.5|0:31
-SCSI2SD 6.0|0:!5
-
-Bank (Size)|Moog Synths (8MB)
-Device|Load Time
----|---
-raSCSI (4B 8GB)|0:09
-raSCSI (pi Zero)|0:09
-SCSI2SD 5.5|0:16
-SCSI2SD 6.0|0:08
+Device|Analog Odyssey (32 MB)|Vintage Combo (16 MB)|Moog Synths (8MB)
+---|---|---|---
+raSCSI (4B 8GB)|0:31|0:17|0:09
+raSCSI (pi Zero)|0:33|0:19
+SCSI2SD 5.5|0:58|0:31|0:09
+SCSI2SD 6.0|0:26|0:15||0:08
