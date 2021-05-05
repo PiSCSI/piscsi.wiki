@@ -108,14 +108,14 @@ MPC2000XL|ver|-|-|Not tested
 ### e-mu
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
-Emulator III|ver|-|-|Not tested
-Emulator IIIXS/XP|ver|-|-|Not tested
-Emulator IV Classic|3.00b|-|-|Not tested
-Emulator IV Classic|4.62|Working
-Emulator IV Ultra|4.7|Working
-Emax|ver|-|-|Not tested
-Emax II|ver|-|-|Not tested
-ESI-32/ESI-4000/ESI-2000 3.02|ver|Working
+Emulator III|ver|DB25|-|Not tested
+Emulator IIIXS/XP|ver|CN50|-|Not tested
+Emulator IV Classic|3.00b|CN50|-|Not tested
+Emulator IV Classic|4.62|CN50|-|Working
+Emulator IV Ultra|4.7|CN50|-|Working
+Emax|ver|Plus 1.0|DB25|-|Not tested
+Emax II|2.14|DB25|-|Not tested
+ESI-32/ESI-4000/ESI-2000|3.02|CN50|Working
 
 ### Ensoniq
 Model|Version|Connector|Max HD Size|Status
