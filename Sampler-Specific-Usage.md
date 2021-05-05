@@ -136,7 +136,7 @@ EX5|ver|-|-|Not tested
 
 # Performance Tests
 
-Sampler|e-mu E-Synth Ultra EOS 4.7
+e-mu E-Synth Ultra (EOS 4.7)
 ---|---
 Sample Library|e-mu Formula 4000 Analog Odyssey
 Raspberry Pi|4B 8GB, Pi Zero
