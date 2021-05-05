@@ -21,19 +21,24 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 
 ### What else will I need?
 
-1. A Raspberry Pi host computer, the Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B.  
+**1 - A Raspberry Pi Host Computer**
+The Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B that fits your budget.  
 
 Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
 
 Current Raspberry Pi computers are found on the [RaPi project's product page](https://www.raspberrypi.org/products/).
 
-2. The power supply is sold separately, you can include this when you purchase the Raspberry Pi or you can use a USB cable that you already own.  Make sure you check the connector that matches the Raspberry Pi you will be using.
+**2 - USB Power Supply**
+This is sold separately, you can include this when you purchase the Raspberry Pi or you can use a USB cable that you already own.  Make sure the connector matches the specific Raspberry Pi you will be using.
 
-3. A micro-SD card, as fast and as large as you are comfortable paying for.
+**3 - Micro-SD card**
+As fast and as large as you are comfortable buying, minimum recommended is 16GB.
 
-4. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+**4 - SCSI cable**
+Check the tables below to see which cable you need for your sampler(s).  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
 
-To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once set up you can put all those away.
+**5 - Keyboard, Mouse, Monitor for setup**
+To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once it's set up you can put all those away.
 
 ### Is a case available?
 
