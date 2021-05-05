@@ -31,7 +31,7 @@ Akai S/Z Samplers##
 |-
 |Z4/Z8
 |Not tested
-}
+|}
 
 
 
