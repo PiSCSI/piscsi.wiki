@@ -57,7 +57,7 @@ Sure, but it will probably be better to keep it outside where it can stay fully 
 
 A CD-ROM image will have a maximum size of 650MB but most are in the 200-300MB range.  If you want to store 100 CD-ROM images on the Raspberry Pi and a dozen virtual hard drives then a 64 GB SD card will give you room to spare.  A 32 GB card will give you a comfortable amount of space, and 128GB or more will let you store a vast amount of content.
 
-It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards. Also be aware that counterfeit name-brand SD cards are prevalent from overseas sellers.  Generally speaking, you get what you pay for.
+It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards. Also be aware that counterfeit name-brand SD cards are more common than you might think on auction sites.  Generally speaking, you get what you pay for.
 
 ### Can I connect multiple samplers at once?
 
