@@ -5,7 +5,7 @@
 This is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
 
 * Easy to use with a web-based admin interface
-* Low cost ($60 for a basic setup with zero soldering required, $150 for a high-end setup)
+* Low cost ($60 for a basic setup, $150 for a high-end setup)
 * Use wifi to transfer and back up files
 * Effectively a CD-ROM jukebox that can manage dozens of ISO images without SD card swapping
 * Create and mount hard drive images
