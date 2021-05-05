@@ -1,18 +1,29 @@
 # FAQ
 
-### What is this?
+### What is this raSCSI thing? Why would I want one?
 
-### Why would I want
+This is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
+
+
 
 ### Where do I buy one?
 
+
+https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
+
 ### What else will I need?
 
-1. A Raspberry Pi, pretty much any one will do.  The Zero +WH (with Wifi and Headers) works well, or the 4B models will provide a performance boost if you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds.
+1. A Raspberry Pi host computer, the Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B.  
 
-2. A micro-SD card, as fast and as large as you are comfortable paying for.  
+Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
 
-3. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+2. The power supply is sold separately, you can include this when you purchase the Raspberry Pi or you can use a USB cable that you already own.  Make sure you check the connector that matches the Raspberry Pi you will be using.
+
+3. A micro-SD card, as fast and as large as you are comfortable paying for.
+
+4. A SCSI cable, check the tables below to see which cable you need.  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+
+To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once set up you can put all those away.
 
 ### Is a case available?
 
@@ -24,6 +35,8 @@ At this time there are no cases suitable for raSCSI mounting.  An optimal case w
 This case is really nice but requires custom soldering to get the RaPi connected in this compact size.  It's also limited to the Pi Zero.
 
 https://www.etsy.com/listing/937187339/macintosh-rascsi-zero-case
+
+### Can I mount it inside the 
 
 ### What SD card should I buy?
 
@@ -40,6 +53,8 @@ It should also be noted that over the years of using SD cards in samplers that g
 ### How is this different from a Gotek (or Lotharek or Nalbanov) emulator?
 
 ### Should I buy the kit or preassembled version?
+
+# Setup
 
 
 
@@ -80,7 +95,7 @@ Emulator IV Classic|3.00b|-|-|Not tested
 Emulator IV Classic|4.62|Working
 Emulator IV Ultra|4.7|Working
 Emax|ver|-|-|Not tested
-Emax 2|ver|-|-|Not tested
+Emax II|ver|-|-|Not tested
 ESI-32/ESI-4000/ESI-2000 3.02|ver|Working
 
 ### Ensoniq
