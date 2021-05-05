@@ -105,7 +105,7 @@ MPC3000|ver|-|-|Not tested
 MPC2000|ver|-|-|Not tested
 MPC2000XL|ver|-|-|Not tested
 
-### e-mu
+### E-mu
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 Emulator III|ver|DB25|-|Not tested
