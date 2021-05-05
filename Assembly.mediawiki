@@ -114,10 +114,11 @@ under Kit contents.
 
 Note that, if you put the 40-pin header on the top of RaSCSI to
 accommodate a Raspberry Pi Zero: the pin headers for the Zero 
-will need to be soldered to the bottom of the PCB (the pins should be 
-on the side without the SD card/USB ports). This is not the typical 
-location and, if you have a Zero WH model (with the header pre-soldered), 
-the pins will be on the wrong side of the board.
+will need to be soldered to the bottom of the PCB (the pins 
+should be on the side without the SD card/USB ports). This is 
+not the typical location and, if you have a Zero WH model (with 
+the header pre-soldered), the pins will be on the wrong side of 
+the board.
 
 </PRE>
 |[[images/assembly/Assembly_Options.png]]
