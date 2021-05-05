@@ -50,7 +50,7 @@ It should also be noted that over the years of using SD cards in samplers that g
 # Compatibility
 The tables below show the testing status for all known samplers with SCSI.  It is usually a good idea to update a sampler to the final firmware version as most manufacturers improved SCSI compatibility and performance significantly using these updates.
 
-### Akai S/Z Models
+### Akai S/Z
 
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
@@ -137,11 +137,12 @@ EX5|ver|-|-|Not tested
 # Performance Tests
 
 Sample Library|e-mu Formula 4000 Analog Odyssey
+---|---
 Sampler|e-mu E-Synth Ultra EOS 4.7
 Raspberry Pi|4B 8GB, Pi Zero
 SD Card|Sandisk Ultra
+Bank (Size)|Analog Odyssey (32 MB)
 
-### Bank (Size)|Analog Odyssey (32 MB)
 Device|Load Time
 ---|---
 raSCSI (4B 8GB)|0:31
