@@ -136,7 +136,7 @@ EX5|ver|-|-|Not tested
 
 # Performance Tests
 
-##e-mu Tests
+## e-mu Tests
 
 -|Configuration
 ---|---
