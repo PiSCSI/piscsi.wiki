@@ -16,12 +16,7 @@ If you want to learn more about the best mass storage solution for vintage sampl
 
 # FAQ
 
-<details><summary>CLICK ME</summary>
-<p>
-</p>
-</details>
-
-<details><summary>Where do I buy one?</summary>
+<details><summary>###Where do I buy one?</summary>
 <p>
 
 The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get.
@@ -31,7 +26,8 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 </p>
 </details>
 
-<details><summary>What else will I need?</summary>
+
+<details><summary>###What else will I need?</summary>
 <p>
 
 **1 - A Raspberry Pi Host Computer**
@@ -61,7 +57,8 @@ To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard
 </p>
 </details>
 
-<details><summary>Is a case available?</summary>
+
+<details><summary>###Is a case available?</summary>
 <p>
 
 We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistake.
