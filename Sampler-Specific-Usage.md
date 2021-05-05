@@ -115,7 +115,7 @@ Emulator IV Classic|4.62|CN50|-|Working
 Emulator IV Ultra|4.7|CN50|-|Working
 Emax|Plus 1.0|DB25|-|Not tested
 Emax II|2.14|DB25|-|Not tested
-ESI-32/ESI-4000/ESI-2000|3.02|CN50|Working
+ESI-32/ESI-4000/ESI-2000|3.02|CN50|-|Working
 
 ### Ensoniq
 Model|Version|Connector|Max HD Size|Status
