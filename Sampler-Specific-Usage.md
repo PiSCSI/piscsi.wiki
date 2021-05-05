@@ -16,6 +16,9 @@ If you want to learn more about the best mass storage solution for vintage sampl
 
 # FAQ
 
+
+***
+
 <details><summary>Where do I buy one?</summary>
 <p>
 
@@ -71,6 +74,8 @@ We are actively working to get a groovy 3d printed case designed.  Sitting expos
 </p>
 </details>
 
+***
+
 <details><summary>Can I mount it inside the sampler?</summary>
 <p>
 
@@ -79,6 +84,8 @@ Sure you could probably figure out how to do this and you'd need to either drill
 </p>
 </details>
 
+
+***
 
 <details><summary>What SD card should I buy?</summary>
 <p>
@@ -101,6 +108,8 @@ It should also be noted that over the years of using SD cards in samplers that g
 </details>
 
 
+***
+
 <details><summary>Can I connect multiple samplers at once?</summary>
 <p>
 
@@ -115,6 +124,9 @@ The one universal caution was always to not allow two devices to write to the sa
 </details>
 
 
+***
+
+
 <details><summary>Can I connect my old Zip/Jaz/Hard Drive/CD-ROM at the same time?</summary>
 <p>
 
@@ -127,11 +139,16 @@ You could use the same method to copy content from your favorite physical CD-ROM
 </details>
 
 
+***
+
+
 <details><summary>How is this different from a SCSI2SD? What about the BlueSCSI?</summary>
 <p>
 </p>
 </details>
 
+
+***
 
 
 <details><summary>How is this different from a Gotek (or Lotharek or Nalbanov) emulator?</summary>
@@ -140,11 +157,15 @@ You could use the same method to copy content from your favorite physical CD-ROM
 </details>
 
 
+***
+
 <details><summary>Should I buy the kit or preassembled version?</summary>
 <p>
 </p>
 </details>
 
+
+***
 
 # Setup
 
