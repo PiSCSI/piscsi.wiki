@@ -16,7 +16,7 @@ If you want to learn more about the best mass storage solution for vintage sampl
 
 # FAQ
 
-<details><summary> ### Where do I buy one?</summary>
+<details><summary>Where do I buy one?</summary>
 <p>
 
 
@@ -26,6 +26,8 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 
 </p>
 </details>
+
+***
 
 
 <details><summary>What else will I need?</summary>
@@ -58,6 +60,8 @@ To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard
 </p>
 </details>
 
+
+***
 
 <details><summary>Is a case available?</summary>
 <p>
