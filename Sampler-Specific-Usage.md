@@ -1,8 +1,6 @@
-# FAQ
+# Introduction
 
-### What is this raSCSI thing? Why would I want one?
-
-This is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
+The raSCSI is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
 
 The benefits of using a raSCSI are:
 
@@ -16,13 +14,25 @@ If you get comfort from the clicking and clacking and whirring of old SCSI devic
 
 If you want to learn more about the best mass storage solution for vintage samplers then you should read on.
 
-### Where do I buy one?
+# FAQ
+
+<details><summary>CLICK ME</summary>
+<p>
+</p>
+</details>
+
+<details><summary>Where do I buy one?</summary>
+<p>
 
 The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get.
 
 https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 
-### What else will I need?
+</p>
+</details>
+
+<details><summary>What else will I need?</summary>
+<p>
 
 **1 - A Raspberry Pi Host Computer**
 
@@ -48,9 +58,16 @@ Check the tables below to see which cable you need for your sampler(s).  The raS
 
 To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once it's set up you can put all those away.
 
-### Is a case available?
+</p>
+</details>
 
-We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistakte.
+<details><summary>Is a case available?</summary>
+<p>
+
+We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistake.
+
+</p>
+</details>
 
 ### Can I mount it inside the sampler?
 
