@@ -22,6 +22,7 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 ### What else will I need?
 
 **1 - A Raspberry Pi Host Computer**
+
 The Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B that fits your budget.  
 
 Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
@@ -29,29 +30,28 @@ Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/
 Current Raspberry Pi computers are found on the [RaPi project's product page](https://www.raspberrypi.org/products/).
 
 **2 - USB Power Supply**
+
 This is sold separately, you can include this when you purchase the Raspberry Pi or you can use a USB cable that you already own.  Make sure the connector matches the specific Raspberry Pi you will be using.
 
 **3 - Micro-SD card**
+
 As fast and as large as you are comfortable buying, minimum recommended is 16GB.
 
 **4 - SCSI cable**
+
 Check the tables below to see which cable you need for your sampler(s).  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
 
 **5 - Keyboard, Mouse, Monitor for setup**
+
 To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once it's set up you can put all those away.
 
 ### Is a case available?
 
-At this time there are no cases suitable for raSCSI mounting.  An optimal case would have these features:
+We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistakte.
 
-- Can hold both a Pi 4B and the expansion board, with all ports exposed and SD card access
-- Excellent ventilation, perhaps even have a mount for a small fan
+### Can I mount it inside the sampler?
 
-This case is really nice but requires custom soldering to get the RaPi connected in this compact size.  It's also limited to the Pi Zero.
-
-https://www.etsy.com/listing/937187339/macintosh-rascsi-zero-case
-
-### Can I mount it inside the 
+Sure, but it will probably be better to keep it outside where it can stay fully ventilated.  This is healthy for both the raSCSI and your sampler.
 
 ### What SD card should I buy?
 
