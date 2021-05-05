@@ -4,7 +4,15 @@
 
 This is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
 
+* Easy to use with a web-based admin interface
+* Low cost ($60 for a basic setup with zero soldering required, $150 for a high-end setup)
+* Use wifi to transfer and back up files
+* Effectively a CD-ROM jukebox that can manage dozens of ISO images without SD card swapping
+* Create and mount hard drive images
 
+If you get comfort from the clicking and clacking and whirring of old SCSI devices then the raSCSI isn't for you.  If you enjoy the thrill of wondering whether or not your Zip cartridge will save your sample editing session, we don't judge.
+
+If you want to learn more about the best mass storage solution for vintage samplers then you should read on.
 
 ### Where do I buy one?
 
@@ -16,6 +24,8 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 1. A Raspberry Pi host computer, the Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B.  
 
 Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
+
+Current Raspberry Pi computers are found on the [RaPi project's product page](https://www.raspberrypi.org/products/).
 
 2. The power supply is sold separately, you can include this when you purchase the Raspberry Pi or you can use a USB cable that you already own.  Make sure you check the connector that matches the Raspberry Pi you will be using.
 
