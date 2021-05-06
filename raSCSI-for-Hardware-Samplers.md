@@ -188,7 +188,7 @@ Everyone sees "USB Storage" and thinks "Oh this is awesome because transferring 
 
 These USB floppy emulators are perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they support.
 
-In a nutshell, raSCSI isn't comparable at all to these devices.  If you are interested in one of them for an older sampler then check out [HxC](http://hxc2001.free.fr/floppy_drive_emulator/index.html#Download_HxCFirmwareForGotek) or [FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) and don't pay a crazy price for an underpowered and oversold floppy emulator.
+In a nutshell, raSCSI is a completely different storage solution.  If you are interested in a floppy emulator for an older sampler then check out [HxC](http://hxc2001.free.fr/floppy_drive_emulator/index.html#Download_HxCFirmwareForGotek) or [FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) and don't pay a crazy price for an underpowered and oversold floppy emulator.
 
 </td></tr></table>
 </p>
