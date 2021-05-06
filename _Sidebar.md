@@ -13,6 +13,7 @@
   * [Web Interface](./Web-Interface)
   * [Benchmarks](./Benchmarks)
   * [Compatibility](./Compatibility)
+  * [Hardware Samplers](./raSCSI-for-Hardware-Samplers)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)
