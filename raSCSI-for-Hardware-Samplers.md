@@ -182,7 +182,7 @@ Blue SCSI is another new SCSI emulation device which shows a lot of promise as a
 The vendors of these floppy drive emulators can be really shady with their descriptions (we're looking at you, Nalbanov).  You might read the highly optimistic marketing fluff and come away thinking that a USB floppy emulator will solve all of your storage problems, but there are some key limitations they don't tell you about:
 
 - The floppy bus is not some data superhighway in your sampler, it's just as fast as a floppy drive which means SLOW
-- The floppy controller is still limited to 1.44MB disk images, so if you have a 4MB sample program you want to save then you have to span three (yes, three) separate image files on the USB drive
+- The floppy controller is still limited to 1.44MB disk images, so if you have a 4MB sample program you want to save then you will use three separate image files and manually switch the active image once each one is full (imagine how much fun this is with a 16MB or 32MB file)
 
 Everyone sees "USB Storage" and thinks "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you're definitely not the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
 
