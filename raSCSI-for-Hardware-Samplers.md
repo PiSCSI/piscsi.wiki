@@ -184,7 +184,7 @@ The vendors of these floppy drive emulators can be really shady with their descr
 - The floppy bus is not some data superhighway in your sampler, it's just as fast as a floppy drive which means SLOW
 - The floppy controller is still limited to 1.44MB disk images, so if you save a 4MB file you will actually need three separate floppy image files and manually switch the active image on the drive after each one is full - now just imagine how much fun this is with a 16MB or larger file
 
-Everyone sees "USB Storage" and thinks "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you're definitely not the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
+A lot of people see "USB Storage" and thinks "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you'd definitely not be the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
 
 These USB floppy emulators are perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they use. If your sampler has SCSI, you should be using a raSCSI.
 
