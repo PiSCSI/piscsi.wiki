@@ -182,13 +182,13 @@ Blue SCSI is another new SCSI emulation device which shows a lot of promise as a
 The vendors of these floppy drive emulators can be really deceptive with their descriptions (we're looking at you, Nalbantov).  You might read the highly optimistic marketing fluff and come away thinking that an expensive USB floppy emulator will solve all of your storage problems, but there are some key limitations they don't tell you about:
 
 - The floppy bus is not some data superhighway in your sampler, it's just as fast as a floppy drive which means SLOW
-- The floppy controller is still limited to 1.44MB disk images, so if you save a 4MB file you will actually need three separate floppy image files and manually switch the active image on the drive after each one is full - now just imagine how much fun this is with a 16MB or larger file
+- The floppy controller is still limited to 1.44MB disk images, so if you save a 4MB file you will actually need three separate floppy image files and manually switch the active image on the drive after each one is full - now just imagine how much fun this is with a 16MB file
 
-A lot of people see "USB Storage" and thinks "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you'd definitely not be the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
+A lot of people see "USB Storage" and think "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you'd definitely not be the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
 
-These USB floppy emulators are perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they use. If your sampler has SCSI, you should be using a raSCSI.
+A USB floppy emulator is perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they use. However, if your sampler has SCSI, you should be using a raSCSI.
 
-In a nutshell, raSCSI is a completely different storage solution.  If you are interested in a floppy emulator for an older sampler then check out [HxC](http://hxc2001.free.fr/floppy_drive_emulator/index.html#Download_HxCFirmwareForGotek) or [FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) and don't pay a crazy price for an underpowered and oversold floppy emulator.
+If you are interested in a floppy emulator for an older sampler then check out [HxC](http://hxc2001.free.fr/floppy_drive_emulator/index.html#Download_HxCFirmwareForGotek) or [FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) and don't pay a crazy price for an underpowered and oversold floppy emulator.  $30-$60 is a fair price for a USB emulator, and in our opinion you should avoid anyone selling them for over $100.
 
 </td></tr></table>
 </p>
