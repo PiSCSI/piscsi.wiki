@@ -175,11 +175,11 @@ Blue SCSI is another new SCSI emulation device which shows a lot of promise as a
 
 
 
-<details><summary>How is this different from a Gotek (or Lotharek or Nalbanov) emulator?</summary>
+<details><summary>How is this different from a Gotek (or Lotharek or Nalbantov) emulator?</summary>
 <p>
 <table><tr><td>
 
-The vendors of these floppy drive emulators can be really deceptive with their descriptions (we're looking at you, Nalbanov).  You might read the highly optimistic marketing fluff and come away thinking that a USB floppy emulator will solve all of your storage problems, but there are some key limitations they don't tell you about:
+The vendors of these floppy drive emulators can be really deceptive with their descriptions (we're looking at you, Nalbantov).  You might read the highly optimistic marketing fluff and come away thinking that an expensive USB floppy emulator will solve all of your storage problems, but there are some key limitations they don't tell you about:
 
 - The floppy bus is not some data superhighway in your sampler, it's just as fast as a floppy drive which means SLOW
 - The floppy controller is still limited to 1.44MB disk images, so if you save a 4MB file you will actually need three separate floppy image files and manually switch the active image on the drive after each one is full - now just imagine how much fun this is with a 16MB or larger file
