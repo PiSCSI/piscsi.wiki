@@ -245,12 +245,12 @@ If you've checked those things, please join us on the [raSCSI-Samplers Discord C
 
 There are also several hardware sampler groups on Facebook providing peer support for the samplers themselves:
 
-[Akai Hardware Samplers](https://www.facebook.com/groups/akaisamplers)
-[E-mu Sampler Users](https://www.facebook.com/groups/348204318721)
-[Emulator IV User Group](https://www.facebook.com/groups/Emulator4UserGroup/)
-[Ensoniq User Group](https://www.facebook.com/groups/ensoniq/)
-[Roland Sampler Information Exchange](https://www.facebook.com/groups/rolandsamplers)
-[Hardware Sampler Users](https://www.facebook.com/groups/hardwaresamplerusers/)
+- [Akai Hardware Samplers](https://www.facebook.com/groups/akaisamplers)
+- [E-mu Sampler Users](https://www.facebook.com/groups/348204318721)
+- [Emulator IV User Group](https://www.facebook.com/groups/Emulator4UserGroup/)
+- [Ensoniq User Group](https://www.facebook.com/groups/ensoniq/)
+- [Roland Sampler Information Exchange](https://www.facebook.com/groups/rolandsamplers)
+- [Hardware Sampler Users](https://www.facebook.com/groups/hardwaresamplerusers/)
 
 # Compatibility
 The tables below show the testing status for all known samplers with SCSI.  It is usually a good idea to update a sampler to the final firmware version as most manufacturers improved SCSI compatibility and performance significantly using these updates.
