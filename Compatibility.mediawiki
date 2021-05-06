@@ -155,4 +155,25 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 
 = Testing methods? =
 
-This section needs work, but basically we need a list of 'things' to test when mating the RaSCSI with a computer.  Examples would be, does the computer see one scsi id, multiple scsi ids, can it boot an operating system from RaSCSI.  The list might be short, but we should have a test plan defined, and subsequently a table to reflect the tests performed for each setup.
+If you're looking to add a new system to the System compatibility list, please perform the following tests. The following items are considered the bare minimum of functionality, and should work on other systems with your same configuration.
+
+== Tested and Working ==
+To be considered '''[Tested and working]''', please test and confirm the following functions work, and are working consistently.
+
+The following steps require attaching a Hard Drive image with RaSCSI and presenting it on a SCSI ID.
+
+'''1.''' With a Hard Drive image mounted in RaSCSI, can your system (computer, sampler, etc) see the SCSI ID presented from RaSCSI?
+
+'''2.''' Are you able to mount the RaSCSI presented SCSI disk in the operating system on your system?
+
+'''3.''' Are you able to format the RaSCSI presented SCSI disk?
+
+'''4.''' Are you able to successfully read files from the RaSCSI presented SCSI disk?
+
+'''5.''' Are you able to successfully write files from the RaSCSI presented SCSI disk?
+
+== Bootable from RaSCSI ==
+
+To be considered for '''[Bootable from RaSCSI]''', please test and confirm the following functions work, and are working consistently.
+
+'''1.''' If possible, confirm that your system will boot it's main operating system from the RaSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
