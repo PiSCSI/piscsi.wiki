@@ -198,6 +198,13 @@ In a nutshell, raSCSI isn't comparable at all to these devices.  If you are inte
 <details><summary>Should I buy the kit or preassembled version?</summary>
 <p>
 <table><tr><td>
+We recommend the preassembled version for 99% of sampler users based on decades supporting DIY projects on various sampler-specific forums and groups around the Internet.
+
+If you rate your soldering skills as "Advanced" or "Strong Intermediate" then you should be fine with a kit.  You're comfortable diagnosing circuits that aren't working, soldering surface-mount components, and have a microscope or strong magnifying glass on hand to look at small solder joints.
+
+If you are just learning how to solder, don't have quality soldering/desoldering equipment, or you don't know the difference between through-hole and surface-mount then the $15 extra for the preassembled version is money well spent.
+
+
 </td></tr></table>
 </p>
 </details>
