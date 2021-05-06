@@ -17,21 +17,16 @@ If you want to learn more about the best mass storage solution for vintage sampl
 # FAQ
 
 
-***
-
 <details><summary>Where do I buy one?</summary>
 <p>
-
 <table><tr><td>
-The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get.
+The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
 
 https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 </td></tr></table>
 
 </p>
 </details>
-
-***
 
 
 <details><summary>What else will I need?</summary>
