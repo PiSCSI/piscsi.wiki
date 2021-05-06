@@ -1,3 +1,9 @@
+1. [FAQ](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#faq)
+2. [Setup](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#setup)
+3. [Troubleshooting](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#troubleshooting)
+4. [Compatibility](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#compatibility)
+5. [Performance Tests](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#performance-tests)
+
 # Introduction
 
 The raSCSI is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
@@ -357,6 +363,10 @@ raSCSI (pi Zero)|0:33|0:19|0:09
 SCSI2SD 5.5|0:58|0:31|0:16
 SCSI2SD 6.0|0:26|0:15|0:08
 
+
+***
+
+
 -|Configuration
 ---|---
 Sampler|e-mu E-Synth Classic (EOS 4.62)
@@ -369,6 +379,10 @@ Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 raSCSI|0:50|0:30|0:16
 SCSI2SD 5.5|1:10|0:41|0:21
 SCSI2SD 6.0|0:51|0:32|0:16
+
+
+***
+
 
 -|Configuration
 ---|---
