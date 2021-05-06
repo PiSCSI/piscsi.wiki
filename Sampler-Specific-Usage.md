@@ -213,11 +213,35 @@ If you are just learning how to solder, don't have quality soldering/desoldering
 
 # Setup
 
+### Step 1 - Set up Raspberry Pi
 
+Connect the raSCSI to the Raspberry Pi using the header pins (there's only one way it will fit).  Connect a monitor to the HDMI port and a keyboard and mouse to the USB ports.
+
+### Step 2 - Install the Raspberry Pi software onto the SD card
+
+Follow the [standard instructions](https://www.raspberrypi.org/documentation/installation/installing-images/) to install the Raspberry Pi image onto your SD card.  The Raspberry Pi Imager is a very handy tool.
+
+### Step 3 - Configure your Raspberry Pi
+
+Insert the SD card into the Raspberry Pi and power it up.  Follow the on-screen instructions to configure it, and connect it to your Wi-Fi network at this time if you like.
+
+Then follow the [raSCSI setup procedure](https://github.com/akuker/RASCSI/wiki/Setup-Instructions) to install that software.
+
+Note: If you want to use Windows Remote Desktop to access your Raspberry Pi in future, now is a great time to run the command `sudo apt-get install xrdp` in a terminal window.
+
+### Step 4 - Connect to the admin web page
+
+The admin program is running by default on port 80 and the default hostname is "raspberrypi", so you can connect to it using a very simple URL:
+
+[http://raspberrypi](http://raspberrypi)
+
+That's it, you should be off and running a minute or so after browsing the admin console!
 
 # Troubleshooting
 
+We're still in the early stages of developing this knowledge base.  However, the vast majority of SCSI problems that sampler users have encountered over the past 30 years come down to two things: 1) Improper SCSI termination or 2) Duplicate SCSI ID's on the same chain.
 
+If you've checked those things, please join us on the [raSCSI-Samplers Discord Channel](https://discord.com/channels/749261651978748014/839337309752262696) or the [raSCSI for Samplers Facebook Group](www.facebook.com/groups/rascsiforsamplers/).
 
 # Compatibility
 The tables below show the testing status for all known samplers with SCSI.  It is usually a good idea to update a sampler to the final firmware version as most manufacturers improved SCSI compatibility and performance significantly using these updates.
