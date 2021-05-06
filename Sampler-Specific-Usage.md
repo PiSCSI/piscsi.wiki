@@ -112,7 +112,9 @@ It should also be noted that over the years of using SD cards in samplers that g
 <details><summary>Can I connect multiple samplers at once?</summary>
 <p>
 <table><tr><td>
-Sure, the SCSI bus can handle up to eight devices at once with no limitations on what those devices are. Just make sure that everything has a unique SCSI ID, both ends of the chain are terminated, then go to town.  
+Sure, the SCSI bus can handle up to eight devices at once with no limitations on what those devices are. Just make sure that everything has a unique SCSI ID, both ends of the chain are terminated, then go to town.
+<br><br>
+
 
 You could connect two Roland S-760 samplers at ID's 6 and 7, a raSCSI configured with two virtual Roland-formatted hard drives at ID's 0 and 1, then four Roland CD-ROM images from the same raSCSI at ID's 2, 3, 4, and 5.
 
@@ -128,7 +130,7 @@ The one universal caution was always to not allow two devices to write to the sa
 <p>
 <table><tr><td>
 Completely 100% totally A-OK.  
-
+<br><br>
 If you have content from an old 1GB external hard drive that you'd like to back up, just create a virtual 1GB hard drive in the raSCSI and mount it to a free SCSI ID.  Then use your sampler to copy all of the files from the physical drive to the virtual drive.
 
 You could use the same method to copy content from your favorite physical CD-ROM's or Zip Disks and consolidate them on a virtual hard drive.  Then put them in a box in that dark corner of the garage no one ever looks at, give them to the local tech-friendly recycle depot, or sell them on ebay to people who have never heard of raSCSI.
@@ -140,7 +142,34 @@ You could use the same method to copy content from your favorite physical CD-ROM
 
 <details><summary>How is this different from a SCSI2SD? What about the BlueSCSI?</summary>
 <p>
-<table><tr><td></td></tr></table>
+<table><tr><td>
+
+These devices are directly comparable to the raSCSI, but in the opinion of the unofficial raSCSI Sampler Team it's the clearly superior solution and can be recommended to all sampler users who use SCSI-equipped electronic musical instruments.
+
+SCSI2SD has been the leading modern mass storage solution since soon after its introduction in 2013.  Relative to the more expensive SCSI2SD V6 the raSCSI offers:
+
+- (+) Vastly more intuitive administration/management
+- (+) Wi-Fi/network connectivity
+- (~) Similar performance
+- (-) Can't easily be mounted internally
+
+Relative to the SCSI2SD V5.5 the raSCSI scores:
+
+- (+) Vastly more intuitive administration/management
+- (+) Wi-Fi/network connectivity
+- (+) Significantly better performance
+- (-) More expensive
+- (-) Larger physical footprint
+
+
+Blue SCSI is another new SCSI emulation device which shows a lot of promise as an inexpensive drive emulator, however the raSCSI is a far more powerful solution for sampler users:
+
+- (+) Much faster performance
+- (+) Mounts ISO images as virtual CD-ROM's
+- (-) More expensive
+- (-) Can't easily be mounted internally
+
+</td></tr></table>
 </p>
 </details>
 
