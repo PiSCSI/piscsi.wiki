@@ -20,9 +20,10 @@ If you want to learn more about the best mass storage solution for vintage sampl
 <details><summary>Where do I buy one?</summary>
 <p>
 <table><tr><td>
+<p>
 The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
 raSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/)
-
+</p>
 </td></tr></table>
 
 </p>
@@ -64,12 +65,12 @@ To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard
 </details>
 
 
-***
 
 <details><summary>Is a case available?</summary>
 <p>
-
+<table><tr><td>
 We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistake.
+</td></tr></table>
 
 </p>
 </details>
@@ -83,11 +84,9 @@ Sure you could probably figure out how to do this and you'd need to either drill
 </details>
 
 
-***
-
 <details><summary>What SD card should I buy?</summary>
 <p>
-
+<table><tr><td>
 At the time of writing this, amazon.com is selling a 64GB Sandisk Ultra microSD card for $12, 128GB for $20, and 256GB for $35.  At those prices the 64GB is a no-brainer for a well-spec'ed raSCSI setup.  
 
 The OS and raSCSI software will take a little over 8GB, leaving you the balance of the card to store disk images.
@@ -101,16 +100,15 @@ If that's not enough for you, spend the extra $8 on the 128GB card and you'll ha
 Also remember that raSCSI has an awesome web admin interface that lets you transfer files directly onto the Raspberry Pi, so it's very easy to swap out CD-ROM images if you have a very large library stored on another computer somewhere.  You could also hook up an external USB 3.0 hard drive if you bought the Raspberry Pi 4B and use that as your local high-speed raSCSI image library location.
 
 It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards, and counterfeit name-brand SD cards are more common than you might think on auction sites.  Generally speaking, you get what you pay for.
+</td></tr></table>
 
 </p>
 </details>
 
 
-***
-
 <details><summary>Can I connect multiple samplers at once?</summary>
 <p>
-
+<table><tr><td>
 Sure, the SCSI bus can handle up to eight devices at once with no limitations on what those devices are. Just make sure that everything has a unique SCSI ID, both ends of the chain are terminated, then go to town.  
 
 You could connect two Roland S-760 samplers at ID's 6 and 7, a raSCSI configured with two virtual Roland-formatted hard drives at ID's 0 and 1, then four Roland CD-ROM images from the same raSCSI at ID's 2, 3, 4, and 5.
@@ -118,52 +116,49 @@ You could connect two Roland S-760 samplers at ID's 6 and 7, a raSCSI configured
 You could also connect a Kurzweil K2000 as ID 0, an e-mu E6400 Classic as ID 2, an Akai S1000 as ID 4, and a Yamaha A4000 as ID 6.  Then set up the raSCSI with a Kurzweil hard drive on ID 1, an e-mu drive on ID 3, and Akai drive on ID 5, and a Yamaha drive on ID 7.  Of course you'd need a number of SCSI Y-splitters and none of the samplers could access the drives that are formatted using another file system (i.e. Akai can't read Kurzweil) but this is completely possible with only one raSCSI in the chain.
 
 The one universal caution was always to not allow two devices to write to the same SCSI hard drive at the same time, but with a raSCSI there's no danger of physical drive damage so maybe we should test that too.
+</td></tr></table>
 </p>
 </details>
 
 
-***
-
-
 <details><summary>Can I connect my old Zip/Jaz/Hard Drive/CD-ROM at the same time?</summary>
 <p>
-
+<table><tr><td>
 Completely 100% totally A-OK.  
 
 If you have content from an old 1GB external hard drive that you'd like to back up, just create a virtual 1GB hard drive in the raSCSI and mount it to a free SCSI ID.  Then use your sampler to copy all of the files from the physical drive to the virtual drive.
 
 You could use the same method to copy content from your favorite physical CD-ROM's or Zip Disks and consolidate them on a virtual hard drive.  Then put them in a box in that dark corner of the garage no one ever looks at, give them to the local tech-friendly recycle depot, or sell them on ebay to people who have never heard of raSCSI.
+</td></tr></table>
 </p>
 </details>
 
-
-***
 
 
 <details><summary>How is this different from a SCSI2SD? What about the BlueSCSI?</summary>
 <p>
+<table><tr><td></td></tr></table>
 </p>
 </details>
 
-
-***
 
 
 <details><summary>How is this different from a Gotek (or Lotharek or Nalbanov) emulator?</summary>
 <p>
+<table><tr><td>
+</td></tr></table>
 </p>
 </details>
 
-
-***
 
 <details><summary>Should I buy the kit or preassembled version?</summary>
 <p>
+<table><tr><td>
+</td></tr></table>
 </p>
 </details>
 
 
-***
 
 # Setup
 
