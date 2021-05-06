@@ -22,6 +22,7 @@ If you want to learn more about the best mass storage solution for vintage sampl
 <table><tr><td>
 <p>
 The original designer sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
+
 raSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/)
 </p>
 </td></tr></table>
@@ -69,7 +70,9 @@ To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard
 <details><summary>Is a case available?</summary>
 <p>
 <table><tr><td>
+
 We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistake.
+
 </td></tr></table>
 
 </p>
@@ -77,9 +80,9 @@ We are actively working to get a groovy 3d printed case designed.  Sitting expos
 
 <details><summary>Can I mount it inside the sampler?</summary>
 <p>
-
+<table><tr><td>
 Sure you could probably figure out how to do this and you'd need to either drill holes or create a custom mount for the floppy bay. Even after all that it is better to keep it outside where the raSCSI can stay cooler - this is healthy for both the raSCSI and your sampler.
-
+</td></tr></table>
 </p>
 </details>
 
