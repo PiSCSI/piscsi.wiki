@@ -33,6 +33,8 @@ https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/
 
 <details><summary>What else will I need?</summary>
 <p>
+<table><tr><td>
+<p>
 
 **1 - A Raspberry Pi Host Computer**
 
@@ -57,6 +59,8 @@ Check the tables below to see which cable you need for your sampler(s).  The raS
 **5 - Keyboard, Mouse, Monitor for setup**
 
 To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard and mouse.  Once it's set up you can put all those away.
+</p>
+</td></tr></table>
 
 </p>
 </details>
@@ -71,8 +75,6 @@ We are actively working to get a groovy 3d printed case designed.  Sitting expos
 
 </p>
 </details>
-
-***
 
 <details><summary>Can I mount it inside the sampler?</summary>
 <p>
