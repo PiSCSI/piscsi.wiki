@@ -241,7 +241,7 @@ That's it, you should be off and running a minute or so after browsing the admin
 
 We're still in the early stages of developing this knowledge base.  However, the vast majority of SCSI problems that sampler users have encountered over the past 30 years come down to two things: 1) Improper SCSI termination or 2) Duplicate SCSI ID's on the same chain.
 
-If you've checked those things, please join us on the [raSCSI-Samplers Discord Channel](https://discord.com/channels/749261651978748014/839337309752262696) or the [raSCSI for Samplers Facebook Group](www.facebook.com/groups/rascsiforsamplers/).
+If you've checked those things, please join us on the [raSCSI-Samplers Discord Channel](https://discord.com/channels/749261651978748014/839337309752262696) or the [raSCSI for Samplers Facebook Group](www.facebook.com/groups/rascsiforsamplers/) for more support.
 
 # Compatibility
 The tables below show the testing status for all known samplers with SCSI.  It is usually a good idea to update a sampler to the final firmware version as most manufacturers improved SCSI compatibility and performance significantly using these updates.
