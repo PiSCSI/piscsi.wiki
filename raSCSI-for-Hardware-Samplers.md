@@ -319,7 +319,7 @@ S2800/S3000/S3200/CD3000|ver|-|-|Not tested
 S3000XL/S3200XL/CD3000XL|ver|-|-|Not tested
 S2000|ver|-|-|Not tested
 S5000/S6000|ver|-|-|Not tested
-Z4/Z8|ver|-|-|Not tested
+Z4/Z8|1.45|HD50|-|Working
 
 ### Akai MPC
 Model|Version|Connector|Max HD Size|Status
