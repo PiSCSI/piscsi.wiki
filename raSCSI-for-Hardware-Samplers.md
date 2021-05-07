@@ -396,3 +396,20 @@ Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 raSCSI|1:40|0:53|0:27
 SCSI2SD 5.5|1:39|0:53|0:27
 SCSI2SD 6.0|1:39|0:53|0:27
+
+### Akai Tests
+
+-|Configuration
+---|---
+Sampler|Akai Z8 (v )
+Sample Library|Akai Factory Library Vol. 1 - XL
+Raspberry Pi|4B 8GB
+SD Card|Sandisk Ultra 32GB
+
+Device|Partition A (32MB)|Partition M (24MB)
+---|---|---
+raSCSI|0:00|0:00
+SCSI2SD 5.5|1:13|0:00
+SCSI2SD 6.0|0:37|0:00
+
+***
