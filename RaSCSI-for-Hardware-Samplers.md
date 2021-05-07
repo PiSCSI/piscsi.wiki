@@ -1,14 +1,14 @@
-1. [FAQ](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#faq)
-2. [Setup](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#setup)
-3. [Troubleshooting](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#troubleshooting)
-4. [Compatibility](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#compatibility)
-5. [Performance Tests](https://github.com/akuker/RASCSI/wiki/raSCSI-for-Hardware-Samplers#performance-tests)
+1. [FAQ](https://github.com/akuker/RaSCSI/wiki/RaSCSI-for-Hardware-Samplers#faq)
+2. [Setup](https://github.com/akuker/RaSCSI/wiki/RaSCSI-for-Hardware-Samplers#setup)
+3. [Troubleshooting](https://github.com/akuker/RaSCSI/wiki/RaSCSI-for-Hardware-Samplers#troubleshooting)
+4. [Compatibility](https://github.com/akuker/RaSCSI/wiki/RaSCSI-for-Hardware-Samplers#compatibility)
+5. [Performance Tests](https://github.com/akuker/RaSCSI/wiki/RaSCSI-for-Hardware-Samplers#performance-tests)
 
 # Introduction
 
-The raSCSI is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
+The RaSCSI is a SCSI emulator that is built on the Raspberry Pi Ultra Low Cost Computer platform. It will mount virtual CD-ROM's and Hard Drives directly into your sampler using the SCSI port on the back.
 
-The benefits of using a raSCSI are:
+The benefits of using a RaSCSI are:
 
 * Easy to use with a web-based admin interface
 * Low cost ($60 for a basic setup, $150 for a high-end setup)
@@ -16,7 +16,7 @@ The benefits of using a raSCSI are:
 * Effectively a CD-ROM jukebox that can manage dozens of ISO images without SD card swapping
 * Create and mount hard drive images
 
-If you get comfort from the clicking and clacking and whirring of old SCSI devices then the raSCSI isn't for you.  If you enjoy the thrill of wondering whether or not your Zip cartridge will save your sample editing session, we don't judge.
+If you get comfort from the clicking and clacking and whirring of old SCSI devices then the RaSCSI isn't for you.  If you enjoy the thrill of wondering whether or not your Zip cartridge will save your sample editing session, we don't judge.
 
 If you want to learn more about the best mass storage solution for vintage samplers then you should read on.
 
@@ -29,7 +29,7 @@ If you want to learn more about the best mass storage solution for vintage sampl
 <p>
 The project lead sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
 
-raSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/)
+RaSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/RaSCSI-macintosh-version/)
 </p>
 </td></tr></table>
 
@@ -46,7 +46,7 @@ raSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/rascsi-macint
 
 The Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B that fits your budget.  
 
-Check out the [raSCSI compatibility page](https://github.com/akuker/RASCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
+Check out the [RaSCSI compatibility page](https://github.com/akuker/RaSCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
 
 Current Raspberry Pi computers are found on the [RaPi project's product page](https://www.raspberrypi.org/products/).
 
@@ -60,7 +60,7 @@ As fast and as large as you are comfortable buying, minimum recommended is 16GB.
 
 **4 - SCSI cable**
 
-Check the tables below to see which cable you need for your sampler(s).  The raSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
+Check the tables below to see which cable you need for your sampler(s).  The RaSCSI needs DB25 on one end and the appropriate connector for your sampler on the other.
 
 **5 - Keyboard, Mouse, Monitor for setup**
 
@@ -77,7 +77,7 @@ To set up the device you will need a micro-HDMI cable, monitor, and USB keyboard
 <p>
 <table><tr><td>
 
-We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the raSCSI, just don't lick it by mistake.
+We are actively working to get a groovy 3d printed case designed.  Sitting exposed on your desktop won't damage the RaSCSI, just don't lick it by mistake.
 
 </td></tr></table>
 
@@ -87,7 +87,7 @@ We are actively working to get a groovy 3d printed case designed.  Sitting expos
 <details><summary>Can I mount it inside the sampler?</summary>
 <p>
 <table><tr><td>
-Sure you could probably figure out how to do this and you'd need to either drill holes or create a custom mount for the floppy bay. Even after all that it is better to keep it outside where the raSCSI can stay cooler - this is healthy for both the raSCSI and your sampler.
+Sure you could probably figure out how to do this and you'd need to either drill holes or create a custom mount for the floppy bay. Even after all that it is better to keep it outside where the RaSCSI can stay cooler - this is healthy for both the RaSCSI and your sampler.
 </td></tr></table>
 </p>
 </details>
@@ -96,9 +96,9 @@ Sure you could probably figure out how to do this and you'd need to either drill
 <details><summary>What SD card should I buy?</summary>
 <p>
 <table><tr><td>
-At the time of writing this, amazon.com is selling a 64GB Sandisk Ultra microSD card for $12, 128GB for $20, and 256GB for $35.  At those prices the 64GB is a no-brainer for a well-spec'ed raSCSI setup.  
+At the time of writing this, amazon.com is selling a 64GB Sandisk Ultra microSD card for $12, 128GB for $20, and 256GB for $35.  At those prices the 64GB is a no-brainer for a well-spec'ed RaSCSI setup.  
 
-The OS and raSCSI software will take a little over 8GB, leaving you the balance of the card to store disk images.
+The OS and RaSCSI software will take a little over 8GB, leaving you the balance of the card to store disk images.
 
 A CD-ROM image will have a maximum size of 650MB but most are in the 200-300MB range. Roland CD-ROM's are a little different as for some strange reason they specified that all discs must fill up the empty space with zeros, so they're all 650MB no matter what. Let's also assume that the average hard drive for sampler use is 500MB - you can definitely have larger drives but most older samplers don't have folder/subfolder implementations and it's a PITA to scroll through hundreds of banks/multis/programs to find what you're looking for.
 
@@ -106,7 +106,7 @@ Using that logic, a 64GB SD card will give you roughly 56GB of storage.  Let's b
 
 If that's not enough for you, spend the extra $8 on the 128GB card and you'll have enough capacity for 20 virtual hard drives and over 400 CD-ROM images.
 
-Also remember that raSCSI has an awesome web admin interface that lets you transfer files directly onto the Raspberry Pi, so it's very easy to swap out CD-ROM images if you have a very large library stored on another computer somewhere.  You could also hook up an external USB 3.0 hard drive if you bought the Raspberry Pi 4B and use that as your local high-speed raSCSI image library location.
+Also remember that RaSCSI has an awesome web admin interface that lets you transfer files directly onto the Raspberry Pi, so it's very easy to swap out CD-ROM images if you have a very large library stored on another computer somewhere.  You could also hook up an external USB 3.0 hard drive if you bought the Raspberry Pi 4B and use that as your local high-speed RaSCSI image library location.
 
 It should also be noted that over the years of using SD cards in samplers that generic cards seem to have higher failure rates than name-brand cards, and counterfeit name-brand SD cards are more common than you might think on auction sites.  Generally speaking, you get what you pay for.
 </td></tr></table>
@@ -122,11 +122,11 @@ Sure, the SCSI bus can handle up to eight devices at once with no limitations on
 <br><br>
 
 
-You could connect two Roland S-760 samplers at ID's 6 and 7, a raSCSI configured with two virtual Roland-formatted hard drives at ID's 0 and 1, then four Roland CD-ROM images from the same raSCSI at ID's 2, 3, 4, and 5.
+You could connect two Roland S-760 samplers at ID's 6 and 7, a RaSCSI configured with two virtual Roland-formatted hard drives at ID's 0 and 1, then four Roland CD-ROM images from the same RaSCSI at ID's 2, 3, 4, and 5.
 
-You could also connect a Kurzweil K2000 as ID 0, an e-mu E6400 Classic as ID 2, an Akai S1000 as ID 4, and a Yamaha A4000 as ID 6.  Then set up the raSCSI with a Kurzweil hard drive on ID 1, an e-mu drive on ID 3, and Akai drive on ID 5, and a Yamaha drive on ID 7.  Of course you'd need a number of SCSI Y-splitters and none of the samplers could access the drives that are formatted using another file system (i.e. Akai can't read Kurzweil) but this is completely possible with only one raSCSI in the chain.
+You could also connect a Kurzweil K2000 as ID 0, an e-mu E6400 Classic as ID 2, an Akai S1000 as ID 4, and a Yamaha A4000 as ID 6.  Then set up the RaSCSI with a Kurzweil hard drive on ID 1, an e-mu drive on ID 3, and Akai drive on ID 5, and a Yamaha drive on ID 7.  Of course you'd need a number of SCSI Y-splitters and none of the samplers could access the drives that are formatted using another file system (i.e. Akai can't read Kurzweil) but this is completely possible with only one RaSCSI in the chain.
 
-The one universal caution was always to not allow two devices to write to the same SCSI hard drive at the same time, but with a raSCSI there's no danger of physical drive damage so maybe we should test that too.
+The one universal caution was always to not allow two devices to write to the same SCSI hard drive at the same time, but with a RaSCSI there's no danger of physical drive damage so maybe we should test that too.
 </td></tr></table>
 </p>
 </details>
@@ -137,9 +137,9 @@ The one universal caution was always to not allow two devices to write to the sa
 <table><tr><td>
 Completely 100% totally A-OK.  
 <br><br>
-If you have content from an old 1GB external hard drive that you'd like to back up, just create a virtual 1GB hard drive in the raSCSI and mount it to a free SCSI ID.  Then use your sampler to copy all of the files from the physical drive to the virtual drive.
+If you have content from an old 1GB external hard drive that you'd like to back up, just create a virtual 1GB hard drive in the RaSCSI and mount it to a free SCSI ID.  Then use your sampler to copy all of the files from the physical drive to the virtual drive.
 
-You could use the same method to copy content from your favorite physical CD-ROM's or Zip Disks and consolidate them on a virtual hard drive.  Then put them in a box in that dark corner of the garage no one ever looks at, give them to the local tech-friendly recycle depot, or sell them on ebay to people who have never heard of raSCSI.
+You could use the same method to copy content from your favorite physical CD-ROM's or Zip Disks and consolidate them on a virtual hard drive.  Then put them in a box in that dark corner of the garage no one ever looks at, give them to the local tech-friendly recycle depot, or sell them on ebay to people who have never heard of RaSCSI.
 </td></tr></table>
 </p>
 </details>
@@ -150,16 +150,16 @@ You could use the same method to copy content from your favorite physical CD-ROM
 <p>
 <table><tr><td>
 
-These devices are directly comparable to the raSCSI, but in the opinion of the unofficial raSCSI Sampler Team it's the clearly superior solution and can be recommended to all sampler users who use SCSI-equipped electronic musical instruments.
+These devices are directly comparable to the RaSCSI, but in the opinion of the unofficial RaSCSI Sampler Team it's the clearly superior solution and can be recommended to all sampler users who use SCSI-equipped electronic musical instruments.
 
-SCSI2SD has been the leading modern mass storage solution since soon after its introduction in 2013.  Relative to the more expensive SCSI2SD V6 the raSCSI offers:
+SCSI2SD has been the leading modern mass storage solution since soon after its introduction in 2013.  Relative to the more expensive SCSI2SD V6 the RaSCSI offers:
 
 - (+) Vastly more intuitive administration/management
 - (+) Wi-Fi/network connectivity
 - (~) Similar performance
 - (-) Can't easily be mounted internally
 
-Relative to the SCSI2SD V5.5 the raSCSI scores:
+Relative to the SCSI2SD V5.5 the RaSCSI scores:
 
 - (+) Vastly more intuitive administration/management
 - (+) Wi-Fi/network connectivity
@@ -168,7 +168,7 @@ Relative to the SCSI2SD V5.5 the raSCSI scores:
 - (-) Larger physical footprint
 
 
-Blue SCSI is another new SCSI emulation device which shows a lot of promise as an inexpensive drive emulator, however the raSCSI is a far more powerful solution for sampler users:
+Blue SCSI is another new SCSI emulation device which shows a lot of promise as an inexpensive drive emulator, however the RaSCSI is a far more powerful solution for sampler users:
 
 - (+) Much faster performance
 - (+) Mounts ISO images as virtual CD-ROM's
@@ -192,7 +192,7 @@ The vendors of these floppy drive emulators can be really deceptive with their d
 
 A lot of people see "USB Storage" and think "Oh this is awesome because transferring files to my computer using that USB stick is so fast!" so you'd definitely not be the first person to get excited then experience the letdown of the cold, hard truth of the floppy ribbon cable of life.
 
-A USB floppy emulator is perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they use. However, if your sampler has SCSI, you should be using a raSCSI.
+A USB floppy emulator is perfect for older samplers without SCSI, and their on-board memory capacity is usually less than the 720KB or 1.44MB floppies that they use. However, if your sampler has SCSI, you should be using a RaSCSI.
 
 If you are interested in a floppy emulator for an older sampler then check out [HxC](http://hxc2001.free.fr/floppy_drive_emulator/index.html#Download_HxCFirmwareForGotek) or [FlashFloppy](https://github.com/keirf/FlashFloppy/wiki) and don't pay a crazy price for an underpowered and oversold floppy emulator.  $30-$60 is a fair price for a USB emulator, and in our opinion you should avoid anyone selling them for over $100.
 
@@ -221,7 +221,7 @@ If you are just learning how to solder, don't have quality soldering/desoldering
 
 ### Step 1 - Set up Raspberry Pi
 
-Connect the raSCSI to the Raspberry Pi using the header pins (there's only one way it will fit).  Connect a monitor to the HDMI port and a keyboard and mouse to the USB ports.
+Connect the RaSCSI to the Raspberry Pi using the header pins (there's only one way it will fit).  Connect a monitor to the HDMI port and a keyboard and mouse to the USB ports.
 
 ### Step 2 - Install the Raspberry Pi software onto the SD card
 
@@ -231,7 +231,7 @@ Follow the [standard instructions](https://www.raspberrypi.org/documentation/ins
 
 Insert the SD card into the Raspberry Pi and power it up.  Follow the on-screen instructions to configure it, and connect it to your Wi-Fi network at this time if you like.
 
-Then follow the [raSCSI setup procedure](https://github.com/akuker/RASCSI/wiki/Setup-Instructions) to install that software.
+Then follow the [RaSCSI setup procedure](https://github.com/akuker/RaSCSI/wiki/Setup-Instructions) to install that software.
 
 ### Step 4 - Connect to the admin web page
 
@@ -294,7 +294,7 @@ Add this to the bottom of the file:
 
 We're still in the early stages of developing this knowledge base and are only starting to collect troubleshooting information.  However, the vast majority of SCSI problems that sampler users have encountered over the past 30 years come down to two things: 1) Improper SCSI termination or 2) Duplicate SCSI ID's on the same chain.
 
-If you've checked those things, please join us on the [raSCSI-Samplers Discord Channel](https://discord.com/channels/749261651978748014/839337309752262696) or the [raSCSI for Samplers Facebook Group](www.facebook.com/groups/rascsiforsamplers/) for more support.
+If you've checked those things, please join us on the [RaSCSI-Samplers Discord Channel](https://discord.com/channels/749261651978748014/839337309752262696) or the [RaSCSI for Samplers Facebook Group](www.facebook.com/groups/RaSCSIforsamplers/) for more support.
 
 There are also several hardware sampler groups on Facebook providing peer support for the samplers themselves:
 
@@ -405,8 +405,8 @@ SD Card|Sandisk Ultra 32GB
 
 Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 ---|---|---|---
-raSCSI (4B 8GB)|0:31|0:17|0:09
-raSCSI (pi Zero)|0:33|0:19|0:09
+RaSCSI (4B 8GB)|0:31|0:17|0:09
+RaSCSI (pi Zero)|0:33|0:19|0:09
 SCSI2SD 5.5|0:58|0:31|0:16
 SCSI2SD 6.0|0:26|0:15|0:08
 
@@ -423,7 +423,7 @@ SD Card|Sandisk Ultra 32GB
 
 Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 ---|---|---|---
-raSCSI|0:50|0:30|0:16
+RaSCSI|0:50|0:30|0:16
 SCSI2SD 5.5|1:10|0:41|0:21
 SCSI2SD 6.0|0:51|0:32|0:16
 
@@ -440,7 +440,7 @@ SD Card|Sandisk Ultra 32GB
 
 Device|Analog Odyssey (32MB)|Vintage Combo (16MB)|Moog Synths (8MB)
 ---|---|---|---
-raSCSI|1:40|0:53|0:27
+RaSCSI|1:40|0:53|0:27
 SCSI2SD 5.5|1:39|0:53|0:27
 SCSI2SD 6.0|1:39|0:53|0:27
 
@@ -455,7 +455,7 @@ SD Card|Sandisk Ultra 32GB
 
 Device|Partition A (32MB)|Partition M (24MB)
 ---|---|---
-raSCSI|0:00|0:00
+RaSCSI|0:00|0:00
 SCSI2SD 5.5|1:13|0:00
 SCSI2SD 6.0|0:37|0:00
 
