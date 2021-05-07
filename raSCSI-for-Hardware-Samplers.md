@@ -233,8 +233,6 @@ Insert the SD card into the Raspberry Pi and power it up.  Follow the on-screen 
 
 Then follow the [raSCSI setup procedure](https://github.com/akuker/RASCSI/wiki/Setup-Instructions) to install that software.
 
-Note: If you want to use Windows Remote Desktop to access your Raspberry Pi in future, now is a great time to run the command `sudo apt-get install xrdp` in a terminal window.
-
 ### Step 4 - Connect to the admin web page
 
 The admin program is running by default on port 80 and the default hostname is "raspberrypi", so you can connect to it using a very simple URL:
@@ -242,6 +240,55 @@ The admin program is running by default on port 80 and the default hostname is "
 [http://raspberrypi](http://raspberrypi)
 
 That's it, you should be off and running a minute or so after browsing the admin console!
+
+<details><summary>Additional Setup for Windows Users</summary>
+<p>
+<table><tr><td>
+<p>
+
+### Remote Desktop
+
+If you want to use Windows Remote Desktop to access your Raspberry Pi in future, run the command `sudo apt-get install xrdp` in a terminal window.
+
+You will then be able to log in using the user "pi" and the password you provided during setup.
+
+
+### Windows File Sharing
+
+(NOTE: this section is a work in progress)
+
+Although you can use the web interface to manage files on the RaSCSI, it's often easier just to mount the images folder to a Windows share then you can cut/copy/paste files from your main computer.
+
+`sudo apt install samba -y`
+
+`sudo chown -R pi:pi /home/pi/images`
+
+`sudo cp /etc/samba/smb.conf /etc/samba/smb.bak`
+
+`sudo nano /etc/samba/smb.conf`
+
+Add this to the bottom of the file:
+
+> [RaSCSI Images]
+> comment = RaSCSI Images
+> path = /home/pi/images/
+> directory mask = 0777
+> create mask = 0777
+> writeable = yes
+> browsable = yes
+> public = no
+
+
+`sudo smbpasswd -a pi`
+
+`sudo systemctl restart smbd`
+
+</p>
+</td></tr></table>
+
+</p>
+</details>
+
 
 # Troubleshooting
 
