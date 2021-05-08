@@ -476,7 +476,7 @@ SCSI2SD 6.0|1:39|0:53|0:27
 
 -|Configuration
 ---|---
-Sampler|Akai Z8 (v )
+Sampler|Akai Z8 (v1.45)
 Sample Library|Akai Factory Library Vol. 1 - XL
 Raspberry Pi|4B 8GB
 SD Card|Sandisk Ultra 32GB
@@ -488,3 +488,18 @@ SCSI2SD 5.5|1:13|0:00
 SCSI2SD 6.0|0:37|0:00
 
 ***
+
+-|Configuration
+---|---
+Sampler|Akai Z8 (v1.45)
+Sample Library|Akai 24-bit Grand Piano
+Raspberry Pi|4B 8GB
+SD Card|Sandisk Ultra 32GB
+
+Device|24bit G Piano (320MB)
+---|---|---
+RaSCSI|6:36
+SCSI2SD 5.5|
+SCSI2SD 6.0|
+USB CD|8:30
+USB Flash Drive|8:41
