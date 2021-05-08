@@ -308,26 +308,54 @@ There are also several hardware sampler groups on Facebook providing peer suppor
 # Compatibility
 The tables below show the testing status for all known samplers with SCSI.  It is usually a good idea to update a sampler to the final firmware version as most manufacturers improved SCSI compatibility and performance significantly using these updates.
 
+<details><summary>SCSI Connector Types</summary>
+<p>
+<table><tr><td>
+<p>
+
+There are three major connector types used in hardware samplers: DB25, CN50, and HD50.  Although RaSCSI uses a DB25 connector, the SCSI standard ensures that every connector is compatible with the others.  The most convenient way to connect a RaSCSI to a sampler with CN50 or HD50 is to buy a cable with DB25 on one end and the appropriate SCSI connector for your sampler on the other end.  You can also use adapters, but they do tend to put stress on the SCSI jacks that they are connected to which might cause maintenance issues.
+
+DB25 is the oldest of the connector types, and was also common among Macintosh computers. The prevalence of the Macintosh computer in studios of all levels through the 80's and 90's is probably why the vast majority of hardware samplers used this connector.
+
+CN50, also known simply as "Centronics", was used by Akai on the S1000 and S1100, and e-mu on the Emulator IV series.
+
+HD50 is a very sturdy connector that was used mainly by Akai in later years.
+
+CN50 (left) and DB25 (right) can be seen in the following picture:
+
+![CN50 & DB25](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/SCSI_25-50.jpg/640px-SCSI_25-50.jpg)
+
+HD50 can be seen in this picture:
+
+![HD50](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HD-50_SCSI_Cable_and_Terminators.jpg/640px-HD-50_SCSI_Cable_and_Terminators.jpg)
+
+</p>
+</td></tr></table>
+
+</p>
+</details>
+
 ### Akai S/Z
 
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
-S950|ver|-|-|Not tested
-S1000/S1000PB|ver|-|-|Not tested
-S1100|ver|-|-|Not tested
-S2800/S3000/S3200/CD3000|ver|-|-|Not tested
-S3000XL/S3200XL/CD3000XL|ver|-|-|Not tested
-S2000|ver|-|-|Not tested
-S5000/S6000|ver|-|-|Not tested
+S950|ver|DB25|-|Not tested
+S1000/S1000PB|ver|CN50|-|Not tested
+S1100|ver|CN50|-|Not tested
+S2800/S3000/S3200/CD3000|ver|DB25|-|Not tested
+S3000XL/S3200XL/CD3000XL|2.0|DB25|-|Working
+S2000|2.0|DB25|-|Working
+S5000/S6000|ver|HD50|-|Not tested
 Z4/Z8|1.45|HD50|-|Working
 
 ### Akai MPC
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
-MPC60/MPC60 mk2|ver|-|-|Not tested
-MPC3000|ver|-|-|Not tested
-MPC2000|ver|-|-|Not tested
-MPC2000XL|ver|-|-|Not tested
+MPC60/MPC60 mk2|ver|DB25|-|Not tested
+MPC3000|ver|DB25|-|Not tested
+MPC2000|ver|DB25|-|Not tested
+MPC2000XL|ver|HD50|-|Not tested
+MPC4000|ver|HD50|-|Not tested
 
 ### E-mu
 Model|Version|Connector|Max HD Size|Status
