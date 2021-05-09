@@ -497,7 +497,7 @@ Raspberry Pi|4B 8GB
 SD Card|Sandisk Ultra 32GB
 
 Device|24bit G Piano (320MB)
----|---|---
+---|---
 RaSCSI|6:36
 SCSI2SD 5.5|
 SCSI2SD 6.0|
