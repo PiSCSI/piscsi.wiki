@@ -270,6 +270,20 @@ Now we proceed soldering up both the DB-25 and 50 pin SCSI connectors
 |-
 |}
 
+== Solder the Raspberry Pi interface connector ==
+
+'''Note:''' This section is currently being populated 
+
+
+
+== Solder the optional activity LED connector ==
+
+'''Note:''' This section is currently being populated.
+
+
+
+
+
 == Solder the Daisy Chain Daughter Board ==
 
 If your kit included, or you purchased it separately, the next steps cover assembling the Daisy Chain Daughter Board.
