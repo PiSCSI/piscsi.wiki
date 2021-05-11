@@ -260,8 +260,6 @@ The board should look similar to this.
 
 Now we proceed soldering up both the DB-25 and 50 pin SCSI connectors
 
-'''Note:''' You will find this next step easier if you install the 50 pin connector first, followed by the DB-25 connector. If you install the DB-25 connector first, it cramps the area you need to solder in the 50 pin connector.  In the event you have already installed the DB-25 connector first, when you go to install the 50 pin header, first solder in the 'easy' row of pins, trim them to length, then solder in the remaining row of pins, and trim them.
-
 {|
 |Place the 50-pin male box header and DB-25 connector.<BR><BR>
 '''Note:''' Be sure the key on the 50 pin connector faces the DB-25 connector.  
@@ -275,6 +273,8 @@ Now we proceed soldering up both the DB-25 and 50 pin SCSI connectors
 == Solder the Daisy Chain Daughter Board ==
 
 If your kit included, or you purchased it separately, the next steps cover assembling the Daisy Chain Daughter Board.
+
+'''Note:''' You will find this next step easier if you install the 50 pin connector first, followed by the DB-25 connector. If you install the DB-25 connector first, it cramps the area you need to solder in the 50 pin connector.  In the event you have already installed the DB-25 connector first, when you go to install the 50 pin header, first solder in the 'easy' row of pins, trim them to length, then solder in the remaining row of pins, and trim them.
 
 {|
 |Place the female 50pin connector and solder in place.
