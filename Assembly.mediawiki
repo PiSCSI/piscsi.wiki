@@ -309,6 +309,15 @@ They were trimmed shortly after taking the picture.
 |-
 |}
 
+
+== Connect it all together ==
+
+'''Note:''' This section is currently being populated.
+
+
+
+
+
 = You're done! =
 
 If you've gotten to this point, your RaSCSI board and optional daughter board are ready to use.
