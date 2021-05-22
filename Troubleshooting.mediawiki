@@ -32,6 +32,8 @@ cd ~/RASCSI/src/loopback_test/
 
 The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
 
+Note: this concept was original created by Saybur for the Scuznet board: https://github.com/saybur/scuznet/tree/master/testing
+
 === Example Successful Test Run ===
 [[images/loopback_test_success.png]]
 
