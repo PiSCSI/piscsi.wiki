@@ -17,8 +17,11 @@ A way to check out the RaSCSI hardware is to create a loopback cable. This can b
 The diagram for the loopback connections is shown here. This is when ''looking into the RaSCSI board connector'' (female connector)
 
 [[images/SCSI_Loopback_Female.png | height = 250px]]
+[https://drive.google.com/file/d/1LOT1FmA7XpJ3NWiGojUwsjnxTC_x_HD8/view?usp=sharing | Link to original drawing]
 
 Once you have the loopback connections made, you can checkout the RaSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
+	
+''''Ensure that you have termination enabled before running this test!!''''
 
 ```
 cd ~
