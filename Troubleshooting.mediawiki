@@ -9,7 +9,10 @@ https://lowendmac.com/1998/termination-explained/
 == Check the Termination again ==
 Re-check it again.
 
-== Multimeter testing ==
+== Loopback Testing ==
+[[File:images/SCSI_Loopback_Female.png|Female connector loopback cable]]
+
+== Multimeter Testing ==
 Turn on the termination DIP switches
 
 Pull out your trusty multimeter. With the RaSCSI software running, disconnect all SCSI devices and check the voltages:
