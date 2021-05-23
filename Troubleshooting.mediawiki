@@ -10,9 +10,44 @@ https://lowendmac.com/1998/termination-explained/
 Re-check it again.
 
 == Loopback Testing ==
-[[File:images/SCSI_Loopback_Female.png|Female connector loopback cable]]
+A way to check out the RaSCSI hardware is to create a loopback cable. This can be done using jumper wires or a specially-constructed DB25 male jack connector can be created to allow easy re-use.
+
+[[images/loopback_picture.jpg | height = 250px]]
+
+The diagram for the loopback connections is shown here. This is when ''looking into the RaSCSI board connector'' (female connector)
+
+[[images/SCSI_Loopback_Female.png | height = 250px]]
+[https://drive.google.com/file/d/1LOT1FmA7XpJ3NWiGojUwsjnxTC_x_HD8/view?usp=sharing Link to original drawing]
+
+Once you have the loopback connections made, you can checkout the RaSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
+	
+''''Ensure that you have termination enabled before running this test!!''''
+
+```
+cd ~
+git clone https://github.com/akuker/RASCSI.git
+cd ~/RASCSI
+# FOR NOW, the code is only available on the 'rascsi_checkout' branch
+git checkout rascsi_checkout
+cd ~/RASCSI/src/loopback_test/
+./test.py
+```
+
+The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
+
+Note: this concept was original created by Saybur for the Scuznet board: https://github.com/saybur/scuznet/tree/master/testing
+
+=== Example Successful Test Run ===
+[[images/loopback_test_success.png]]
+
+=== Example Test Run With Failures ===
+[[images/loopback_test_failed.png]]
+
+In this case, there is something wrong with either the "C/D" SCSI signal or the "D4" SCSI data line or both.
 
 == Multimeter Testing ==
+You can test each individual SCSI signal using a multimeter. This procedure is listed here.
+
 Turn on the termination DIP switches
 
 Pull out your trusty multimeter. With the RaSCSI software running, disconnect all SCSI devices and check the voltages:
