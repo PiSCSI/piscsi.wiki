@@ -12,7 +12,7 @@ Re-check it again.
 == Loopback Testing ==
 A way to check out the RaSCSI hardware is to create a loopback cable. This can be done using jumper wires or a specially-constructed DB25 male jack connector can be created to allow easy re-use.
 
-[[images/loopback_picture.jpg | height = 250px]][[images/loopback_option_2.jpg | height=250px]]
+[[images/loopback_picture.jpg | height = 150px]][[images/loopback_option_2.jpg | height=200px]]
 
 The diagram for the loopback connections is shown here. Note that the RaSCSI connector is a FEMALE connector. If you are using a gender changer (as in the previous picture), you want to use the MALE connector pinout
 
