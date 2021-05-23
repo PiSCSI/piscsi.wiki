@@ -25,7 +25,7 @@ Once you have the loopback connections made, you can checkout the RaSCSI source 
 
 - '''Ensure that you have termination enabled before running this test!!'''
 
-- '''Ensure that the RaSCSI service is NOT running `sudo systemctl stop rascsi`'''
+- '''Ensure that the RaSCSI service is NOT running''' `sudo systemctl stop rascsi`
 
 ```
 cd ~
