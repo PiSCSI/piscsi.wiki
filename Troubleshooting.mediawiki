@@ -21,7 +21,10 @@ The diagram for the loopback connections is shown here. This is when ''looking i
 
 Once you have the loopback connections made, you can checkout the RaSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
 	
-''''Ensure that you have termination enabled before running this test!!''''
+'''Before running this test:```
+
+- '''Ensure that you have termination enabled before running this test!!'''
+- '''Ensure that the RaSCSI service is NOT running `sudo systemctl stop rascsi`'''
 
 ```
 cd ~
