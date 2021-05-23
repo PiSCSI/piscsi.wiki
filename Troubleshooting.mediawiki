@@ -14,9 +14,12 @@ A way to check out the RaSCSI hardware is to create a loopback cable. This can b
 
 [[images/loopback_picture.jpg | height = 250px]][[images/loopback_option_2.jpg | height=250px]]
 
-The diagram for the loopback connections is shown here. This is when ''looking into the RaSCSI board connector'' (female connector)
+The diagram for the loopback connections is shown here. Note that the RaSCSI connector is a FEMALE connector. If you are using a gender changer (as in the previous picture), you want to use the MALE connector pinout
 
-[[images/SCSI_Loopback_Female.png | height = 250px]]
+{|
+| '''FEMALE connector pinout''' [[images/SCSI_Loopback_Female.png | height = 250px]]
+| '''MALE connector pinout''' [[images/SCSI_Loopback_Male.png | height = 250px]]
+|}
 [https://drive.google.com/file/d/1LOT1FmA7XpJ3NWiGojUwsjnxTC_x_HD8/view?usp=sharing Link to original drawing]
 
 Once you have the loopback connections made, you can checkout the RaSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
@@ -26,6 +29,10 @@ Once you have the loopback connections made, you can checkout the RaSCSI source 
 - '''Ensure that you have termination enabled before running this test!!'''
 
 - '''Ensure that the RaSCSI service is NOT running''' `sudo systemctl stop rascsi`
+
+- '''Double check your loopback that you do NOT have TERM POWER connected to Ground!!!'''
+
+[[images/mackey.jpg | height = 250px]]
 
 ```
 cd ~
