@@ -11,7 +11,7 @@
 
 <a href="https://www.tindie.com/stores/landogriffin/?ref=offsite_badges&utm_source=sellers_akuker&utm_medium=badges&utm_campaign=badge_medium"> [[https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png]]</a>
 
-- [https://samplerspa.de/ SamplerSpa.de] has the pre-assembled versions available for sale in Germany. He also has a great assortment of vintage SCSI accessories: https://samplerspa.de/
+- [https://samplerspa.de/ SamplerSpa.de] has the pre-assembled versions available for sale in Germany. He also has a great assortment of vintage computing accessories: https://samplerspa.de/
 
 - You are welcome to build your own! The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer. I typically use [https://www.jlcpcb.com JLCPCB], since they are able to pre-install the tiny resistors in the factory for a low fee.
 
