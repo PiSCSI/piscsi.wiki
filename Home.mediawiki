@@ -1,11 +1,21 @@
 = What is RaSCSI =
 {|
 |RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
-<BR><BR>
-'''Notice!''': As of 2021-Apr-22 RaSCSI assembled boards are IN stock. Kits should be available early May. Daisy chain boards should also be available in early May. [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]. 
+
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
+
+== Where can I get one?? ==
+- akuker has the kits, pre-assembled versions and daisy chain boards available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]. These ship to most countries from the US.
+
+<a href="https://www.tindie.com/stores/landogriffin/?ref=offsite_badges&utm_source=sellers_akuker&utm_medium=badges&utm_campaign=badge_medium"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png" alt="I sell on Tindie" width="150" height="78"></a>
+
+- [https://samplerspa.de/ SamplerSpa.de] has the pre-assembled versions available for sale in Germany. He also has a great assortment of vintage SCSI accessories: https://samplerspa.de/
+
+- You are welcome to build your own! The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer. I typically use [https://www.jlcpcb.com JLCPCB], since they are able to pre-install the tiny resistors in the factory for a low fee.
+
+== Want to chat? ==
 <a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage Macintosh users.
 
 __TOC__
