@@ -16,7 +16,7 @@
 - You are welcome to build your own! The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer. I typically use [https://www.jlcpcb.com JLCPCB], since they are able to pre-install the tiny resistors in the factory for a low fee.
 
 == Want to chat? ==
-<a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage Macintosh users.
+<a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
 
 __TOC__
 
