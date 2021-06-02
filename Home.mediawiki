@@ -87,9 +87,15 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |✅
 |❌
 |-
-|Net device
+|Sharp x68000 Net device
 |❌
 |✅
+|❌
+|❌
+|-
+|DaynaPort SCSI/Link
+|✅ (beta)
+|❌
 |❌
 |❌
 |-
