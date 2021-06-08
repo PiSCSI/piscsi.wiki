@@ -68,6 +68,11 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |❔
 |-
+|-
+|Atari Falcon (Using HD Driver 11)
+|✅
+|❔
+|-
 |E-mu ESI-32 Sampler
 |✅
 |❔
