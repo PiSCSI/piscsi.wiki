@@ -73,7 +73,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
-|Atari TT (Using HD Driver 9.10, nothing higher)
+|Atari TT (Using HD Driver 11)
 |✅
 |✅
 |-
