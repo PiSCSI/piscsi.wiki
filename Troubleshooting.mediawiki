@@ -38,9 +38,10 @@ Once you have the loopback connections made, you can checkout the RaSCSI source 
 cd ~
 git clone https://github.com/akuker/RASCSI.git
 cd ~/RASCSI
-# FOR NOW, the code is only available on the 'rascsi_checkout' branch
-git checkout rascsi_checkout
+# FOR NOW, the code is only available on the 'develop' branch
+git checkout develop
 cd ~/RASCSI/src/loopback_test/
+pip install RPi.GPIO
 ./test.py
 ```
 
