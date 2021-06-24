@@ -220,3 +220,25 @@ This is a known bug with the RaSCSI software. You can mitigate it by changing ID
  ID 0 - RaSCSI-Boot.hda
  ID 1 - DaynaPort SCSI/Link
 This bug will be fixed in a future update. I've seen the most success attaching the DaynaPort on ID 1, as ID 2 gave me the Duplicate ID error. This only seems to be happening with the DaynaPort device. 
+
+== SPDLOG compile error ==
+If you see an error like the following, your Raspberry Pi OS may be too old.
+
+```
+log.h:22:3: error: ‘log’ is not a member of ‘spdlog’
+   spdlog::log(loglevel,buf);}while(0);
+```
+
+The easiest approach would be to generate a new SD card with the latest version of Raspberry Pi OS, using the Raspberry Pi Imager (https://www.raspberrypi.org/software/). You can also try to update libspdlog-dev to a newer version.
+
+You can check which version of spdlog you're using with the following command:
+
+```
+pi@rascsi:~ $ sudo apt search libspdlog
+Sorting... Done
+Full Text Search... Done
+libspdlog-dev/stable,now 1:1.3.1-1+rpi1 armhf [installed]
+  Very fast, header only, C++ logging library
+
+pi@rascsi:~ $
+```
