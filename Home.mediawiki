@@ -189,7 +189,7 @@ XReyRobert was the first one to check in the RaSCSI source code into GitHub. It 
 [[https://github.com/akuker/RASCSI/blob/master/doc/rascsi_en.txt]]
 [[https://github.com/akuker/RASCSI/blob/master/doc/x68k_en.txt]]
 
-_The above three documents were automatically translated from Japanese to English by Google Translate, so they need some clean-up_
+The above three documents were automatically translated from Japanese to English by Google Translate, so they need some clean-up
 
 == Software ==
 
