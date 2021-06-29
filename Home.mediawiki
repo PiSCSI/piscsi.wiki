@@ -36,24 +36,35 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 !scope="col"| 
 !scope="col"| RaSCSI<BR>(68kmla edition)
 !scope="col"| RaSCSI<BR>(GIMONS)
+!scope="col"| BlueSCSI
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
 |Links to more information
 |[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
 |[http://retropc.net/gimons/rascsi/ Homepage]
+|[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
+|-
+|Cost
+|$$
+|$$
+|$
+|$$
+|$$$
 |-
 |Code & Documentation
 |English
 |Japanese
 |English
 |English
+|English
 |-
 |Primary target systems
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |General SCSI
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |-
@@ -62,14 +73,17 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |✅
 |✅
 |✅
+|✅
 |-
 |CD device
 |✅
 |✅
+|❌
 |✅
 |✅
 |-
 |Floppy device
+|❌
 |❌
 |❌
 |✅
@@ -78,12 +92,14 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |Zip device
 |❌
 |❌
+|❌
 |✅
 |❌
 |-
 |MO device
 |✅
 |✅
+|❌
 |✅
 |❌
 |-
@@ -92,14 +108,17 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |✅
 |❌
 |❌
+|❌
 |-
 |DaynaPort SCSI/Link
 |✅ (beta)
 |❌
 |❌
 |❌
+|❌
 |-
 |CD Audio
+|❌
 |❌
 |❌
 |❌
