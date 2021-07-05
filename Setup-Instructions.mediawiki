@@ -139,5 +139,11 @@ To build for x86_64 linux
 To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 
+= (Optional) Compiling with Eclipse IDE (CDT) on X86/X86_64 =
+
+This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
+  CROSS_COMPILE= (empty)
+  EXTRA_FLAGS=-fpermissive -DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
+
 = Advanced users - bare-metal installation =
 It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. We hope to flush out this method in the future.
