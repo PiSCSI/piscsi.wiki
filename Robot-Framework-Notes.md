@@ -4,6 +4,7 @@
 ```
 sudo apt install python3-pip
 sudo pip3 install robotframework
+sudo pip3 install robotframework-sshlibrary
 ```
 ## (Optional) Install VSCode
 ```
