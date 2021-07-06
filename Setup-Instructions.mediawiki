@@ -143,6 +143,7 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
 
 This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
   CROSS_COMPILE= (empty)
+  DEBUG=1
   EXTRA_FLAGS=-fpermissive -DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
 
 Note that the EXTRA_FLAGS settings is currently only available in the develop branch.
