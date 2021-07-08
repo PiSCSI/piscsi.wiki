@@ -144,9 +144,9 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
 This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
   CROSS_COMPILE= (empty)
   DEBUG=1
-  EXTRA_FLAGS=-fpermissive -DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
+  EXTRA_FLAGS=-DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
 
-Note that the EXTRA_FLAGS settings is currently only available in the develop branch.
+Note that the EXTRA_FLAGS settings is currently only available in the develop branch. The EXTRA_FLAGS setting above in general resolves issues when compiling on other platforms than Raspberry Pi OS.
 
 = Advanced users - bare-metal installation =
 It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. We hope to flush out this method in the future.
