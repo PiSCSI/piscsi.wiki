@@ -77,6 +77,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
+|Atari TT System V Release 4.0 1.1-06
+|✅
+|✅
+|-
 |E-mu ESI-32 Sampler
 |✅
 |❔
