@@ -77,10 +77,6 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
-|Atari TT MagicMac, HDDRIVER 11
-|✅
-|n/a
-|-
 |Atari TT System V Release 4.0 1.1-06
 |✅
 |✅
@@ -99,6 +95,9 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |❔
 |-
+|Macintosh Performa 630 MagicMac, HDDRIVER 11
+|✅
+|n/a
 |-
 |Macintosh Plus
 |✅
