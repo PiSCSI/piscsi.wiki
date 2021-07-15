@@ -91,6 +91,11 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |✅
 |-
+|Macintosh Performa 630, MacOS 7.6
+|✅
+|❌ [https://github.com/akuker/RASCSI/issues/132 Issue #132]
+|-
+|-
 |Macintosh Plus
 |✅
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
