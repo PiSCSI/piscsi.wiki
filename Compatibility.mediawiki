@@ -69,13 +69,17 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |-
 |-
-|Atari Falcon (SCSI, using HDDRIVER 11)
+|Atari Falcon SCSI, HDDRIVER 11
 |✅
 |✅
 |-
-|Atari TT (SCSI and ACSI, using HDDRIVER 11)
+|Atari TT SCSI and ACSI, HDDRIVER 11
 |✅
 |✅
+|-
+|Atari TT MagicMac, HDDRIVER 11
+|✅
+|n/a
 |-
 |Atari TT System V Release 4.0 1.1-06
 |✅
