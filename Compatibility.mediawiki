@@ -81,6 +81,10 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |-
+|Atari TT Linux68k 2.0.36
+|✅ (develop branch only)
+|n/a (booted from TOS)
+|-
 |E-mu ESI-32 Sampler
 |✅
 |❔
