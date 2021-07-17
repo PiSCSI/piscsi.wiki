@@ -36,12 +36,6 @@ dd if=/dev/zero of=/home/pi/images/new_drive.hda bs=4M count=100
 ls -la /home/pi/images/new_drive.hda
 ```
 
-In case the fallocate command is available a much faster alternative is
-
-```
-fallocate -l 419430400 /home/pi/images/new_drive.hda
-ls -la /home/pi/images/new_drive.hda
-```
 Output from the above commands should look like this
 
 ```
@@ -54,6 +48,16 @@ pi@raspberrypi:~ $ ls -la /home/pi/images/new_drive.hda
 ```
 
 In the above example, ''bs'' is the block size, and ''count'' is the number of blocks. The above command will create an empty 400MB (4M x 100) image located at <code>/home/pi/images/new_drive.hda</code>. If bs is not specified, <code>dd</code> will use the default block size of 512, and you will need to adjust the count. Setting bs to 4M will speed up the file creation significantly. 
+
+
+In case the fallocate command is available a much faster alternative to the dd command is
+
+```
+fallocate -l 419430400 /home/pi/images/new_drive.hda
+ls -la /home/pi/images/new_drive.hda
+```
+
+The image size is specified in bytes.
 
 == Check existing SCSI IDs ==
 
