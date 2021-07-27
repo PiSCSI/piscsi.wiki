@@ -1,4 +1,4 @@
-# DaynaPort SCSI/Link
+# DaynaPort SCSI/Link Ethernet
 RaSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for a host to connect to a local area network through the Raspberry Pi's network connection (either wired or wireless)
 <table>
 <tr>
