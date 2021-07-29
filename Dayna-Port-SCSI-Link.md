@@ -20,8 +20,13 @@ Depending upon which use case matches your situation, the Raspberry Pi configura
 
 - Download and install latest version of RaSCSI:
 ```
-cd ~  
-git clone https://github.com/akuker/RASCSI.git # Note you may already have it, in that case skip.
+cd ~
+
+# Install git and clone RaSCSI if you haven't:
+sudo apt install git
+git clone https://github.com/akuker/RASCSI.git
+
+# Then:
 cd ~/RASCSI
 git checkout daynaport3
 ./easyinstall.sh # Select option 3
