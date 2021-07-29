@@ -26,7 +26,7 @@ sudo apt-get install bridge-utils
 - Download and install latest version of RaSCSI:
 ```
 cd ~  
-git clone https://github.com/akuker/RASCSI.git  
+git clone https://github.com/akuker/RASCSI.git
 cd ~/RASCSI
 git checkout daynaport3
 cd ~/RASCSI/src/raspberrypi 
@@ -127,8 +127,8 @@ Note: MacTCP does NOT support DHCP. If you still want to use MacTCP, there is a 
 *(Note the following instructions were written for MacOS 7.1 and 7.5. There may be slight differences on other versions)*
 
 - Download and install [Open Transport 1.3](https://macintoshgarden.org/apps/open-transport-13-gold-master)
-- Download and install the [DaynaPort 7.5.3 Drivers](drivers/daynaport-installer-753.hqx)
-  - Mirror: [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
+- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/DaynaPORT7.5.3.sit_.hqx)
+  - Mirrors: [Github](drivers/daynaport-installer-753.hqx), [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
   - <s>[DaynaPort 7.7.1 Drivers](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/DaynaPORT_7.7.1.iso) - These have not been tested</s>
 
 <a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_1.jpg" alt="DaynaPort Installer 1" width="200"></a>
