@@ -18,25 +18,13 @@ Depending upon which use case matches your situation, the Raspberry Pi configura
 
 ## Basic Raspberry Pi Setup
 
-- Install bridge utilities
-```
-sudo apt-get install bridge-utils
-```
-
 - Download and install latest version of RaSCSI:
 ```
 cd ~  
-git clone https://github.com/akuker/RASCSI.git
+git clone https://github.com/akuker/RASCSI.git # Note you may already have it, in that case skip.
 cd ~/RASCSI
 git checkout daynaport3
-cd ~/RASCSI/src/raspberrypi 
-make all CONNECT_TYPE=FULLSPEC
-# If you already have the RaSCSI service running, you'll need to run:
-sudo systemctl stop rascsi
-sudo make install CONNECT_TYPE=FULLSPEC
-# You may also need to run the following command to re-load the daemon configuration. (Linux will warn you if you do)
-sudo systemctl daemon-reload
-sudo systemctl start rascsi
+./easyinstall.sh # Select option 3
 ```
 
 ## Wired Raspberry Pi Setup
