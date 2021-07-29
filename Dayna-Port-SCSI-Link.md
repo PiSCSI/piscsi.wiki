@@ -29,7 +29,7 @@ git clone https://github.com/akuker/RASCSI.git
 # Then:
 cd ~/RASCSI
 git checkout daynaport3
-./easyinstall.sh # Select option 3
+./easyinstall.sh # Select option 0 if new install, 3 if updating
 ```
 
 ## Wired Raspberry Pi Setup
