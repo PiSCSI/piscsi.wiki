@@ -13,7 +13,7 @@ The instructions for either of these use cases assume that you're using a DHCP s
 Depending upon which use case matches your situation, the Raspberry Pi configuration will be slightly different.
 
 <table style="border: 1px solid red"><tr><td>
-<span style="color:red">Currently the DaynaPort functionality is only on the `daynaport3` branch. You will need to checkout that version of RaSCSI to try it out</span>
+<span style="color:red">Currently the DaynaPort functionality is only on the `develop` branch. You will need to checkout that version of RaSCSI to try it out</span>
 </td></tr></table>
 
 ## Basic Raspberry Pi Setup
@@ -28,7 +28,7 @@ git clone https://github.com/akuker/RASCSI.git
 
 # Then:
 cd ~/RASCSI
-git checkout daynaport3
+git checkout develop
 ./easyinstall.sh # Select option 0 if new install, 3 if updating
 ```
 
@@ -51,6 +51,9 @@ In this section, we're going to reconfigure the network so that eth0 is just an 
   ```denyinterfaces eth0```
 
 - Reboot the Pi
+
+**NOTE**: Your IP address may change after the reboot!
+
 - After the reboot, run `ip addr show`. You should see that eth0 does NOT have an IP address, and that rascsi_bridge DOES have an IP address assigned.
 
 <a href="images/daynaport_bridge_config.png"><img src="images/daynaport_bridge_config.png" alt="Example Bridge Configuration" width="400"></a>
