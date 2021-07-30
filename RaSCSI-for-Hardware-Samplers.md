@@ -401,7 +401,7 @@ Model|Version|Connector|Max HD Size|Status
 S-550|ver|-|-|Not tested
 W-30|ver|-|-|Not tested
 S-750/S-770|ver|-|-|Not tested
-S-760|ver|-|-|Not tested
+S-760|ver|-|-|Working
 SP-700|ver|-|-|Not tested
 DJ-70mk2|ver|-|-|Not tested
 XV-5080|ver|-|-|Not tested
