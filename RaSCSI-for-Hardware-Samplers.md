@@ -347,6 +347,8 @@ S3000XL/S3200XL/CD3000XL|2.0|DB25|-|Working
 S2000|2.0|DB25|-|Working
 S5000/S6000|ver|HD50|-|Not tested
 Z4/Z8|1.45|HD50|-|Working
+Caveats: Akai S-series CD-ROM images must have the extension .hda and be mounted as HDD images. HDD images must be formatted with 1k sector size which is currently not supported by the web UI.
+
 
 ### Akai MPC
 Model|Version|Connector|Max HD Size|Status
@@ -373,8 +375,10 @@ ESI-32/ESI-4000/ESI-2000|3.02|CN50|-|Working
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 EPS 16+|ver|-|-|Not tested
-ASR 10/88|ver|-|-|Not tested
+ASR 10/88|ver|-|-|Not tested (most likely working, see TS-10)
 ASR-X/ASR-X Pro|ver|-|-|Not tested
+TS-10/12|2.3|DB25|-|Working
+Caveats: Ensoniq CD-ROM images must have the extension .hda and be mounted as HDD images
 
 ### Fairlight
 Model|Version|Connector|Max HD Size|Status
