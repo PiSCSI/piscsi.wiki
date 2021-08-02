@@ -157,13 +157,13 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 |<code>raspi-gpio set 7 op dl</code> 
 |- 
 |REQ
-|15
+|22
 |TAD (GPIO 7)
 |<code>raspi-gpio set 7 op dh</code> 
 |<code>raspi-gpio set 7 op dl</code> 
 |- 
 |C/D
-|18
+|24
 |TAD (GPIO 7)
 |<code>raspi-gpio set 7 op dh</code> 
 |<code>raspi-gpio set 7 op dl</code> 
