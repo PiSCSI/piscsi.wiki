@@ -237,7 +237,7 @@ Apply flux as you did when installing the transceivers. <BR>
 In this image, the flux is barely visible, almost like it's not there.<BR>
 |[[images/assembly/WIN_20200905_18_55_02_Pro.jpg | width = 500px]]
 |-
-|Locate the switch on the pads. and solder it in place.
+|Locate the switch on the pads. and solder it in place. On should be facing the RaSCSI logo.
 |[[images/assembly/WIN_20200905_18_56_09_Pro.jpg | width = 500px]]
 |-
 |You're doing great!  Keep going!
