@@ -256,6 +256,9 @@ sudo vi /etc/systemd/system/rascsi.service
 ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 /home/pi/images/this-house-is-a-prison.hda -ID5 /home/pi/images/simcity.iso
 ```
 
+'''Note:''' There is a current bug when providing multiple IDs - see this issue for more info https://github.com/akuker/RASCSI/issues/101
+
+
 '''5.''' Save the file and exit the editor.
 
 '''Note:''' If in the future you make any changes to the rascsi.service file like the above, you will need to run "sudo systemctl daemon-reload" for systemd to read your changes.
