@@ -167,6 +167,10 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |❔
 |-
+|Gentoo Linux 5.4 (Adaptec 2940AU)
+|✅ (develop branch only)
+|❔
+|-
 |Test on something not listed?
 |Add it here!
 |
