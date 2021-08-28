@@ -87,22 +87,49 @@ ExecStart=/usr/local/bin/rascsi -ID2 daynaport
 ## Wireless Raspberry Pi Setup
 *Only use this section if your Raspberry Pi is connected to a wireless network or you want to use [Network Address Translation \(NAT\)](https://en.wikipedia.org/wiki/Network_address_translation)*
 
-<div style="color:Grey">**This section is not complete!!**</div>
+The goal of this section is to create the network bridge with a static IP address, and then configure NAT using iptables rules to share the connection with the DaynaPORT interface.
 
-<p style="color:Grey">**This section is not complete!!**
+- Set up your network on the Raspberry Pi. Make sure you can connect to the internet with a web browser, etc.
+- Set up the rascsi_bridge interface and assign it a static IP address. By adding the following to /etc/rc.local before the exit line, the interface will be created on startup.
 
-<p style="color:Grey">**This section is not complete!!**
+```
+brctl addbr rascsi_bridge
+ifconfig rascsi_bridge 10.10.20.1/24 up
+```
 
-<p style="color:Grey">**This section is not complete!!**
+- Edit /etc/sysctl.conf and uncomment
+```
+net.ipv4.ip_forward=1
+```
 
-<span style="color:Grey">At a high level....</span>
-- <span style="color:Grey">Set up your network on the Raspberry Pi. Make sure you can connect to the internet with a web browser, etc.</span>
-- <span style="color:Grey">You'll want to set up the `rascsi_bridge` to be created at startup. This is what RaSCSI will connect to.</span>
-- <span style="color:Grey">Configure NAT to share your internet connection with the `rascsi_bridge` interface. Some potential starting points:</span>
-  - https://www.glennklockwood.com/sysadmin-howtos/rpi-wifi-island.html
-  - https://gist.github.com/cellularmitosis/8294f0800e6d4b4022772fe8869d8a6f
+- Set up iptables by first clearing any existing rules, then configure masquerading on wlan0
+```
+sudo iptables --flush
+sudo iptables -t nat -F
+sudo iptables -X
+sudo iptables -Z
+sudo iptables -P INPUT ACCEPT
+sudo iptables -P OUTPUT ACCEPT
+sudo iptables -P FORWARD ACCEPT
+sudo iptables -t nat -A POSTROUTING -o wlan0 -s 10.10.20.0/24 -j MASQUERADE
+```
 
-<span style="color:Grey">Note: AppleTalk *probably* won't work to communicate with other devices on the network. This needs to be validated</span>
+- Make iptables rules permanent (answer yes to the first question; second question doesn’t matter)
+```
+sudo apt-get install iptables-persistent
+```
+
+Reboot the Pi
+
+On the Mac side, in the TCP/IP or MacTCP control panel choose Manual and input:
+* IP address 10.10.20.2
+* Network mask 255.255.255.0
+* Router 10.10.20.1
+* Name server can be any DNS server; [Google's Public DNS servers](https://developers.google.com/speed/public-dns) work well for this purpose 
+** It’s recommended to specify at least two DNS addresses
+
+
+<span style="color:Grey">Note: AppleTalk won't work to communicate with other devices on the network with this configuration.</span>
 
 
 
