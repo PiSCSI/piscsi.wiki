@@ -156,6 +156,8 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 - Reboot your Macintosh
 - Open up the MacTCP control panel and configure it with a static IP address matching the rascsi_bridge configuration on your RaSCSI
 -- Example below for when rascsi_bridge is set to 10.10.20.1, and using Google Public DNS servers
+- Reboot your Macintosh again
+- Test your network connection with [MacTCP Ping](http://www.macorchard.com/classic/network/MacTCPPing.php) by f.e. pinging a DNS server (8.8.8.8)
 
 ![MacTCP Config1](https://user-images.githubusercontent.com/7600467/131217565-49523965-ef07-4158-9d8b-7fed940d89c4.png)
 ![MacTCP Config2](https://user-images.githubusercontent.com/7600467/131217568-9a7dd85d-f997-4f06-b5f4-3bb49e370d22.png)
@@ -184,7 +186,7 @@ Once the install is complete, reboot the Macintosh.
 
 **TODO: Create .HDA image with all of the needed drivers and upload to [Macintosh Garden](https://macintoshgarden.org/apps/rascsi-68kmla-edition)**
 
-**Optional** Its recomended to also install the diagnostics utilities. These can help in troubleshooting. To install these, run the `diagnostics.sea` file included with the driver installer.
+**Optional** Its recommended to also install the diagnostics utilities. These can help in troubleshooting. To install these, run the `diagnostics.sea` file included with the driver installer.
 
 ## Software Diagnostics
 This application will verify that you have the drivers correctly installed and that you are communicating with the virtual DaynaPort SCSI/Link. When you launch the software diagnostics tool, you should see something resembling this output:
@@ -201,6 +203,12 @@ When you first launch the application, it will warn you that you MUST reboot aft
 After you click Continue, it may take a few seconds for the diagnostics to run. When they complete, you should see something resembling this:
 
 <a href="images/daynaport_hw_diagnostics_output.jpg"><img src="images/daynaport_hw_diagnostics_output.jpg" alt="Hw Diagnostics Ooutpu" width="200"></a>
+
+## OTTool
+
+Another excellent troubleshooting tool it Apple's [OTTool 1.2.1](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/OTTool_1.2.1.sit).  It requires Open Transport 1.3 to be installed, provides detailed information about the network interface, and has several built-in features for domain name resolution, ping, traceroute, etc.
+
+One way to know that your DaynaPort interface is set up correctly locally, is that OTTool shows that the interface has been assigned an IP address. That helps you eliminate other problems such as bridge or NAT configuration on the RaSCSI host.
 
 # <img src="images/atari.jpg" alt="Atari Logo" height="30"> Atari ST Setup Instructions
 
@@ -226,7 +234,7 @@ The current working copy of the DaynaPort SCSI Link command set is available her
 <a href="images/DaynaPort_3.jpg"><img src="images/DaynaPort_3.jpg" alt="DaynaPort Image 3" width="200"></a>
 <a href="images/DaynaPort_4.jpg"><img src="images/DaynaPort_4.jpg" alt="DaynaPort Image 4" width="200"></a>
 
-The Farralon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
+The Farallon EtherMac is probably [identical to the DaynaPort SCSI/Link-T](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/)
 
 
 ## Links:
