@@ -146,6 +146,9 @@ Open transport is recommended if you're not sure which one you want to use.
 ## Classic Networking (MacTCP)
 Note: MacTCP does NOT support DHCP. If you still want to use MacTCP, there is a [68kmla forum post](https://68kmla.org/forums/topic/29592-farallon-ethermac-adapter/) with screenshots of how it has been previously configured. (Note: A Farallon EtherMac is just a re-branded DaynaPort SCSI/Link)
 
+![MacTCP Config1](https://user-images.githubusercontent.com/7600467/131217565-49523965-ef07-4158-9d8b-7fed940d89c4.png)
+![MacTCP Config2](https://user-images.githubusercontent.com/7600467/131217568-9a7dd85d-f997-4f06-b5f4-3bb49e370d22.png)
+
 ## Open Transport
 *(Note the following instructions were written for MacOS 7.1 and 7.5. There may be slight differences on other versions)*
 
