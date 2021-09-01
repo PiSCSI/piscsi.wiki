@@ -76,7 +76,7 @@ To actually run the RaSCSI software, you may need to install Linux packages that
 
 If you use the easyinstall.sh script to install RaSCSI it will take care of installing the dependencies for you.  But if you are installing manually, you will have to use the package manager on your Linux system to install the required packages yourself.
 
-One way to do this is to open up the easyinstall.sh script in a text editor and find the part of the script where /function installPackages()/ is defined.  Copy the line that begins with /sudo apt-get update && sudo apt install/ and paste into the terminal of your Pi and execute.  This should automatically resolve and install the packages that you need for your system.
+One way to do this is to open up the easyinstall.sh script in a text editor and find the part of the script where "function installPackages()" is defined.  Copy the line that begins with "sudo apt-get update && sudo apt install" and paste into the terminal of your Pi and execute.  This should automatically resolve and install the packages that you need for your system.
 
 Note that when moving to a major new version of RaSCSI there may have been new dependencies introduced, for instance when trying out '''develop''' after having used '''master'''.  It is good practice to run the easyinstall.sh script again in these cases.
 
