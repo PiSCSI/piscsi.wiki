@@ -70,6 +70,12 @@ sudo systemctl status rascsi
 ```
 '''6.''' If the above steps complete successfully, you are now done cloning and building the RaSCSI software.
 
+== Installing required Linux packages ==
+
+To actually run the RaSCSI software, you may need to install Linux packages that the software depends on.  Without those packages, the software will not run properly, and throw an error when you try to launch it.
+
+If you use the easyinstall.sh script to install RaSCSI it will take care of installing the dependencies for you.  But if you are installing manually, you will have to use the package manager on your Linux system to install the required packages yourself.  One way to do this is to open up the easyinstall.sh script in a text editor and find the part of the script where "function installPackages()" is defined.  Copy the line that begins with "sudo apt-get update && sudo apt install" and paste into the terminal of your Pi and execute.  This should automatically resolve and install the packages that you need for your system.
+
 == Upgrading an existing installation to the latest ==
 
 As this project is still under active development, many of you will want to upgrade your existing RaSCSI software.  That's super easy, just follow these steps.
