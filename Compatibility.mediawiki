@@ -47,132 +47,162 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 ! scope="col"| System
 ! scope="col"| Tested and working?
 ! scope="col"| Bootable from RaSCSI?
+! scope="col"| Software version
 |-
 |Akai MPC2000xl Sampler
 |✅
 |❔
+|
 |-
 |Akai S2000 Sampler
 |✅
 |❔
+|
 |-
 |Akai S3000xl Sampler
 |✅
 |❔
+|
 |-
 |Akai S1100 Sampler
 |✅
 |❔
+|
 |-
 |Apple IIe w/ SCSI Sandwich II card
 |✅
 |❔
-|-
+|
 |-
 |Atari Falcon SCSI, HDDRIVER 11
 |✅
 |✅
+|21.99 develop
 |-
 |Atari TT SCSI and ACSI, HDDRIVER 11
 |✅
 |✅
+|21.99 develop
 |-
 |Atari TT System V Release 4.0 1.1-06
 |✅
 |✅
+|21.99 develop
 |-
 |Atari TT Linux68k 2.0.36
-|✅ (develop branch only)
+|✅
 |n/a (booted from TOS)
+|21.99 develop
 |-
 |E-mu ESI-32 Sampler
 |✅
 |❔
+|
 |-
-|Generic 486 w/ Adaptec 2940UW2 card.  
-
+|Generic 486 w/ Adaptec 2940UW2 card.
 MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |✅
+|
 |-
 |Macintosh Performa 630, MacOS 7.6
 |✅
 |❔
+|21.99 develop
 |-
 |Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
 |✅
 |n/a (booted from MacOS)
+|21.99 develop
 |-
 |Macintosh Plus
 |✅
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
+|
 |-
 |Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
 |✅
 |✅
+|
 |-
 |Macintosh SE, SE FDHD, SE/30
 |✅
 |✅
+|
 |-
 |Macintosh Classic / Classic II
 |✅
 |✅
+|
 |-
 |Macintosh Color Classic / Color Classic II
 |✅
 |✅
+|
 |-
 |Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840
 |✅
 |✅ (Quadra 840av on 1p5 board)
+|
 |-
 |Macintosh Quadra 950
 |✅
 |✅ 
+|
 |-
 |Macintosh LCI/II/III
 |✅
 |✅
+|
 |-
 |Macintosh 7600 (With G3 Card)
 |✅
 |✅
+|
 |-
 |Macintosh PowerBook 180
 |✅
 |✅
+|
 |-
 |Macintosh PowerBook 540c
 |✅
 |✅
+|
 |-
 |Macintosh PowerBook 3400c
 |✅
 |✅
+|
 |-
 |Macintosh PowerBook G3 (Wallstreet II)
 |✅
 |✅
+|
 |-
 |Power Macintosh (variety of models)
 |❔
 |❔
+|
 |-
 |PowerMac G4 Quicksilver w/ Adaptec PCI SCSI Controller Card AHA-2930CU
 |✅
 |❔
+|
 |-
 |Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
 |✅
 |❔
+|
 |-
-|Gentoo Linux 5.4 (Adaptec 2940AU)
-|✅ (develop branch only)
+|Gentoo Linux with 5.4.141 kernel (Adaptec 2940AU)
+|✅
 |❔
+|21.99 develop
 |-
 |Test on something not listed?
 |Add it here!
+|
 |
 |-
 |}
