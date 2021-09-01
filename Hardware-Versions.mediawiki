@@ -58,8 +58,8 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p4 akuker 2.4]
 |FULLSPEC<br>(Initiator or Target)
 |Yes
-|<del>[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4_sch.pdf PDF]<br>
-[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]</del>
-|<del>[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]</del>
-|Testing in process. Only change is to add a high-density connector for PowerBooks
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4_sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]
+|Added optional high-density connector for PowerBooks and [https://en.wikipedia.org/wiki/Berg_connector Berg] power connector.
 |}
