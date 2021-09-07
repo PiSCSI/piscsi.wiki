@@ -132,9 +132,19 @@ The instructions up to this point are great for new users of the RaSCSI software
 
 RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. 
 
-'''Note:''' The Apple CD-ROM drivers in classic versions of Mac OS will NOT work with RaSCSI. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order Mac OS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack], or check out 3rd party CD-ROM drivers like [https://www.macintoshrepository.org/22253-cd-sunrise CD-Sunrise] which may also work. 
+'''Note:''' The Apple CD-ROM drivers in classic versions of Mac OS will NOT work with RaSCSI out of the box. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order Mac OS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack].
 
-RaSCSI also supports mounting MO images. As of 2020-09-14, we have not tested this with an image directly from an MO disk. An article on the [https://nfggames.com/forum2/index.php?topic=4917.msg32235#msg32235 NFGames forum] indicates MO images need to be 228518400 bytes in size to work properly. This still needs testing.
+CD-ROM drivers that have been verified working with RaSCSI:
+
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.4.2] pre-patched
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.3.1] pre-patched (recommended for system software compatibility and low memory requirements)
+* [https://macintoshgarden.org/apps/cddvd-drive-tuneup-203 CD/DVD TuneUp 2.0.3]
+* [https://macintoshgarden.org/apps/cd-sunrise-v22b CD-Sunrise 2.2c 1.0.4]
+* [https://macintoshgarden.org/apps/rapidcd RapidCD] (recommended for the highest CD-ROM image compatibility, but consumes a lot of memory)
+
+For detailed data on CD-ROM compatibility, see this [https://docs.google.com/spreadsheets/d/1g7WkncMj3IakksxiDnP4jbrsBUTnVnattWzr0tzC8zM/edit#gid=0 test report].
+
+RaSCSI also supports mounting Magneto-Optical (MO) images. As of 2020-09-14, we have not tested this with an image directly from an MO disk. An article on the [https://nfggames.com/forum2/index.php?topic=4917.msg32235#msg32235 NFGames forum] indicates MO images need to be 228518400 bytes in size to work properly. This still needs testing.
 
 == What else can RaSCSI do? ==
 
