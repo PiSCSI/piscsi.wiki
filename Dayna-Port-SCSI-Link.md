@@ -79,9 +79,7 @@ rascsi_bridge   8000.869bacd8de6f  no		         eth0
 ```
 ExecStart=/usr/local/bin/rascsi -ID2 daynaport
 ```
-  - If you modified the rascsi.service file, you will need to run 'systemctl daemon-reload` 
-
-
+  - If you modified the rascsi.service file, you will need to run `sudo systemctl daemon-reload` and `sudo service rascsi restart`
 
 
 ## Wireless Raspberry Pi Setup
