@@ -7,7 +7,7 @@ RaSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for 
 </tr>
 </table>
 
-The instructions for either of these use cases assume that you're using a DHCP server (which is typical of a home network). If you are using manually assigned IP addresses, you will need to tweak these instructions.
+The instructions for the wired network use case assumes that you're using a DHCP server (which is typical of a home network). The wireless use case will create an isolated subnet with manual IP assignment. If you're using manual IP addresses for your wired network, you may try to tweak the wireless example.
 
 # <img src="images/rpi_logo.png" alt="Raspberry Pi" height="30"> Raspberry Pi Setup
 Depending upon which use case matches your situation, the Raspberry Pi configuration will be slightly different.
