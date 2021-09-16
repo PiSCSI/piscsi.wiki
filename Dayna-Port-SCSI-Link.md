@@ -159,7 +159,7 @@ Ex. with rasctl / wireless / static IP, RaSCSI already running
 ```rasctl -i 6 -c attach -t scdp -f wlan0:10.10.20.1/24```
 
 
-- **(Optional)** Configure RaSCSI to start up with your DaynaPORT configuration.
+## **(Optional)** Configure RaSCSI to start up with your DaynaPORT configuration
 
 Here you have two options.  Either have the RaSCSI Web UI read your *default* configuration file on startup, or hard code the launch parameters in the rascsi.service ExecStart argument.  The latter is more permanent, while the former can be managed more easily through the Web UI.  Also note that the Web UI configuration will override whatever is defined in rascsi.service.
 
