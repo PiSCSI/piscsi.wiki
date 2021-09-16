@@ -30,7 +30,11 @@ git clone https://github.com/akuker/RASCSI.git
 cd ~/RASCSI
 git checkout develop
 ./easyinstall.sh # Select option 1 to install or update, or option 0 if you need a new drive image as well
+```
 
+- Run the network bridge setup script for wired or wireless:
+
+```
 # Scripted network configuration:
 ./easyinstall.sh # Select option 5 to configure wired, and 6 to configure wireless bridge
 
