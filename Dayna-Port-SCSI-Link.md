@@ -146,10 +146,16 @@ There are four ways to accomplish this:
 
 Note that by default, the DaynaPORT device will launch with parameters 'eth0,wlan0' meaning it will attempt to use eth0 first, and if unavailable then wlan0.  Also, note that the default IP address / netmask is 10.10.20.1/24.  So for most usecases, if you follow the automated process and use the default values, you don't have to specify any parameters when attaching the DaynaPORT device and it should work out of the box.
 
+Ex. with rascsi / wired / DHCP, RaSCSI *not* running as a service
+```sudo rascsi -ID 6 -t scdp eth0```
+
+Ex. with rasctl / wired / DHCP, RaSCSI already running
+```rasctl -i 6 -c attach -t scdp -f eth0```
+
 Ex. with rascsi / wireless / static IP, RaSCSI *not* running as a service
 ```sudo rascsi -ID 6 -t scdp wlan0:10.10.20.1/24```
 
-Ex. with rasctl / wireless/ static IP, RaSCSI already running
+Ex. with rasctl / wireless / static IP, RaSCSI already running
 ```rasctl -i 6 -c attach -t scdp -f wlan0:10.10.20.1/24```
 
 
