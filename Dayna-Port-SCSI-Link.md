@@ -120,10 +120,7 @@ sudo apt-get install iptables-persistent
 
 Reboot the Pi
 
-- **(Optional)** Modify your service startup script to automatically add the DaynaPort at startup. To do this, open `/etc/systemd/system/rascsi.service`. Modify the ExecStart line to add the ID and device. For example:
-```
-rascsi -ID 6 -t scdp wlan0:10.10.20.1/24
-```
+Note that unlike the wired configuration above, RaSCSI will stand up the rascsi_bridge interface automatically when you attach the DaynaPORT device, so there is no need to copy over the interface config file to interfaces.d .
 
 On the Mac side, in the TCP/IP or MacTCP control panel choose Manual and input:
 * IP address 10.10.20.2
