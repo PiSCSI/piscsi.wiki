@@ -188,14 +188,14 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 
 *The following instructions have been tested on System Software 6.0.7 and 7.1.1 Pro.
 
-- Download and install [Network Software Installer 1.5.1](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/NSI_1.5.1.sit)
-- Download [MacTCP 2.0.6](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/mactcp206.sit_.bin) and apply the [unofficial 2.1 patch](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/mactcp21patch.sit), then move it into the Extensions folder (SSW 7.0+) or in the root of the System Folder (SSW 6.0.x or earlier)
-- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/DaynaPORT7.5.3.sit_.hqx)
+- Download and install [Network Software Installer 1.5.1](https://macintoshgarden.org/apps/network-software-installer-version-11)
+- Download [MacTCP 2.0.6](https://macintoshgarden.org/apps/mactcp-206) and apply the unofficial 2.1 patch, then move it into the Extensions folder (SSW 7.0+) or in the root of the System Folder (SSW 6.0.x or earlier)
+- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/daynaport-drivers)
 - Reboot your Macintosh
 - Open up the MacTCP control panel and configure it with a static IP address matching the rascsi_bridge configuration on your RaSCSI
 -- Example below for when rascsi_bridge is set to 10.10.20.1, and using Google Public DNS servers
 - Reboot your Macintosh again
-- Test your network connection with [MacTCP Ping](http://download.info.apple.com/Apple_Support_Area/Apple_Software_Updates/English-North_American/Macintosh/Misc/MacTCP_Ping_2.0.2.sea.bin) by f.e. pinging a DNS server (8.8.8.8)
+- Test your network connection with [MacTCP Ping](https://macintoshgarden.org/apps/mactcp-ping) by f.e. pinging a DNS server (8.8.8.8)
 
 ![MacTCP Config1](https://user-images.githubusercontent.com/7600467/131217565-49523965-ef07-4158-9d8b-7fed940d89c4.png)
 ![MacTCP Config2](https://user-images.githubusercontent.com/7600467/131217568-9a7dd85d-f997-4f06-b5f4-3bb49e370d22.png)
@@ -204,7 +204,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 *(Note the following instructions were written for MacOS 7.1 and 7.5. There may be slight differences on other versions)*
 
 - Download and install [Open Transport 1.3](https://macintoshgarden.org/apps/open-transport-13-gold-master)
-- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/DaynaPORT7.5.3.sit_.hqx)
+- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/mactcp-ping)
   - Mirrors: [Github](drivers/daynaport-installer-753.hqx), [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
   - Alternative [DaynaPort 7.7.1 Drivers](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/DaynaPORT_7.7.1.iso)
 
