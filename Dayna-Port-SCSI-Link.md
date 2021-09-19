@@ -204,7 +204,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 *(Note the following instructions were written for MacOS 7.1 and 7.5. There may be slight differences on other versions)*
 
 - Download and install [Open Transport 1.3](https://macintoshgarden.org/apps/open-transport-13-gold-master)
-- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/mactcp-ping)
+- Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/daynaport-drivers)
   - Mirrors: [Github](drivers/daynaport-installer-753.hqx), [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
   - Alternative [DaynaPort 7.7.1 Drivers](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/DaynaPORT_7.7.1.iso)
 
