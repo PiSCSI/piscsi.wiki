@@ -76,10 +76,10 @@ Below are excerpts from actual CONFIG.SYS and AUTOEXEC.BAT files:
 == Configure the Raspberry Pi ==
 We will be using a TAP interface, so we need to enable it. It may already be enabled on your system by default. Check for the existence of /dev/net/tun on your system.
 
-Create the TAP interface like this:
+Create the TAP interface like this, for example:
 
 ```
-[Add to your startup script, f.e. /etc/rc.local]
+[Add to your startup script, such as /etc/rc.local]
   ip tuntap add ras0 mode tap user root
   ip link set ras0 up
   ifconfig ras0 inet 192.168.68.1/8 up
