@@ -1,6 +1,6 @@
 = Overview =
 
-Disclaimer: At the time of writing (Sep 20, 2021) RaSCSI 68kmla Edition is not actively being tested against the X68000. The [http://retropc.net/gimons/rascsi/index.html original project by GIMONS] is a safer bet that is guaranteed to work well on that platform. That said, RaSCSI 68kmla Edition has not actively discarded X68000 compatibility, so it may still work to some degree.
+'''Disclaimer:''' At the time of writing (Sep 20, 2021) RaSCSI 68kmla Edition is not actively being tested against the X68000. The [http://retropc.net/gimons/rascsi/index.html original project by GIMONS] is a safer bet that is guaranteed to work well on that platform. That said, RaSCSI 68kmla Edition has not actively discarded X68000 compatibility, so it may still work to some degree.
 
 This page seeks to collect information on RaSCSI and the Sharp X68000 system, for which RaSCSI was originally conceived to be used on. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98 (PC9821Ce). This material is adapted from translations of the original Japanese documentation.
 
@@ -136,3 +136,44 @@ The GPIO port of the Raspberry Pi is not able to handle such an amount of sync c
 The author created a board using 3x 74HC541, 1x 74HC126, and 1x 74HC04 to control the direction of the SCSI bus, plus 3x  74LS07 to drive the bus. This circuitry seemed to work well.
 
 In addition, it should be possible to use a 74LS641-1, which is a derivative of 74LS641, to simplify the design. Compared to normal components, supported sync current is 48 mA so a 74LS07 may not be required. However, it may be hard to procure.
+
+== Converter Board Schematics ==
+
+[https://github.com/akuker/RASCSI/blob/master/doc/target.png]
+
+This is the converter board schematic to use with SCSI target mode. If the only use cases are hard drive and magneto-optical drive, this is the right choice for building your board. This is the solution that uses the least GPIO pins.
+
+Use with the RaSCSI software compiled with the STANDARD profile.
+
+[https://github.com/akuker/RASCSI/blob/master/doc/fullspec.png]
+
+This is the converter board schematic to use with SCSI target mode and initiator mode. All four 74LS641-1 ICs are used to control the direction of the SCSI bus, so all except 3 GPIO pins are used.
+
+When customizing the pin assignment, for each of PIN_TAD, PIN_IND, PIN_DTD, configure 6, 7, 8 at compile time. Refer to the pin assignment customization section below.
+
+== Pin Assignment Customization ==
+The GPIO pin assignment logic is defined in gpiobus.h.
+
+Example customization definitions for two variants of the original RaSCSI connector board, Aibom and GAMERnium, are available in the source code.
+
+== How to Customize ==
+* RaSCSI startup message:
+** CONNECT_DESC
+* Signal control mode selection:
+** SIGNAL_CONTROL_MODE
+
+0: SCSI Logic Specification
+The original converter board using 74LS641-1
+Assert: 0V
+Negate: Open connector output (disconnected from the bus)
+
+1: Active-low Specification (Active-low -> SCSI logic converter board)
+At the time of writing, this converter board does not exist.
+Assert: 0V -> (CONVERT) -> 0V
+Negate: 3.3V -> (CONVERT) -> Open connector output
+
+2: Active-high Specification (Active-high -> SCSI logic converter board)
+RaSCSI Adapter Rev.C @132sync, etc.
+Assert: 3.3V -> (CONVERT) -> 0V
+Negate: 0V -> (CONVERT) -> Open connector output
+
