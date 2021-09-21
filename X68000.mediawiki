@@ -2,7 +2,7 @@
 
 ''Disclaimer: At the time of writing (Sep 20, 2021) RaSCSI 68kmla Edition is not actively being tested against the X68000. The [http://retropc.net/gimons/rascsi/index.html original project by GIMONS] is a safer bet that is guaranteed to work well on that platform. That said, RaSCSI 68kmla Edition has not actively discarded X68000 specific code, so it may still work to some degree.''
 
-This page seeks to collect information on RaSCSI and the Sharp X68000, for which RaSCSI was originally conceived to be used with. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98. This material is adapted from translations of the Japanese documentation that can be found under doc/ in the original RaSCSI distribution (RaSCSI version 1.52 specifically.)
+This page seeks to collect information on RaSCSI and the Sharp X68000, for which RaSCSI was originally conceived to be used with. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98. This material is adapted from translations of the Japanese documentation that can be found under doc/ in the original RaSCSI distribution (based on docs from RaSCSI version 1.52 specifically.)
 
 
 = Compatibility =
