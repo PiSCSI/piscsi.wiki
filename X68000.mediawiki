@@ -26,7 +26,9 @@ Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a 
 == Using the Host Bridge ==
 When launching RaSCSI, you can attach the Bridge device just like any other device.
 
-```sudo rascsi -ID6 bridge```
+```
+sudo rascsi -ID6 bridge
+```
 
 = Ethernet Connection =
 The Ethernet driver (RASETHER.SYS) attaches to the Bridge device to send and receive packets.
@@ -57,6 +59,42 @@ Below are excerpts from actual CONFIG.SYS and AUTOEXEC.BAT files:
   INETDCONF.X +router 192.168.68.1 -rip
   INETDCONF.X
 ```
+
+== Configure the Raspberry Pi ==
+We will be using a TAP interface, so we need to enable it. It may already be enabled on your system by default. Check for the existence of /dev/net/tun on your system.
+
+Create the TAP interface like this:
+
+```
+[Add to your startup script, f.e. /etc/rc.local]
+  ip tuntap add ras0 mode tap user root
+  ip link set ras0 up
+  ifconfig ras0 inet 192.168.68.1/8 up
+  route add -net 192.168.68.0 netmask 255.255.255.0 dev ras0
+```
+
+This enables a network connection between the Raspberry Pi on 192.168.68.1 and X68000 on 192.168.68.3.
+
+Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory. See the RaSCSI DaynaPORT documentation for more information.
+
+= Host Filesystem Integration =
+RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
+
+Registering the device driver is simple. Ex:
+
+```
+DEVICE    = \SYS\RASDRV.SYS
+```
+
+By default, the Raspberry Pi's root directory gets mounted. When the device driver gets loaded, it will indicate which drive is getting mounted. To mount other directories aside from root, specify the the file system path. For instance, to mount /home/pi :
+
+```
+DEVICE    = \SYS\RASDRV.SYS /home/pi
+```
+
+By specifying multiple directories, each of them gets mounted as a separate drive.
+
+If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It has been reported that it does not get detected if loaded afterwards.
 
 = Supported Disk Images =
 
