@@ -6,9 +6,20 @@ This page seeks to collect information on RaSCSI and the Sharp X68000 system, fo
 
 = Connecting to the X68000 =
 
+RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
+
 There are two drivers for the X68000, RASDRIVER.XDF and RASDRIVER.HDS, which both contain the following:
-* RASDRV.SYS -- Host drive driver
+* RASDRV.SYS -- Host Drive driver
 * RASETHER.SYS -- Ethernet driver
+
+== Ethernet driver ==
+Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
+
+== Host File System ==
+Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive.
+
+== rasctl for X68000 ==
+Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a X68000 specific version of rasctl. It enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi.
 
 = Supported Disk Images =
 
@@ -22,7 +33,7 @@ The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9
 
 The image file extensions 'hdi' and 'nhd' simulates the SCSI hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. Similarly to 'hdn', some data is translated for use with NEC systems.
 
-= Disk Image Creation =
+== Disk Image Creation ==
 RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such, you can use the disk image creation functionality under the "Tools" menu of XM6 TypeG. In addition, by following the file format specifications outlined above, you can create an empty image file with a command like this:
 
 ```
