@@ -2,7 +2,7 @@
 
 '''Disclaimer:''' At the time of writing (Sep 20, 2021) RaSCSI 68kmla Edition is not actively being tested against the X68000. The [http://retropc.net/gimons/rascsi/index.html original project by GIMONS] is a safer bet that is guaranteed to work well on that platform. That said, RaSCSI 68kmla Edition has not actively discarded X68000 compatibility, so it may still work to some degree.
 
-This page seeks to collect information on RaSCSI and the Sharp X68000 system, for which RaSCSI was originally conceived to be used on. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98 (PC9821Ce). This material is adapted from translations of the original Japanese documentation.
+This page seeks to collect information on RaSCSI and the Sharp X68000, for which RaSCSI was originally conceived to be used with. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98. This material is adapted from translations of the Japanese documentation that can be found under doc/ in the original RaSCSI distribution.
 
 
 = Compatibility =
@@ -10,14 +10,14 @@ RaSCSI was originally developed for and tested on a X68000 PRO with internal SAS
 
 Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform.
 
-In addition, it has been reported working on other retro computers such as the FM TOWNS series, Apple Macintosh, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others.
+In addition, it has been reported working on other Japanese retro computers such as the FM TOWNS series, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others. The author tested it with a PC9821Ce with some success.
 
 
 = Connecting to the X68000 =
 
 RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
 
-There are two special drivers for the X68000, which both included in the RASDRIVER.XDF and RASDRIVER.HDS images that are distributed with the original version of RaSCSI (not with 68kmla Edition):
+There are two special drivers for the X68000, which both included in the RASDRIVER.XDF and RASDRIVER.HDS images that are distributed with the original version of RaSCSI (but not with 68kmla Edition):
 * RASDRV.SYS -- Host Drive driver
 * RASETHER.SYS -- Ethernet driver
 
@@ -33,10 +33,14 @@ Provides a similar functionality as Windrv, which has become the de-factor stand
 Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a X68000 specific version of rasctl. It enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi.
 
 == Using the Host Bridge ==
-When launching RaSCSI, you can attach the Bridge device just like any other device.
+You can attach the Host Bridge device to RaSCSI just like any other device, either by passing 'bridge' as the file parameter, or using the 'scbr' device type.
 
 ```
 sudo rascsi -ID6 bridge
+```
+
+```
+rasctl -i 6 -c attach -t scbr
 ```
 
 = Ethernet Connection =
