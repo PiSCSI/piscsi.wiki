@@ -123,3 +123,16 @@ RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such,
 ```
 dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
+
+= Converter Board =
+
+== Why do you need a converter board? ==
+Under normal operation, and in the case of passive termination, SCSI divides the TTL 5V using 220Ω and 330Ω resistors to split the signals into about 3V (negate signal).
+
+When the initiator side or target side tries to assert the signal (=0V) the terminators on both sides will together get 5000 / 220 * 2 = 45 mA worth of electric current. If you look at the data sheet for the X68000's SCSI controller, MB89352, the sync current is Io 148 mA.
+
+The GPIO port of the Raspberry Pi is not able to handle such an amount of sync current. It becomes necessary to create a converter board using general-purpose logic ICs. Logic ICs that are able to handle 48 mA include the 74LS06 and 74LS07, which uses open connectors of high power type.
+
+The author created a board using 3x 74HC541, 1x 74HC126, and 1x 74HC04 to control the direction of the SCSI bus, plus 3x  74LS07 to drive the bus. This circuitry seemed to work well.
+
+In addition, it should be possible to use a 74LS641-1, which is a derivative of 74LS641, to simplify the design. Compared to normal components, supported sync current is 48 mA so a 74LS07 may not be required. However, it may be hard to procure.
