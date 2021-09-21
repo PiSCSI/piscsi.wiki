@@ -125,6 +125,7 @@ dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
 
 = Converter Board =
+'''Note:''' This section describes the original design of the RaSCSI board. The [RaSCSI 68kmla Edition board design https://github.com/akuker/RASCSI/wiki/Hardware-Versions] has evolved since, so all or parts of this information may be outdated.
 
 == Why do you need a converter board? ==
 Under normal operation, and in the case of passive termination, SCSI divides the TTL 5V using 220Ω and 330Ω resistors to split the signals into about 3V (negate signal).
@@ -192,9 +193,7 @@ Negate: 0V -> (CONVERT) -> Open connector output
 * PIN_DTD: The pin that indicates the I/O direction of data signals 号(DT0...DT7, DP)
 
 == Control Signal Output Logic ==
-Defined as:
-* 0V: FALSE
-* 3.3V: TRUE
+Defined as: 0V: FALSE, 3.3V: TRUE
 
 * ACT_ON: PIN_ACT signal logic
 * ENB_ON: PIN_ENB signal logic
