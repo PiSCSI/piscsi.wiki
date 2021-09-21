@@ -26,7 +26,7 @@ For convenience, it is recommended to mount these image directly with RaSCSI to 
 == Ethernet driver ==
 Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
 
-== Host File System ==
+== Host File System driver ==
 Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive.
 
 == rasctl for X68000 ==
