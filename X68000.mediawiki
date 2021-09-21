@@ -190,7 +190,7 @@ Negate: 0V -> (CONVERT) -> Open connector output
 * PIN_ENB: The pin that indicates validity from startup to shutdown
 * PIN_TAD: The pin that indicates the I/O direction of target signals (BSY, IO, CD, MSG, REG)
 * PIN_IND: The pin that indicates the I/O direction of initiator signals (SEL, ATN, RST, ACK)
-* PIN_DTD: The pin that indicates the I/O direction of data signals 号(DT0...DT7, DP)
+* PIN_DTD: The pin that indicates the I/O direction of data signals (DT0...DT7, DP)
 
 == Control Signal Output Logic ==
 Defined as: 0V: FALSE, 3.3V: TRUE
