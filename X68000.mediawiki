@@ -162,18 +162,45 @@ Example customization definitions for two variants of the original RaSCSI connec
 * Signal control mode selection:
 ** SIGNAL_CONTROL_MODE
 
+```
 0: SCSI Logic Specification
 The original converter board using 74LS641-1
 Assert: 0V
 Negate: Open connector output (disconnected from the bus)
+```
 
+```
 1: Active-low Specification (Active-low -> SCSI logic converter board)
 At the time of writing, this converter board does not exist.
 Assert: 0V -> (CONVERT) -> 0V
 Negate: 3.3V -> (CONVERT) -> Open connector output
+```
 
+```
 2: Active-high Specification (Active-high -> SCSI logic converter board)
 RaSCSI Adapter Rev.C @132sync, etc.
 Assert: 3.3V -> (CONVERT) -> 0V
 Negate: 0V -> (CONVERT) -> Open connector output
+```
 
+
+== Control Signal Pin Assignment ==
+* PIN_ACT: The pin that indicates the state of processing a SCSI command
+* PIN_ENB: The pin that indicates validity from startup to shutdown
+* PIN_TAD: The pin that indicates the I/O direction of target signals (BSY, IO, CD, MSG, REG)
+* PIN_IND: The pin that indicates the I/O direction of initiator signals (SEL, ATN, RST, ACK)
+* PIN_DTD: The pin that indicates the I/O direction of data signals 号(DT0...DT7, DP)
+
+== Control Signal Output Logic ==
+Defined as:
+* 0V: FALSE
+* 3.3V: TRUE
+
+* ACT_ON: PIN_ACT signal logic
+* ENB_ON: PIN_ENB signal logic
+* TAD_IN: PIN_TAD input logic
+* IND_IN: PIN_ENB input logic
+* DTD_IN: PIN_ENB input logic
+
+== SCSI Signal Pin Assignment ==
+PIN_DT0 ~ PIN_SEL are the SCSI signal pins.
