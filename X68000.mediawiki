@@ -4,11 +4,20 @@ Disclaimer: As of Sep 20, 2021, RaSCSI 68kmla Edition is not actively being test
 
 This page seeks to collect information on RaSCSI and the Sharp X68000 system, for which RaSCSI was originally conceived to be used on. It has also been tested working on other Japanese home computer platforms such as Fujitsu FM TOWNS and NEC PC98 (PC9821Ce). This material is adapted from translations of the original Japanese documentation.
 
+
+= Compatibility =
+RaSCSI was originally developed for and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It works also with Mach-2.
+
+Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform.
+
+In addition, it has been reported working on other retro computers such as the FM TOWNS series, Apple Macintosh, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others.
+
+
 = Connecting to the X68000 =
 
 RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
 
-There are two special drivers for the X68000, which both included in the RASDRIVER.XDF and RASDRIVER.HDS images that are distributed with the original version of RaSCSI (not with 69kmla Edition):
+There are two special drivers for the X68000, which both included in the RASDRIVER.XDF and RASDRIVER.HDS images that are distributed with the original version of RaSCSI (not with 68kmla Edition):
 * RASDRV.SYS -- Host Drive driver
 * RASETHER.SYS -- Ethernet driver
 
@@ -114,10 +123,3 @@ RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such,
 ```
 dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
-
-= Compatibility =
-RaSCSI was originally developed for and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It worked also with Mach-2.
-
-Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform.
-
-In addition, it has been reported working on other retro computers such as the FM TOWNS series, Apple Macintosh, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others.
