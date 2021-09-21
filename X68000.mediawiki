@@ -12,6 +12,12 @@ There are two drivers for the X68000, RASDRIVER.XDF and RASDRIVER.HDS, which bot
 
 = Supported Disk Images =
 
+== SASI Formats ==
+SASI images use the 'hdf' file extension. Recommended image sizes are 10441728 bytes, 20748288 bytes, or 41496576 bytes (corresponding to 10MB / 20MB / 40MB hard drives). You can also mount images between 10M to 512MB in size, as long as they are multiples of 256 bytes.
+
+As of RaSCSI version 1.46, a unique disk image size of 22437888 bytes will be recognized as a special 20MB drive to be used only with MZ-2500/MZ-2800 MZ-1F23 (unique block size of 1024).
+
+== NEC Formats ==
 The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9801-55) hard drive. The difference lies with data in responses to INQUIRY as well as MODE SENSE size.
 
 The image file extensions 'hdi' and 'nhd' simulates the SCSI hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. Similarly to 'hdn', some data is translated for use with NEC systems.
