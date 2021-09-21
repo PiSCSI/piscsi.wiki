@@ -84,7 +84,7 @@ Create the TAP interface like this:
 
 This enables a network connection between the Raspberry Pi on 192.168.68.1 and X68000 on 192.168.68.3.
 
-Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory. See the RaSCSI DaynaPORT documentation for more information.
+Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory. See the [RaSCSI DaynaPORT documentation https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link] for more information.
 
 = Host Filesystem Integration =
 RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
