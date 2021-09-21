@@ -9,3 +9,10 @@ This page seeks to collect information on RaSCSI and the Sharp X68000 system, fo
 There are two drivers for the X68000, RASDRIVER.XDF and RASDRIVER.HDS, which both contain the following:
 * RASDRV.SYS -- Host drive driver
 * RASETHER.SYS -- Ethernet driver
+
+= Supported Disk Images =
+
+The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9801-55) hard drive. The difference lies with data in responses to INQUIRY as well as MODE SENSE size.
+
+The image file extensions 'hdi' and 'nhd' simulates the SCSI hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. Similarly to 'hdn', some data is translated for use with NEC systems.
+
