@@ -30,7 +30,7 @@ dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
 
 = Compatibility =
-RaSCSI was developed for and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, XVI Compact internal SCSI. It worked also with Mach-2.
+RaSCSI was originally developed for and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It worked also with Mach-2.
 
 Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform.
 
