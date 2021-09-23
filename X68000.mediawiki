@@ -6,14 +6,14 @@ This page seeks to collect information on RaSCSI and the Sharp X68000, for which
 
 
 = Compatibility =
-RaSCSI was originally developed for and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It works also with Mach-2.
+RaSCSI was originally developed using the SCSI controller code of the X68000 emulator XM6 TypeG, and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It works also with Mach-2.
 
 Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform.
 
 In addition, it has been reported working on other Japanese retro computers such as the FM TOWNS series, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others. The author tested it with a PC9821Ce with some success.
 
 
-= Connecting to the X68000 =
+= X68000 Features =
 
 RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
 
