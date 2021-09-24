@@ -29,12 +29,8 @@ Provides equivalent networking functionality of a Neptune-X Ethernet adapter, wh
 It is also possible to use the original Neptune-X drivers with RaSCSI.
 
 == Host File System driver ==
-Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive.
+Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive by connecting the X68000 to the host using a Host Bridge device.
 
-== rasctl for X68000 ==
-Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a X68000 specific version of rasctl. It enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi.
-
-== Using the Host Bridge ==
 You can attach the Host Bridge device to RaSCSI just like any other device, either by passing 'bridge' as the file parameter, or using the 'scbr' device type.
 
 ```
@@ -45,7 +41,14 @@ sudo rascsi -ID6 bridge
 rasctl -i 6 -c attach -t scbr
 ```
 
-= Ethernet Connection =
+
+== rasctl for X68000 ==
+Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a X68000 specific version of rasctl. It enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi.
+
+== Initiator Mode ==
+Initiator mode is the ability to control the SCSI device from the host. This enables you to dump and restore the data off of SCSI drives that are connected to the bus. Initiator mode can be used directly or through a connector board.
+
+= Network Connection =
 The Ethernet driver (RASETHER.SYS) attaches to the Bridge device to send and receive packets.
 
 In the following example, the TAP interface on the Raspberry Pi is assigned IP address 192.168.68.1, while the X68000 is configured with 192.168.68.3.
