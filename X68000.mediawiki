@@ -124,7 +124,7 @@ The X68000 can use generic SCSI hard drive images, MO and CD-ROM images, which a
 
 Disk images that were created by the X68000 emulator XM6 TypeG can be mounted by RaSCSI and used on a real X68000.
 
-== SASI Formats ==
+== SASI Disk Drives ==
 SASI images use the 'hdf' file extension. Recommended image sizes are 10441728 bytes, 20748288 bytes, or 41496576 bytes (corresponding to 10MB / 20MB / 40MB hard drives). You can also mount images between 10M to 512MB in size, as long as they are multiples of 256 bytes.
 
 SASI support was introduced in RaSCSI 1.24, and as of RaSCSI version 1.46, a unique disk image size of 22437888 bytes will be recognized as a special 20MB drive to be used only with MZ-2500/MZ-2800/MZ-1F23 systems (unique block size of 1024).
