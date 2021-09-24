@@ -148,15 +148,6 @@ RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such,
 dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
 
-= PC98 Specific Formats =
-RaSCSI supports emulation of several hard drive image formats specifically for the NEC PC98 platform.
-
-The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9801-55) hard drive for the PC98 platform. The difference lies with data in responses to INQUIRY as well as MODE SENSE size.
-
-The image file extensions 'hdi' and 'nhd' simulates the SCSI proprietary hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. They contain special boot sectors to control how a PC98 system reads data on the disk. The hdi format seems to be commonly used as a container image for self-booting PC98 software, in lieu of regular floppy images to bypass floppy switching. As for nhd, the T98Next emulation software itself is capable of generating this image format on the fly.
-
-See [https://github.com/akuker/RASCSI/issues/232 Issue 232] for more information.
-
 = Converter Board =
 '''Note:''' This section describes the original design of the RaSCSI board. The [https://github.com/akuker/RASCSI/wiki/Hardware-Versions RaSCSI 68kmla Edition board design] has evolved since, so all or parts of this information may be outdated.
 
@@ -245,3 +236,17 @@ It is the most stable if you pull out as many GND as possible on the SCSI connec
 
 == Cable Building Example == 
 The material used was a 40-pin MIL connector, Centronics 50-pin male, and flat cable. It is recommended to keep the flat cable within 30 cm (the length is longer than this and there is no actual result). The SCSI connector will be half size male (ribbon type) for X68030 and XVI Compact, and full size male for other SCSI machines. You can also use a conversion adapter as shown in the photo. GPIO pins aren't lined up neatly, and I'm using different pins to make the app, so I'm worried about which way to adjust the connection. I usually soldered the SCSI connector side and crimped while checking the connections one by one on the MIL side.
+
+= Miscellaneous Remarks =
+* The X68000 can use all SCSI IDs 0-7 freely. However, normally when the computer itself is the initiator, it gets assigned one of the SCSI IDs, so in reality only up to 7 devices can be connected.
+* It is possible to boot the X68000 system from a RaSCSI drive.
+* Performance tests by DSKBENCH suggests that R/W performance is at least at par with a physical drive (at least SCSI1.)
+
+= PC98 =
+RaSCSI supports emulation of several hard drive image formats specifically for the NEC PC98 platform (which is unrelated to X68000.)
+
+The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9801-55) hard drive for the PC98 platform. The difference lies with data in responses to INQUIRY as well as MODE SENSE size.
+
+The image file extensions 'hdi' and 'nhd' simulates the SCSI proprietary hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. They contain special boot sectors to control how a PC98 system reads data on the disk. The hdi format seems to be commonly used as a container image for self-booting PC98 software, in lieu of regular floppy images to bypass floppy switching. As for nhd, the T98Next emulation software itself is capable of generating this image format on the fly.
+
+See [https://github.com/akuker/RASCSI/issues/232 Issue 232] for more information.
