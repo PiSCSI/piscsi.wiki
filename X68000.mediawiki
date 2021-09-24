@@ -144,15 +144,12 @@ See [https://github.com/akuker/RASCSI/issues/232 Issue 232] for more information
 '''Note:''' This section describes the original design of the RaSCSI board. The [https://github.com/akuker/RASCSI/wiki/Hardware-Versions RaSCSI 68kmla Edition board design] has evolved since, so all or parts of this information may be outdated.
 
 == Why do you need a converter board? ==
-Under normal operation, and in the case of passive termination, SCSI divides the 5V TTL using 220Ω and 330Ω resistors to split the signals into about 3V (negate signal).
+In SCSI, 5V is divided into 220Ω and 330Ω at the TTL level (in the case of a passive terminator), and a condition in which a voltage of less than 3V is applied to each signal line is in a steady state (the signal is negated). When the initiator side or the target side tries to assert the signal (=0V), a total current of 5000 / 220 * 2 = 45mA flows
+from the terminators on both ends (see the data sheet for the X68000 SCSI controller MB89352). As you can see, the sink current is Iol 48mA). 
 
-When the initiator side or target side tries to assert the signal (=0V) the terminators on both sides will together get 5000 / 220 * 2 = 45 mA worth of electric current. If you look at the data sheet for the X68000's SCSI controller, MB89352, the sync current is Io 148 mA.
+The Raspberry Pi GPIO cannot absorb such a large sink current. To make an electrically safe connection, it is necessary to make a conversion board with a general-purpose logic IC. A general-purpose logic IC that can withstand a sink current of 48 mA uses an open collector such as 74LS06 or 07 with a high power type. 
 
-The GPIO port of the Raspberry Pi is not able to handle such a high level of sync current. It becomes necessary to create a converter board using general-purpose logic ICs. Logic ICs that are able to handle 48 mA include the 74LS06 and 74LS07, which uses open connectors of high power type.
-
-The author created a board using 3x 74HC541, 1x 74HC126, and 1x 74HC04 to control the direction of the SCSI bus, plus 3x  74LS07 to drive the bus. This circuitry seemed to work well.
-
-In addition, it should be possible to use a 74LS641-1, which is a derivative of 74LS641, to simplify the design. Compared to regular components, supported sync current is 48 mA so a 74LS07 may not be required. However, it may be hard to procure this component.
+The author performed basic SCSI direction control with 74HC541 x3, 74HC126 x1, 74HC04 x1 and further assembled a circuit for driving the bus using 74LS07 x3, and confirmed that it operated without problems. If you use 74LS641-1 which is a derivative of 74LS641, the circuit will be simpler. Unlike the original product, the sink current is compatible with 48mA, so there is no need to use the 74LS07. But availability of this IC is not so good.
 
 == Converter Board Schematics ==
 
