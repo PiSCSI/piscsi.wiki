@@ -26,6 +26,8 @@ For convenience, it is recommended to mount these image directly with RaSCSI to 
 == Ethernet driver ==
 Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
 
+It is also possible to use the original Neptune-X drivers with RaSCSI.
+
 == Host File System driver ==
 Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive.
 
@@ -112,10 +114,12 @@ If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It
 = Supported Disk Images =
 The X68000 can use generic SCSI hard drive images, MO and CD-ROM images, which are documented elsewhere on this wiki. It also uses SASI images that are more or less unique to this platform.
 
+Disk images that were created by the X68000 emulator XM6 TypeG can be mounted by RaSCSI and used on a real X68000.
+
 == SASI Formats ==
 SASI images use the 'hdf' file extension. Recommended image sizes are 10441728 bytes, 20748288 bytes, or 41496576 bytes (corresponding to 10MB / 20MB / 40MB hard drives). You can also mount images between 10M to 512MB in size, as long as they are multiples of 256 bytes.
 
-As of RaSCSI version 1.46, a unique disk image size of 22437888 bytes will be recognized as a special 20MB drive to be used only with MZ-2500/MZ-2800 MZ-1F23 (unique block size of 1024).
+SASI support was introduced in RaSCSI 1.24, and as of RaSCSI version 1.46, a unique disk image size of 22437888 bytes will be recognized as a special 20MB drive to be used only with MZ-2500/MZ-2800/MZ-1F23 systems (unique block size of 1024).
 
 == Disk Image Creation ==
 RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such, you can use the disk image creation functionality under the "Tools" menu of XM6 TypeG. In addition, by following the file format specifications outlined elsewhere, you can create an empty image file with a command like this:
