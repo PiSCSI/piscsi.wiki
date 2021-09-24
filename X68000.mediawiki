@@ -129,7 +129,7 @@ RaSCSI supports emulation of several hard drive image formats specifically for t
 
 The image file extension 'hdn' enables emulation of a genuine NEC 55 Board (PC-9801-55) hard drive for the PC98 platform. The difference lies with data in responses to INQUIRY as well as MODE SENSE size.
 
-The image file extensions 'hdi' and 'nhd' simulates the SCSI hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. Similarly to 'hdn', some data is translated for use with NEC systems.
+The image file extensions 'hdi' and 'nhd' simulates the SCSI proprietary hard disk image formats of PC98 emulators Anex86 and T98Next, respectively. They contain special boot sectors to control how a PC98 system reads data on the disk. The hdi format seems to be commonly used as a container image for self-booting PC98 software, in lieu of regular floppy images to bypass floppy switching. As for nhd, the T98Next emulation software itself is capable of generating this image format on the fly.
 
 = Converter Board =
 '''Note:''' This section describes the original design of the RaSCSI board. The [https://github.com/akuker/RASCSI/wiki/Hardware-Versions RaSCSI 68kmla Edition board design] has evolved since, so all or parts of this information may be outdated.
