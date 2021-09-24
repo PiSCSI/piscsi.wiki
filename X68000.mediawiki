@@ -232,7 +232,7 @@ PIN_DT0 ~ PIN_SEL are the SCSI signal pins.
 
 Raspberry Pi (GPIO) <=> Connection (conversion) cable <=> (external SCSI connector) X68000
 
-It is the most stable if you pull out as many GND as possible on the SCSI connector side (8 if possible) and connect it to the GND on the RPI side.
+You gain the most stability if you pull out as many GND as possible on the SCSI connector side (8 if possible) and connect it to the GND on the Raspberry Pi side.
 
 == Cable Building Example == 
 The material used was a 40-pin MIL connector, Centronics 50-pin male, and flat cable. It is recommended to keep the flat cable within 30 cm (the length is longer than this and there is no actual result). The SCSI connector will be half size male (ribbon type) for X68030 and XVI Compact, and full size male for other SCSI machines. You can also use a conversion adapter as shown in the photo. GPIO pins aren't lined up neatly, and I'm using different pins to make the app, so I'm worried about which way to adjust the connection. I usually soldered the SCSI connector side and crimped while checking the connections one by one on the MIL side.
