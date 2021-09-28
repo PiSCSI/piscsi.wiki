@@ -169,7 +169,7 @@ DRAFT****
 - Windows / MacOS
   - Download [Balena Etcher](https://www.balena.io/etcher/)
 
-<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png" width="100"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png" width="100" height="100"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png" width="100"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png" width="100"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png" width="100"/></a>
@@ -182,4 +182,4 @@ DRAFT****
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_password.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_password.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_ssh.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_ssh.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_wifi.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_wifi.png"/></a>
-<a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"/></a></s>
+<a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png" width="100" height="100"/></a></s>
