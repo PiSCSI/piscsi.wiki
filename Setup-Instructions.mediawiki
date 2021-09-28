@@ -162,16 +162,17 @@ Note that the EXTRA_FLAGS settings is currently only available in the develop br
 It is possible to run RaSCSI with instant-on bare-metal software (without an OS). However, that functionality isn't described here. Refer to [[http://retropc.net/gimons/rascsi_bm/index.html]]. We hope to flush out this method in the future.
 
 = In development..... use the RaSCSI disk image =
+<s>
 DRAFT****
 - Download the RaSCSI image
 - Unzip
 - Windows / MacOS
   - Download [Balena Etcher](https://www.balena.io/etcher/)
 
-<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png"/></a>
-<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png"/></a>
-<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png"/></a>
-<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_1.png" width="100"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_2.png" width="100"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_3.png" width="100"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png"><img src="/akuker/RASCSI/wiki/images/image_setup/etcher_image_4.png" width="100"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_confirm_enable_ssh.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_confirm_enable_ssh.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_hostname.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_hostname.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_hostname_warning.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_hostname_warning.png"/></a>
@@ -181,4 +182,4 @@ DRAFT****
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_password.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_password.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_ssh.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_ssh.png"/></a>
 <a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_wifi.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_setup_wifi.png"/></a>
-<a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"/></a>
+<a href="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"><img src="/akuker/RASCSI/wiki/images/image_setup/raspi-config_system_options.png"/></a></s>
