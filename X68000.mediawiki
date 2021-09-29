@@ -47,8 +47,12 @@ rasctl -i 6 -c attach -t scbr
 ```
 
 
-== rasctl for X68000 ==
-Similarly to rasctl for RaSCSI, a similar feature set has been implemented in a X68000 specific version of rasctl. It enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi.
+== RASCTL.X ==
+Similarly to rasctl for RaSCSI on the host side, a similar utility has been implemented in a Human68k executable called RASCTL.X which enables you to attach, detach, change media, set protection flags, stop rascsi, and shut down the Raspberry Pi from the X68000 system.
+
+Usage is very similar to rasctl, so refer to the documentation for that for further information.
+
+The C source code can be found under src/x68k/RASCTL/
 
 == Initiator Mode ==
 Initiator mode is the ability to control the SCSI device from the host. This enables you to dump and restore the data off of SCSI drives that are connected to the bus. Initiator mode can be used directly or through a connector board.
