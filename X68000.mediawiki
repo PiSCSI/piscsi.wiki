@@ -31,7 +31,9 @@ They can either be build from C source code, found under src/x68k/, or in the RA
 == Ethernet driver ==
 Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
 
-It is also possible to use the original Neptune-X drivers with RaSCSI.
+It was developed while referencing Shi-MAD's ```ether_ne.sys ver0.03 +M01 +1 +L12``` driver which itself is a modified version of the ```ether_ne.sys``` driver for the ISA bus bridge Ethernet adapter Neptune-X. Its use shall therefore be governed by the terms & conditions of those drivers.
+
+It is also possible to use the original Neptune-X driver with RaSCSI.
 
 == Host File System driver ==
 Provides a similar functionality as WindrvXM, which has become the de-factor standard on X68000 emulators. This makes it possible to mount the Raspberry Pi file system as a remote drive by connecting the X68000 to the host using a Host Bridge device.
@@ -85,6 +87,29 @@ Below are excerpts from actual CONFIG.SYS and AUTOEXEC.BAT files:
   IFCONFIG.X en0 192.168.68.3 netmask 255.255.255.0 up
   INETDCONF.X +router 192.168.68.1 -rip
   INETDCONF.X
+```
+
+== Supported options ==
+
+The following options can be passed to the driver.
+
+```
+-tx [x is a number] : Specify a trap where x is a number between 0 and 6. 
+                      However, if the specified trap number is in use, 
+                      it will autodetect another available number starting at 0.
+
+-n : Don't use trap with the API
+```
+
+Extended options for RASETHER
+```
+-px [x is a number] : Receive packet polling interval. 1 is default.
+                      1 means a polling interval of about 16ms.
+                      Max setting is 8. Each increment adds about 16ms to the interval.
+
+-ix [x is a number] : The interrupt that polling will use.
+                      Default is 0 which uses MFP FPIP interrupt (V-DISP).
+                      1 means Timer-A interrupt.
 ```
 
 == Configure the Raspberry Pi ==
