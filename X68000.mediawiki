@@ -98,7 +98,7 @@ The following options can be passed to the driver.
                       However, if the specified trap number is in use, 
                       it will autodetect another available number starting at 0.
 
--n : Don't use trap with the API
+-n                  : Don't use trap with the API
 ```
 
 Extended options for RASETHER
