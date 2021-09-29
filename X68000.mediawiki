@@ -22,11 +22,11 @@ Human68k 3.02 is recommended to use all functions, because the Ethernet function
 
 RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
 
-There are two special drivers for the X68000, which both included in the RASDRIVER.XDF and RASDRIVER.HDS images that are distributed with the original version of RaSCSI (but not with 68kmla Edition):
+There are two special drivers for the X68000 that enable these features.
 * RASDRV.SYS -- Host Drive driver
 * RASETHER.SYS -- Ethernet driver
 
-For convenience, it is recommended to mount these image directly with RaSCSI to easily get the drivers as well as other support programs over to your X68000 system.
+They can either be build from C source code, found under src/x68k/, or in the RASDRIVER.XDF and RASDRIVER.HDS drive images that are distributed with the original version of RaSCSI (but not with 68kmla Edition). For convenience, it is recommended to mount these image directly with RaSCSI to easily get the drivers as well as other support programs on to your X68000 system.
 
 == Ethernet driver ==
 Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
@@ -34,7 +34,7 @@ Provides equivalent networking functionality of a Neptune-X Ethernet adapter, wh
 It is also possible to use the original Neptune-X drivers with RaSCSI.
 
 == Host File System driver ==
-Provides a similar functionality as Windrv, which has become the de-factor standard on X68000 emulators. Makes it possible to mount the Raspberry Pi file system as a remote drive by connecting the X68000 to the host using a Host Bridge device.
+Provides a similar functionality as WindrvXM, which has become the de-factor standard on X68000 emulators. This makes it possible to mount the Raspberry Pi file system as a remote drive by connecting the X68000 to the host using a Host Bridge device.
 
 You can attach the Host Bridge device to RaSCSI just like any other device, either by passing 'bridge' as the file parameter, or using the 'scbr' device type.
 
@@ -101,23 +101,25 @@ This enables a network connection between the Raspberry Pi on 192.168.68.1 and X
 Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory. See the [https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link RaSCSI DaynaPORT documentation] for more information.
 
 = Host Filesystem Integration =
-RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
+RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators XM6/XM6 Kai/TypeG. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
 
-Registering the device driver is simple. Ex:
+Registering the device driver is simple. F.e. add this to latter part of CONFIG.SYS:
 
 ```
 DEVICE    = \SYS\RASDRV.SYS
 ```
 
-By default, the Raspberry Pi's root directory gets mounted. When the device driver gets loaded, it will indicate which drive is getting mounted. To mount other directories aside from root, specify the the file system path. For instance, to mount /home/pi :
+By default, the Raspberry Pi's root directory gets mounted. When the device driver gets loaded, it will indicate which drive is getting mounted. To mount other directories aside from root, specify the the file system path. For instance, to mount /home/pi and /home/pi/data :
 
 ```
-DEVICE    = \SYS\RASDRV.SYS /home/pi
+DEVICE    = \SYS\RASDRV.SYS /home/pi/app /home/pi/data
 ```
 
 By specifying multiple directories, each of them gets mounted as a separate drive.
 
 If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It has been reported that it does not get detected if loaded afterwards.
+
+For other options, refer to the documentation for WindrvXM.
 
 = Supported Disk Images =
 The X68000 can use generic SCSI hard drive images, MO and CD-ROM images, which are documented elsewhere on this wiki. It also uses SASI images that are more or less unique to this platform.
