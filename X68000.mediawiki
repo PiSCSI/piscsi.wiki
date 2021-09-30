@@ -107,7 +107,7 @@ Extended options for RASETHER
                       1 means a polling interval of about 16ms.
                       Max setting is 8. Each increment adds about 16ms to the interval.
 
--ix [x is a number] : The interrupt that polling will use.
+-ix [x is a number] : The interrupt approach that polling will use.
                       Default is 0 which uses MFP FPIP interrupt (V-DISP).
                       1 means Timer-A interrupt.
 ```
