@@ -31,7 +31,7 @@ They can either be build from C source code, found under src/x68k/, or in the RA
 == Ethernet driver ==
 Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
 
-It was developed while referencing Shi-MAD's *ether_ne.sys ver0.03 +M01 +1 +L12* driver which itself is a modified version of the *ether_ne.sys* driver for the ISA bus bridge Ethernet adapter Neptune-X. Its use shall therefore be governed by the terms & conditions of those drivers.
+It was developed while referencing Shi-MAD's ''ether_ne.sys ver0.03 +M01 +1 +L12'' driver which itself is a modified version of the ''ether_ne.sys'' driver for the ISA bus bridge Ethernet adapter Neptune-X. Its use shall therefore be governed by the terms & conditions of those drivers.
 
 It is also possible to use the original Neptune-X driver with RaSCSI.
 
