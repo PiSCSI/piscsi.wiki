@@ -10,7 +10,7 @@ RaSCSI was originally developed using the SCSI controller code of the X68000 emu
 
 Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform. The SCSI interface of a SUPER or later is recommended. Multiple SCSI interfaces in one system work well too.
 
-RaSCSI support only SASI drives on the first gen X68000, ACE, EXPERT, PRO etc. Only cursory testing has been carried out on SxSI, so it is unknown if it is full functional there. By the way, since parity is not used, it is not necessary to add a parity circuit.
+RaSCSI support only SASI drives on the first gen X68000, ACE, EXPERT, PRO etc. Only cursory testing has been carried out on SxSI, so it is unknown if it is fully functional there. By the way, since parity is not used, it is not necessary to add a parity circuit.
 
 In addition, it has been reported working on other Japanese retro computers such as the FM TOWNS series, and MSX (with MEGA-SCSI). The PC98 platform is a mixed bag: It works with some SCSI boards, but not with others. The author tested it with a PC9821Ce with some success.
 
