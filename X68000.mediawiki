@@ -181,6 +181,8 @@ RaSCSI itself is an offshoot of the X68000 emulator known as XM6 TypeG. As such,
 dd if=/dev/zero of=HARDDISK.HDS bs=512 count=204800
 ```
 
+The RaSCSI 68kmla Edition's Web UI also has a facility for creating disk image files (both SASI and SCSI) which should be able to generate images that are compatible with X68000 (although this is untested.)
+
 = Converter Board =
 '''Note:''' This section describes the original design of the RaSCSI board. The [https://github.com/akuker/RASCSI/wiki/Hardware-Versions RaSCSI 68kmla Edition board design] has evolved since, so all or parts of this information may be outdated.
 
