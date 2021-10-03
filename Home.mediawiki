@@ -220,6 +220,8 @@ PDF versions of the SCSI Manager documentation
 
 [http://www.connectworld.net/cables/scsifaq.html General SCSI FAQ]
 
+[https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
+
 == Hardware ==
 
 Microchip SCSI documentation
@@ -227,4 +229,3 @@ Microchip SCSI documentation
 * [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm SCSI terms defined]
 
 * [http://ps-2.retropc.se/ppc850tp/scsi-laptop-drive_dprs_spw.pdf IBM OEM Hard Disk Specifications for 2.5" SCSI drives]
-* [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
