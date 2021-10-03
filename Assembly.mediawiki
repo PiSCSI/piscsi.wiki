@@ -290,11 +290,13 @@ If your kit included, or you purchased it separately, the next steps cover assem
 
 '''Note:''' You will find this next step easier if you install the 50 pin connector first, followed by the DB-25 connector. If you install the DB-25 connector first, it cramps the area you need to solder in the 50 pin connector.  In the event you have already installed the DB-25 connector first, when you go to install the 50 pin header, first solder in the 'easy' row of pins, trim them to length, then solder in the remaining row of pins, and trim them.
 
+'''Important:''' Before starting to solder the connectors, make sure the daughter board is in the right orientation, by looking at the silkscreen markings.  The TOP side should be facing upwards, and the BOTTOM downwards.
+
 {|
-|Place the female 50pin connector and solder in place.
+|Place the female 50pin connector on the BOTTOM side of the daughter board and solder in place.
 |[[images/assembly/IMG_9519.jpg | width = 500px]]
 |-
-|Once done, place the second DB-25 connector, and solder in place.
+|Once done, place the second DB-25 connector on the TOP side of the daughter board, and solder in place.
 |[[images/assembly/IMG_9521.jpg | width = 500px]]
 |-
 |Once done, clip the extra pin length from the 50pin connector.
