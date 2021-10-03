@@ -183,14 +183,6 @@ XReyRobert was the first one to check in the RaSCSI source code into GitHub. It 
 
 = Reference =
 
-== GIMONS documentation ==
-
-[[https://github.com/akuker/RASCSI/blob/master/doc/converter_en.txt]]
-[[https://github.com/akuker/RASCSI/blob/master/doc/rascsi_en.txt]]
-[[https://github.com/akuker/RASCSI/blob/master/doc/x68k_en.txt]]
-
-The above three documents were automatically translated from Japanese to English by Google Translate, so they need some clean-up
-
 == Software ==
 
 [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
