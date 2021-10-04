@@ -6,7 +6,7 @@ You can optionally attach an OLED display to monitor the status of RaSCSI. This 
 Currently the following OLEDs are supported:
 * MakerFocus 128x32 OLED: https://www.makerfocus.com/collections/oled/products/2pcs-i2c-oled-display-module-0-91-inch-i2c-ssd1306-oled-display-module-1
 
-If you're using a different OLED, **make sure that it will run at 3.3v**. Some only work with 5v controllers (such as the Arduino)
+If you're using a different OLED, '''make sure that it will run at 3.3v'''. Some only work with 5v controllers (such as the Arduino)
 
 For example, here is the display when RaSCSI is configured with two devices on SCSI ID 1 and 6. This shows when there is no CD-ROM in the virtual drive.
 
