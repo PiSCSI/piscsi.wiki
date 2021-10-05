@@ -185,12 +185,12 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |❔
 |
 |-
-|Power Macintosh (variety of models)
-|❔
-|❔
+|PowerMac G4 Graphite w/ Grappler 930U PCI SCSI-3 Controller Card
+|✅
+|✅
 |
 |-
-|PowerMac G4 Quicksilver w/ Adaptec PCI SCSI Controller Card AHA-2930CU
+|PowerMac G4 Quicksilver w/ Adaptec AHA-2930CU PCI SCSI Controller Card
 |✅
 |❔
 |
