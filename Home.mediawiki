@@ -218,8 +218,6 @@ PDF versions of the SCSI Manager documentation
 
 [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
 
-[http://www.connectworld.net/cables/scsifaq.html General SCSI FAQ]
-
 [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
 
 == Hardware ==
