@@ -220,7 +220,7 @@ PDF versions of the SCSI Manager documentation
 
 [http://www.connectworld.net/cables/scsifaq.html General SCSI FAQ]
 
-[https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI-3 standard]
+[https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
 
 == Hardware ==
 
