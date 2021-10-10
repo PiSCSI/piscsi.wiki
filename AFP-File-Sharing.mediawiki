@@ -95,7 +95,7 @@ The commands stop and restart are also available for managing the service.
 
 = Connect with DDP =
 TODO
-(I cannot get this to work)
+(This does not seem to work, probably due to Raspbian not having DDP support in kernel)
 
 = Connect with TCP =
 On Mac OS 8.1 and later, AFP can be used over TCP.
