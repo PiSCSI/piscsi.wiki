@@ -100,4 +100,5 @@ TODO
 TODO
 
 = References =
+* [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
 * [http://www.applefool.com/se30/#afpnetwork Classic Mac Networking Guide] by Mk.558
