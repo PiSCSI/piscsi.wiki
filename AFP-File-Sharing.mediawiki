@@ -57,6 +57,8 @@ Add this to the bottom of the file:
 "RaSCSI-Pi" -transall -uamlist uams_clrtxt.so,uams_dhx.so,uams_dhx2.so -nosavepassword
 ```
 
+Note that the ''-nosavepassword'' is a security measure and you may omit this if you're on a private network.
+
 (Optional) Finally, if your Pi has more than one network interface, add the interface you want Netatalk to use to:
 
 ```
