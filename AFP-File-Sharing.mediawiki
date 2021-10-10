@@ -45,6 +45,18 @@ At the bottom of the file, comment out the '~' share (you don't want to share th
 ~/afpshare "Pi AFP Share"
 ```
 
+Then edit:
+
+```
+sudo pico /etc/default/netatalk
+```
+
+Find the line that says '#ATALKD_RUN=no' and change it to:
+
+```
+ATALKD_RUN=yes
+```
+
 Next file to edit:
 
 ```
