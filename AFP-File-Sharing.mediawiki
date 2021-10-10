@@ -17,7 +17,7 @@ Note that libavahi is required for zeroconf support, and libcups for CUPS suppor
 Download the [https://sourceforge.net/projects/netatalk/files/netatalk/2.2.6/ Netatalk 2.2.6 tarball] from SourceForge and extract into your home directory. Enter the netatalk-2.2.6 directory and configure, compile and install the software:
 
 ```
-./configure --enable-debian --enable-ddp --enable-zeroconf --enable-cups --sysconfdir=/etc
+./configure --enable-debian --enable-ddp --enable-zeroconf --enable-cups
 make
 sudo make install
 ```
@@ -36,7 +36,7 @@ chmod 2775 ~/afpshare
 Edit the following configuration files:
 
 ```
-sudo pico /etc/netatalk/AppleVolumes.default
+sudo pico /usr/local/etc/netatalk/AppleVolumes.default
 ```
 
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory! Then add this line:
@@ -60,7 +60,7 @@ ATALKD_RUN=yes
 Next file to edit:
 
 ```
-sudo pico /etc/netatalk/afpd.conf
+sudo pico /usr/local/etc/netatalk/afpd.conf
 ```
 
 Add this to the bottom of the file:
@@ -74,7 +74,7 @@ Note that the ''-nosavepassword'' is a security measure and you may omit this if
 (Optional) Finally, if your Pi has more than one network interface, add the interface you want Netatalk to use to:
 
 ```
-sudo pico /etc/netatalk/atalkd.conf
+sudo pico /usr/local/etc/netatalk/atalkd.conf
 ```
 
 Add this to the bottom of the file for eth0 as an example:
