@@ -1,0 +1,101 @@
+= Preamble =
+
+AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk Filing Protocol. This is what classic Mac OS as well as earlier versions of Mac OS X (until 10.8) uses for file sharing. On this page, we will be using an open source implementation of an AFP server called [http://netatalk.sourceforge.net/ Netatalk] to set up a file sharing server running on a Raspberry Pi that can be used by classic Mac.
+
+We will use Netatalk 2.2.6 in this guide, since it is the latest release from the 2.x branch at the time of writing. AFP support was deprecated in Netatalk 3.x in favor of Apple's more recent file sharing standards.
+
+= Installation =
+
+This section assumes that you have already installed RaSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
+
+```
+sudo apt install libdb-dev libavahi-client-dev libcups2-dev
+```
+
+Note that libavahi is required for zeroconf support, and libcups for CUPS support. If you don't need one or both in your setup, you can exclude them.
+
+Download the [https://sourceforge.net/projects/netatalk/files/netatalk/2.2.6/ Netatalk 2.2.6 tarball] from SourceForge and extract into your home directory. Enter the netatalk-2.2.6 directory and configure, compile and install the software:
+
+```
+./configure --enable-debian --enable-ddp --enable-zeroconf --enable-cups --sysconfdir=/etc
+make
+sudo make install
+```
+
+If this process finishes without errors, you should now have the Netatalk software installed on your system. The next step is to tweak the configuration.
+
+First off, decide on the directory(ies) that you want to share, as well as the user that you want sharing them. You will need the Linux username and password of the user to access the shared directories, and due to limitations of classic Mac OS the password cannot be longer than 8 characters.
+
+This example uses the default pi user, and one directory that is shared:
+
+```
+mkdir ~/afpshare
+chmod 2775 ~/afpshare
+```
+
+Edit the following configuration files:
+
+```
+sudo pico /etc/netatalk/AppleVolumes.default
+```
+
+At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory! Then add this line:
+
+```
+~/afpshare "Pi AFP Share"
+```
+
+Next file to edit:
+
+```
+sudo pico /etc/netatalk/afpd.conf
+```
+
+Add this to the bottom of the file:
+
+```
+"RaSCSI-Pi" -transall -uamlist uams_clrtxt.so,uams_dhx.so,uams_dhx2.so -nosavepassword
+```
+
+(Optional) Finally, if your Pi has more than one network interface, add the interface you want Netatalk to use to:
+
+```
+sudo pico /etc/netatalk/atalkd.conf
+```
+
+Add this to the bottom of the file for eth0 as an example:
+
+```
+eth0
+```
+
+= Run Netatalk =
+
+At this point, you should be able to run the Netatalk daemons on your Pi. If you configured it with --enable-debian the following management script is available.
+
+```
+sudo /etc/init.d/netatalk start
+```
+
+The commands stop and restart are also available for managing the service.
+
+= Connect with DDP =
+TODO
+(I cannot get this to work)
+
+= Connect with TCP =
+On Mac OS 8.1 and later, AFP can be used over TCP.
+
+On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
+
+On Mac OS X, enter to Go menu, Connect to Server, enter afp://[ip address] and then the same username and password as above.
+
+= Zeroconf =
+TODO
+(Get this work with Bonjour on OS X)
+
+= Set up CUPS =
+TODO
+
+= References =
+* [http://www.applefool.com/se30/#afpnetwork Classic Mac Networking Guide] by Mk.558
