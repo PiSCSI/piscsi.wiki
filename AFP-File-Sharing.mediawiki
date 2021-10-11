@@ -97,6 +97,8 @@ This section will not describe the entire process, but rather follow the steps i
 ** Select ''Appletalk interfaces support'' and press M again
 ** Save and exit menuconfig
 * [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel Building the Kernel]
+** sudo pico /etc/modules
+** Add ''appletalk'' to the bottom of the file and save
 * Reboot the Pi
 
 Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
