@@ -102,7 +102,7 @@ On Mac OS 8.1 and later, AFP can be used over TCP.
 
 On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
 
-On Mac OS X, enter to Go menu, Connect to Server, enter afp://[ip address] and then the same username and password as above.
+On Mac OS X, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
 
 = Zeroconf =
 TODO
