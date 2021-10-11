@@ -83,6 +83,23 @@ Add this to the bottom of the file for eth0 as an example:
 eth0
 ```
 
+== AppleTalk Support in Kernel ==
+In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. At the time of writing, the Raspberry Pi OS does not come with AppleTalk support out of the box. For a low-powered device like a Pi, compiling support into the kernel is preferable as it is more performant.
+
+This section will not describe the entire process, but rather follow the steps in the [https://www.raspberrypi.com/documentation/computers/linux_kernel.html Raspberry Pi documentation]. Do the steps in the documentation in this order:
+
+* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel-locally Building the Kernel Locally]
+* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#default_configuration Apply the Default Configuration]
+* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#preparing-to-configure Preparing to Configure]
+* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#using-menuconfig Using menuconfig]
+* Networking support ---> Networking option ---> Appletalk protocol support
+** Press space to select this, and all nested options underneath
+** Save and exit menuconfig
+* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel Building the Kernel]
+* Reboot the Pi
+
+Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
+
 = Run Netatalk =
 
 At this point, you should be able to run the Netatalk daemons on your Pi. If you configured it with --enable-debian the following management script is available.
