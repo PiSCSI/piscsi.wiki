@@ -93,7 +93,8 @@ This section will not describe the entire process, but rather follow the steps i
 * [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#preparing-to-configure Preparing to Configure]
 * [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#using-menuconfig Using menuconfig]
 * Networking support ---> Networking options ---> Appletalk protocol support
-** Press M to select this, and all nested options underneath
+** Press M to select this
+** Select ''Appletalk interfaces support'' and press M again
 ** Save and exit menuconfig
 * [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel Building the Kernel]
 * Reboot the Pi
