@@ -110,6 +110,7 @@ TODO
 
 = Set up CUPS =
 TODO
+(This could be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
 
 = References =
 * [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
