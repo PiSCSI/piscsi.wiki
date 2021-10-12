@@ -42,7 +42,7 @@ sudo pico /usr/local/etc/netatalk/AppleVolumes.default
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory! Then add this line:
 
 ```
-/home/pi/appletalk "SHARE" adouble:v1 volcharset:ASCII
+/home/pi/afpshare "Pi File Server" adouble:v1 volcharset:ASCII
 ```
 
 Then edit:
