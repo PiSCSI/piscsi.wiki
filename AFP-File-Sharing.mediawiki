@@ -57,6 +57,8 @@ At the bottom of the file, comment out the '~' share (you don't want to share th
 /home/pi/afpshare "Pi File Server" adouble:v1 volcharset:ASCII
 ```
 
+Note that ''adouble:v1 volcharset:ASCII'' is needed for compatibility with System 6.x and 7.x
+
 Then edit:
 
 ```
