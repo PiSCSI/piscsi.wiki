@@ -118,7 +118,7 @@ Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
 * If the module isn't automatically loaded, add a line to /etc/modules
 ** appletalk
 
-= Run Netatalk =
+= Using Netatalk =
 
 At this point, you should be able to run the Netatalk daemons on your Pi. If you configured it with --enable-debian the following management script is available.
 
@@ -128,12 +128,12 @@ sudo /etc/init.d/netatalk start
 
 The commands stop and restart are also available for managing the service.
 
-= Connect with DDP =
+== Connect with DDP ==
 On System 6.x and later, open up Chooser and select AppleTalk. The file server should be detected automatically.
 
 On Mac OS X 10.8 or earlier, open the Finder and select Network from the left drawer. The file server should be detected automatically.
 
-= Connect with TCP =
+== Connect with TCP ==
 On Mac OS 8.1 and later, AFP can be used over TCP.
 
 On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
