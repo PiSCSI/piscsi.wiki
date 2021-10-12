@@ -48,7 +48,7 @@ chmod 2775 ~/afpshare
 Edit the following configuration files:
 
 ```
-sudo pico /usr/local/etc/netatalk/AppleVolumes.default
+sudo pico /etc/netatalk/AppleVolumes.default
 ```
 
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory! Then add this line:
