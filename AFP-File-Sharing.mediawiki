@@ -151,10 +151,6 @@ On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP 
 
 On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
 
-= Zeroconf =
-TODO
-(Get this work with Bonjour on OS X)
-
 = Set up CUPS =
 TODO
 (This could be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
