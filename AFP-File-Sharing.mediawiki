@@ -85,7 +85,7 @@ Add this to the bottom of the file:
 
 Note that the ''-nosavepassword'' is a security measure and you may omit this if you're on a private network.
 
-Finally, edit this file:
+(Optional - Netatalk will autodetect the network in most cases) Finally, edit this file:
 
 ```
 sudo pico /etc/netatalk/atalkd.conf
