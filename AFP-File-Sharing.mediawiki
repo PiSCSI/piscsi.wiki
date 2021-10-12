@@ -131,8 +131,7 @@ sudo /etc/init.d/netatalk start
 The commands stop and restart are also available for managing the service.
 
 = Connect with DDP =
-TODO
-(This does not seem to work, probably due to Raspbian not having DDP support in kernel)
+On System 6.x an later, open up Chooser and select AppleTalk. The file server should be detected automatically.
 
 = Connect with TCP =
 On Mac OS 8.1 and later, AFP can be used over TCP.
