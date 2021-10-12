@@ -129,14 +129,16 @@ sudo /etc/init.d/netatalk start
 The commands stop and restart are also available for managing the service.
 
 = Connect with DDP =
-On System 6.x an later, open up Chooser and select AppleTalk. The file server should be detected automatically.
+On System 6.x and later, open up Chooser and select AppleTalk. The file server should be detected automatically.
+
+On Mac OS X 10.8 or earlier, open the Finder and select Network from the left drawer. The file server should be detected automatically.
 
 = Connect with TCP =
 On Mac OS 8.1 and later, AFP can be used over TCP.
 
 On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
 
-On Mac OS X, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
+On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
 
 = Zeroconf =
 TODO
