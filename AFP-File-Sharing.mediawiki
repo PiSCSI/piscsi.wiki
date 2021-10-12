@@ -42,7 +42,7 @@ sudo pico /usr/local/etc/netatalk/AppleVolumes.default
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory! Then add this line:
 
 ```
-~/afpshare "Pi AFP Share"
+/home/pi/appletalk "SHARE" adouble:v1 volcharset:ASCII
 ```
 
 Then edit:
@@ -60,13 +60,13 @@ ATALKD_RUN=yes
 Next file to edit:
 
 ```
-sudo pico /usr/local/etc/netatalk/afpd.conf
+sudo pico /etc/netatalk/afpd.conf
 ```
 
 Add this to the bottom of the file:
 
 ```
-"RaSCSI-Pi" -transall -uamlist uams_clrtxt.so,uams_dhx.so,uams_dhx2.so -nosavepassword
+"RaSCSI-Pi" -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -defaultvol /etc/netatalk/AppleVolumes.default -systemvol /etc/netatalk/AppleVolumes.system -nosavepassword -nouservol -guestname "nobody" -setuplog "default log_maxdebug /var/log/afpd.log"
 ```
 
 Note that the ''-nosavepassword'' is a security measure and you may omit this if you're on a private network.
@@ -74,7 +74,7 @@ Note that the ''-nosavepassword'' is a security measure and you may omit this if
 (Optional) Finally, if your Pi has more than one network interface, add the interface you want Netatalk to use to:
 
 ```
-sudo pico /usr/local/etc/netatalk/atalkd.conf
+sudo pico /etc/netatalk/atalkd.conf
 ```
 
 Add this to the bottom of the file for eth0 as an example:
@@ -102,6 +102,11 @@ This section will not describe the entire process, but rather follow the steps i
 * Reboot the Pi
 
 Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
+
+* Check that the ''appletalk'' kernel module has been loaded
+** lsmod |grep appletalk
+* If the module isn't automatically loaded, add a line to /etc/modules
+** appletalk
 
 = Run Netatalk =
 
