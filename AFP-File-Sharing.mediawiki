@@ -97,6 +97,12 @@ Add this to the bottom of the file for eth0 as an example:
 eth0
 ```
 
+In some network environments, you may need to do this instead:
+
+```
+eth0 -phase 2 -net 0-65534 -addr 65280.163
+```
+
 == AppleTalk Support in Kernel ==
 In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. At the time of writing, the Raspberry Pi OS does not come with AppleTalk support out of the box. This section describes the modular approach.
 
