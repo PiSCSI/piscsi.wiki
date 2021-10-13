@@ -139,6 +139,8 @@ sudo /etc/init.d/netatalk start
 
 The commands stop and restart are also available for managing the service.
 
+If you want Netatalk to start up automatically on Pi boot, you can add the line above to /etc/rc.local , or another startup script of your choice.
+
 == Connect with DDP ==
 On System 6.x and later, open up Chooser and select AppleTalk. The file server should be detected automatically.
 
