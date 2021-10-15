@@ -146,7 +146,7 @@ If you want Netatalk to start up automatically on Pi boot, you can add the line 
 == Connect with DDP (AppleTalk) ==
 AFP over DDP is plug and play, with available servers detected automatically.
 
-On System 6.x and later, open up Chooser and select AppleTalk. The file server should be detected automatically.
+On System 6.0.x and later, open up Chooser and select AppleTalk. The file server should be detected automatically.
 
 On Mac OS X 10.8 or earlier, open the Finder and select Network from the left drawer. The file server should be detected automatically.
 
