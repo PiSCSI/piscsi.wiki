@@ -149,7 +149,7 @@ On System 6.x and later, open up Chooser and select AppleTalk. The file server s
 On Mac OS X 10.8 or earlier, open the Finder and select Network from the left drawer. The file server should be detected automatically.
 
 == Connect with TCP ==
-On Mac OS 8.1 and later, AFP can be used over TCP.
+On Mac OS 7.5 and later, AFP can be used over TCP.  Mac OS 8.1 and later supports AFP over TCP out of the box, but on older versions you need to install [https://macintoshgarden.org/apps/appleshare-client-372 AppleShare Client 3.7.4] (or later.) You may also need to install [https://macintoshgarden.org/apps/open-transport-13-gold-master Open Transport 1.3].
 
 On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
 
@@ -157,7 +157,7 @@ On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[
 
 = Set up CUPS =
 TODO
-(This could be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
+(This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
 
 = References =
 * [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
