@@ -107,7 +107,9 @@ eth0 -phase 2 -net 0-65534 -addr 65280.163
 ```
 
 == AppleTalk Support in Kernel ==
-In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. At the time of writing, the Raspberry Pi OS does not come with AppleTalk support out of the box. This section describes the modular approach.
+In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. At the time of writing, the Raspberry Pi OS does not come with AppleTalk support out of the box. Without following these steps, you will only be able to use Netatalk with TCP.
+
+This section describes the modular approach, but it should also be possible to compile the AppleTalk module directly into the kernel for a slight performance boost.
 
 This section will not describe the entire process, but rather follow the steps in the [https://www.raspberrypi.com/documentation/computers/linux_kernel.html Raspberry Pi documentation]. Do the steps in the documentation in this order:
 
