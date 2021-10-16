@@ -4,6 +4,8 @@ AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk F
 
 We will use a release from the Netatalk 2.2 codebase in this guide, since AFP support was deprecated in Netatalk 3.x in favor of Apple's more recent file sharing standards. Netatalk supports both AFP over DDP (AppleTalk) as well as AFP over TCP for later versions of classic Mac OS that has a TCP/IP stack.
 
+Note that it is not recommended to run Netatalk in parallel with RaSCSI on a Pi Zero / Zero W due to performance constraints.
+
 = Installation =
 
 This section assumes that you have already installed RaSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
@@ -100,10 +102,16 @@ Specify the interface you want Netatalk to use by adding this to the bottom of t
 eth0
 ```
 
-If are running into issues, you may need to do this instead:
+If you are running into issues connecting to your File Server, you may need to do this instead:
 
 ```
 eth0 -phase 2 -net 0-65534 -addr 65280.163
+```
+
+If you are also running the DaynaPORT Ethernet adapter emulation in parallel with Netatalk, you may have to configure ''atalkd.conf'' to use the ''rascsi_bridge'' network interface for Netatalk.  This is mandatory if you're using NAT over the wlan interface.
+
+```
+rascsi_bridge
 ```
 
 == AppleTalk Support in Kernel ==
