@@ -136,8 +136,9 @@ RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD ISO] images and MO 
 
 CD-ROM drivers that have been verified working with RaSCSI:
 
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD/DVD Driver 1.2.2] pre-patched (recommended for Mac OS 8.6)
 * [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.4.2] pre-patched
-* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.3.1] pre-patched (recommended for system software compatibility and low memory requirements)
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.3.1] pre-patched (recommended System Software 6.0.x and low memory Macs)
 * [https://macintoshgarden.org/apps/cddvd-drive-tuneup-203 CD/DVD TuneUp 2.0.3]
 * [https://macintoshgarden.org/apps/cd-sunrise-v22b CD-Sunrise 2.2c]
 * [https://macintoshgarden.org/apps/rapidcd RapidCD 1.0.4] (recommended for the highest CD-ROM image compatibility, but consumes a lot of memory)
