@@ -183,6 +183,11 @@ XReyRobert was the first one to check in the RaSCSI source code into GitHub. It 
 
 = Reference =
 
+== RaSCSI manpages ==
+* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rascsi_man_page.txt rascsi manpage]
+* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rasctl_man_page.txt rasctl manpage]
+* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/scsimon_man_page.txt scsimon manpage]
+
 == Software ==
 
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
