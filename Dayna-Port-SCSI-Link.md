@@ -166,7 +166,7 @@ There are two primary methods to configure TCP/IP on vintage Macs:
 Open transport is recommended if you're not sure which one you want to use.
 
 ## Classic Networking (MacTCP)
-Note: MacTCP does NOT support DHCP, so you will have to assign a static IP address on your Mac.
+Note: MacTCP does NOT support DHCP out of the box, so if you use stock MacTCP you will have to assign a static IP address on your Mac. There are patches and instructions elsewhere on the Web if you want to use DHCP with MacTCP.
 
 MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU online, or if you're running System Software 7.0.1 or earlier.
 
