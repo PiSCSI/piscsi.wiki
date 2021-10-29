@@ -6,12 +6,12 @@
   * [Connecting the RaSCSI](./Connecting-the-RaSCSI)
   * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
-  * [DaynaPort](./Dayna-Port-SCSI-Link)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
   * [Troubleshooting](./Troubleshooting)
 * Documentation
   * [Hardware Versions](./Hardware-Versions)
   * [Web Interface](./Web-Interface)
+  * [DaynaPort Ethernet Adapter](./Dayna-Port-SCSI-Link)
   * [Benchmarks](./Benchmarks)
   * [Compatibility](./Compatibility)
   * [Hardware Samplers](./raSCSI-for-Hardware-Samplers)
