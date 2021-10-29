@@ -199,13 +199,13 @@ The author performed basic SCSI direction control with 74HC541 x3, 74HC126 x1, 7
 
 == Converter Board Schematics ==
 
-[[https://github.com/akuker/RASCSI/blob/master/doc/target.png]]
+[[images/target.png]]
 
 This is the converter board schematic to use with SCSI target mode, your only use cases are hard drives, CD-ROM, and magneto-optical drives, this is the right choice for building your board. This is the solution that uses the least GPIO pins.
 
 Use with the RaSCSI software compiled with the STANDARD profile.
 
-[[https://github.com/akuker/RASCSI/blob/master/doc/fullspec.png]]
+[[images/fullspec.png]]
 
 This is the converter board schematic to use with SCSI target mode and initiator mode. All four 74LS641-1 ICs are used to control the direction of the SCSI bus, so all except 3 GPIO pins are used.
 
@@ -268,7 +268,7 @@ PIN_DT0 ~ PIN_SEL are the SCSI signal pins.
 
 At the same time, the author been running RaSCSI for several months in this configuration, but so far it has not failed. And since it is the Raspberry Pi that is in danger, you may consider it a consumable item.
 
-[[https://github.com/akuker/RASCSI/blob/master/doc/pinassign.png]]
+[[images/pinassign.png]]
 
 Raspberry Pi (GPIO) <=> Connection (conversion) cable <=> (external SCSI connector) X68000
 
