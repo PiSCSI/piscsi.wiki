@@ -57,7 +57,7 @@ Similarly to rasctl for RaSCSI on the host side, a similar utility has been impl
 
 Usage is very similar to rasctl, so refer to the documentation for that for further information.
 
-The C source code can be found under src/x68k/RASCTL/ (develop branch)
+The C source code can be found under [https://github.com/akuker/RASCSI/tree/master/src/x68k/RASCTL]
 
 == Initiator Mode ==
 Initiator mode is the ability to control the SCSI device from the host. This enables you to dump and restore the data off of SCSI drives that are connected to the bus. Initiator mode can be used directly or through a connector board.
