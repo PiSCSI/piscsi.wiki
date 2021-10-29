@@ -21,11 +21,11 @@
 __TOC__
 
 = Introduction and history =
-RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site is in Japanese, a PDF version translated to English can be found [https://github.com/akuker/RASCSI/blob/master/RASCSI_webpage_translated.pdf here].
+RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site and documentation is in Japanese, the essence of that information has been captured and translated on the [[X68000]] wiki page.
 
 The purpose of this repository is to take the awesome work by GIMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases update, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
 
-RaSCSI could potentially work with other retro PCs that support SCSI, but as of September 2021, testing is primarily performed against Macs and Ataris. Additional testing is appreciated, along with updating the system comparability table with your findings.
+RaSCSI could potentially work with other retro PCs that support SCSI, but as of September 2021, testing is primarily performed against Macs and Atari STs. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30]
 
