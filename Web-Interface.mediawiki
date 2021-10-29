@@ -79,12 +79,19 @@ www-data : www-data pi
 The RaSCSI Web Interface stores configuration files in a directly, by default ~/.config/rascsi . You need to create and adjust the permissions on this directory.
 
 ```
-        mkdir -p ~/.config/rascsi
-        chmod -R 775 ~/.config/rascsi
+mkdir -p ~/.config/rascsi
+chmod -R 775 ~/.config/rascsi
 ```
 
 
 '''8.''' The web interface is now ready to use.
+
+If you are not using the rascsi-web service, or have stopped the service, you can launch the Web Interface manually like this:
+
+```
+cd ~/RASCSI/src/web
+./start.sh
+```
 
 = Using the Web Control Interface =
 
