@@ -1,4 +1,4 @@
-== Overview ==
+= Overview =
 You can optionally attach an OLED display to monitor the status of RaSCSI. This can be especially useful when running "headless" (without a monitor). The RaSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
 
 [[images/OLED_on_RaSCSI.jpg | 10x]]
@@ -16,8 +16,8 @@ By executing the following command, the ISO image will on the display...
   rasctl -i 6 -c insert -f /home/pi/marathon.iso
 [[images/OLED_with_media.jpg]]
 
-== How to install ==
-=== Hardware install ===
+= How to install =
+== Hardware install ==
 Ensure that your display matches the pinout on the RaSCSI board:
 
 {|
@@ -47,11 +47,14 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 
 ''If you're really brave, you could solder the OLED board directly to the RaSCSI board.''
 
-=== Software Install ===
-* Install pip3
-  sudo apt-get install python3-pip
-* Install i2ctools
-  sudo apt install -y i2c-tools
+== Software Install ==
+
+You can use the ''easyinstall.sh'' script to automatically install the OLED Display software.
+
+Below follows the manual steps to install it. This example uses the system Python3, and not the virtualized venv Python environment (unlike what easyinstall.sh does.)
+
+* Install required packages
+  sudo apt install python3-pip python3-pil python3-venv libjpeg-dev libpng-dev libopenjp2-7-dev i2c-tools -y
 * Enable i2c
   sudo raspi-config
   Select 3 “Interfacing Options”
@@ -59,7 +62,7 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
   reboot
 * Verify your screen is connected
   i2cdetect -y 1
-  you should see your module at address 0x3c fi not check your cabling:
+  you should see your module at address 0x3c; if not check your cabling:
        0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
   00:          -- -- -- -- -- -- -- -- -- -- -- -- --
   10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
@@ -71,39 +74,22 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
   70: -- -- -- -- -- -- -- -- 
 * Install python libraries
   sudo pip3 install adafruit-circuitpython-ssd1306
-  sudo apt-get install python3-pil
-* Clone the RaSCSI git repository (if you haven't already)
-  git clone https://github.com/akuker/RASCSI.git 
-* Copy the python script to /usr/local/bin and make it executable
-  sudo cp ~/RASCSI/src/oled_monitor/rascsi_oled_monitor.py /usr/local/bin/
-  sudo chmod +x /usr/local/bin/rascsi_oled_monitor.py
+* Clone the RaSCSI git repository and install RaSCSI (if you haven't already, follow the [[setup instructions]])
 * Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
-  rascsi_oled_monitor.py
+  cd ~/RASCSI/oled_monitor
+  python3 rascsi_oled_monitor.py
+* Or, so start with the display rotated 180 degrees:
+  python3 rascsi_oled_monitor.py 180
 
 === Create a systemd service to automatically run ===
 
-Create a systemd service description file using the following command:
- sudo nano /etc/systemd/system/monitor_rascsi.service
-Then add the following contents:
+Copy the systemd service description file using the following command:
+ sudo cp ~/RASCSI/src/oled_monitor/monitor_rascsi.service /etc/systemd/system/
 
-```
-[Unit]
-Description=Monitor RaSCSI service
-After=network.target rascsi.service
-
-[Service]
-Type=simple
-Restart=always
-ExecStart=/usr/local/bin/rascsi_oled_monitor.py
-
-[Install]
-WantedBy=multi-user.target
-```
-
-After you've created the monitor_rascsi.service file, you'll need to enable it with the following command:
+After you've installed the monitor_rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable monitor_rascsi.service
 
-''Note: If you modify the rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
+''Note: If you modify the monitor_rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
 
 You can start the service (without rebooting) using the following command:
  sudo systemctl start monitor_rascsi.service
@@ -120,7 +106,7 @@ When you run 'systemctl status monitor_rascsi.service', it should be reported th
               14017 /usr/bin/python /usr/local/bin/rascsi_oled_monitor.py
   Jul 10 12:21:08 rascsi systemd[1]: Started Monitor RaSCSI service.
 
-== Additional Details ==
+= Additional Details =
 * Adafruit introduction to SSD1306 OLED displays: [https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black]
 * Adafruit library used for this python script: [https://github.com/adafruit/Adafruit_Python_SSD1306]
 * OLED Schematic: [http://github.com/akuker/RASCSI/wiki/images/OLED_Schematic.jpg]

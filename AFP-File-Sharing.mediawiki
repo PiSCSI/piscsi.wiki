@@ -10,6 +10,8 @@ Note that it is not recommended to run Netatalk in parallel with RaSCSI on a Pi 
 
 This section assumes that you have already installed RaSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
 
+The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
+
 ```
 sudo apt install libssl-dev libdb-dev libcups2-dev autotools-dev automake libtool
 ```
