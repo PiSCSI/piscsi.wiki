@@ -1,4 +1,4 @@
-== Overview ==
+= Overview =
 You can optionally attach an OLED display to monitor the status of RaSCSI. This can be especially useful when running "headless" (without a monitor). The RaSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
 
 [[images/OLED_on_RaSCSI.jpg | 10x]]
@@ -16,8 +16,8 @@ By executing the following command, the ISO image will on the display...
   rasctl -i 6 -c insert -f /home/pi/marathon.iso
 [[images/OLED_with_media.jpg]]
 
-== How to install ==
-=== Hardware install ===
+= How to install =
+== Hardware install ==
 Ensure that your display matches the pinout on the RaSCSI board:
 
 {|
@@ -47,7 +47,7 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 
 ''If you're really brave, you could solder the OLED board directly to the RaSCSI board.''
 
-=== Software Install ===
+== Software Install ==
 * Install pip3
   sudo apt-get install python3-pip
 * Install i2ctools
@@ -103,7 +103,7 @@ WantedBy=multi-user.target
 After you've created the monitor_rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable monitor_rascsi.service
 
-''Note: If you modify the rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
+''Note: If you modify the monitor_rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
 
 You can start the service (without rebooting) using the following command:
  sudo systemctl start monitor_rascsi.service
@@ -120,7 +120,7 @@ When you run 'systemctl status monitor_rascsi.service', it should be reported th
               14017 /usr/bin/python /usr/local/bin/rascsi_oled_monitor.py
   Jul 10 12:21:08 rascsi systemd[1]: Started Monitor RaSCSI service.
 
-== Additional Details ==
+= Additional Details =
 * Adafruit introduction to SSD1306 OLED displays: [https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black]
 * Adafruit library used for this python script: [https://github.com/adafruit/Adafruit_Python_SSD1306]
 * OLED Schematic: [http://github.com/akuker/RASCSI/wiki/images/OLED_Schematic.jpg]
