@@ -84,25 +84,10 @@ Below follows the manual steps to install it.
 
 === Create a systemd service to automatically run ===
 
-Create a systemd service description file using the following command:
- sudo nano /etc/systemd/system/monitor_rascsi.service
-Then add the following contents:
+Copy the systemd service description file using the following command:
+ sudo cp ~/RASCSI/src/oled_monitor/monitor_rascsi.service /etc/systemd/system/
 
-```
-[Unit]
-Description=Monitor RaSCSI service
-After=network.target rascsi.service
-
-[Service]
-Type=simple
-Restart=always
-ExecStart=/usr/local/bin/rascsi_oled_monitor.py
-
-[Install]
-WantedBy=multi-user.target
-```
-
-After you've created the monitor_rascsi.service file, you'll need to enable it with the following command:
+After you've installed the monitor_rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable monitor_rascsi.service
 
 ''Note: If you modify the monitor_rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
