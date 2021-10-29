@@ -137,32 +137,47 @@ Sep 11 03:35:55 raspberrypi rascsi[324]: No device is installed.
 pi@raspberrypi:~/RASCSI/src/raspberrypi $                                                                   
 ```
 
-If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully. Note that the RaSCSI service doesn't log very much information right now, except for the startup banner. Future versions will provide additional information. (See https://github.com/akuker/RASCSI/issues/19)
+If you see output similar to the above, the RaSCSI service has compiled without issue, and you've created and started the service successfully.
 
 = I have the software, what next? =
 
-With the above steps completed, we proceed to [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI]. This document covers SCSI devices, termination and how to connect your RaSCSI device to a computer.
+With the above steps completed, we proceed to [[Connecting the RaSCSI]]. This document covers SCSI devices, termination and how to connect your RaSCSI device to a computer.
 
 = (Optional) Cross-Compile Instructions =
 
 This section does not apply to most users. If you want to cross-compile RaSCSI from an Ubuntu host, you first need to install the cross compiler packages:
+
+```
   sudo apt install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf binutils-arm-linux-gnueabihf
+```
 
 To build for whatever target you're currently on
+
+```
   make ARCH= CROSS_COMPILE= 
+```
 
 To build for x86_64 linux
+
+```
   make ARCH=x86_64 CROSS_COMPILE=x86_64-linux-gnu-
+```
 
 To explicitly build for ARM (ARM is also the default, so this shouldn't be necessary)
+
+```
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
+```
 
 = (Optional) Compiling with Eclipse IDE (CDT) on x86/x86_64 =
 
 This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
+
+```
   CROSS_COMPILE= (empty)
   DEBUG=1
   EXTRA_FLAGS=-DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
+```
 
 Note that the EXTRA_FLAGS settings is currently only available in the develop branch. The EXTRA_FLAGS setting above in general resolves issues when compiling on other platforms than Raspberry Pi OS.
 
