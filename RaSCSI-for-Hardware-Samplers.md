@@ -27,9 +27,9 @@ If you want to learn more about the best mass storage solution for vintage sampl
 <p>
 <table><tr><td>
 <p>
-The project lead sells them on Tindle.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
+The project lead sells them on Tindie.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
 
-RaSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/RaSCSI-macintosh-version/)
+RaSCSI [Tindie Store](https://www.tindie.com/products/landogriffin/RaSCSI-macintosh-version/)
 </p>
 </td></tr></table>
 
@@ -44,7 +44,7 @@ RaSCSI [Tindle Store](https://www.tindie.com/products/landogriffin/RaSCSI-macint
 
 **1 - A Raspberry Pi Host Computer**
 
-The Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B that fits your budget.  
+The Zero +WH (with Wifi and Headers) works well or if you want more power the 4B models provide a performance boost. If you're planning on hooking up more USB storage or use Gigabit Ethernet for very fast transfer speeds, choose any 4B that fits your budget.
 
 Check out the [RaSCSI compatibility page](https://github.com/akuker/RaSCSI/wiki/Compatibility) if you are thinking of using an older 1/2/3 Raspberry Pi.
 
