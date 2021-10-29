@@ -1,6 +1,8 @@
 = Security Notice! =
 
-As of 2020-09-10, there is no user authentication for the RaSCSI web interface! Do NOT use this on a public network.<BR>Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
+As of 2020-09-10, there is [https://github.com/akuker/RASCSI/issues/265 no user authentication for the RaSCSI web interface]! Do NOT use this on a public network.
+
+Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
 
 __TOC__
 
