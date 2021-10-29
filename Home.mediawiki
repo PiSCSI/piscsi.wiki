@@ -185,40 +185,25 @@ XReyRobert was the first one to check in the RaSCSI source code into GitHub. It 
 
 == Software ==
 
-[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
-
-[https://wiki.osdev.org/ATAPI ATAPI list of SCSI commands]
-
-[http://www.epicycle.org.uk/pioneercd/SCSI-2%20Command%20Set.pdf Pioneer CD-ROM SCSI command set]
-
-[https://origin-www.seagate.com/files/staticfiles/support/docs/manual/Interface%20manuals/100293068j.pdf Seagate SCSI Commands Reference Manual (maybe 
-too new to use as a reference?)]
-
-[http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-2.html Inside Macintosh "devices" mirror]
-
-[http://www.pioneerelectronics.com/pio/pe/images/portal/cit_3424/11898459DVDCommandSet.pdf DVD Command Set]
-
-Mirror of Apple's original SCSI Manager documentation  
-* [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-119.html OG SCSI Manager]
-* [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-151.html SCSI Manager 4.3]
-
-PDF versions of the SCSI Manager documentation
-* [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager.pdf OG SCSI Manager]
-* [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager_4.3.pdf SCSI Manager 4.3]
-
-[https://siber-sonic.com/mac/Vintage/CD_DVDdriver.html Apple CD-ROM and Apple CD/DVD Driver Reference]
-
-[https://www.vintageapple.org/macdrivers/disk.shtml CD-ROM Drivers]
-
-[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NetworkSetup.pdf Inside Macintosh "Network Setup" (mirror)]
-
-[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/CommToolbox.pdf Inside Macintosh "Communications Toolbox" (mirror)]
-
-[http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
-
-[https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
-
-[https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
+* [https://wiki.osdev.org/ATAPI ATAPI list of SCSI commands]
+* [http://www.epicycle.org.uk/pioneercd/SCSI-2%20Command%20Set.pdf Pioneer CD-ROM SCSI command set]
+* [https://origin-www.seagate.com/files/staticfiles/support/docs/manual/Interface%20manuals/100293068j.pdf Seagate SCSI Commands Reference Manual (maybe  too new to use as a reference?)]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-2.html Inside Macintosh "devices" mirror]
+* [http://www.pioneerelectronics.com/pio/pe/images/portal/cit_3424/11898459DVDCommandSet.pdf DVD Command Set]
+* Mirror of Apple's original SCSI Manager documentation  
+** [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-119.html OG SCSI Manager]
+** [http://mirror.informatimago.com/next/developer.apple.com/documentation/mac/Devices/Devices-151.html SCSI Manager 4.3]
+* PDF versions of the SCSI Manager documentation
+** [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager.pdf OG SCSI Manager]
+** [https://developer.apple.com/library/archive/documentation/mac/pdf/Devices/SCSI_Manager_4.3.pdf SCSI Manager 4.3]
+* [https://siber-sonic.com/mac/Vintage/CD_DVDdriver.html Apple CD-ROM and Apple CD/DVD Driver Reference]
+* [https://www.vintageapple.org/macdrivers/disk.shtml CD-ROM Drivers]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NetworkSetup.pdf Inside Macintosh "Network Setup" (mirror)]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/CommToolbox.pdf Inside Macintosh "Communications Toolbox" (mirror)]
+* [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
+* [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
+* [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
 
 == Hardware ==
 
