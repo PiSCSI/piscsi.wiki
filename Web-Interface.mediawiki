@@ -119,9 +119,9 @@ pi@rascsi:~ $ ip addr show
        valid_lft forever preferred_lft forever
 ```
 
-In our example, the IPv4 IP address of the Pi is 192.168.1.200
+In our example, the IPv4 IP address of the Pi is 10.0.0.185
 
-'''2.''' In a web browser, use the IP address you just found like this <code>http://<YOUR IP></code>. In our example above, the IP is 192.168.1.200, so we would enter <code>http://192.168.1.200</code> into our web browser.
+'''2.''' In a web browser, use the IP address you just found like this <code>http://<YOUR IP></code>. In our example above, the IP is 10.0.0.185, so we would enter <code>http://10.0.0.185</code> into our web browser.
 
 {|
 |[[images/rascsi_address_211001.png | height = 100px]]
