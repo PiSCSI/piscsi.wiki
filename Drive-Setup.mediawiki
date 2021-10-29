@@ -94,9 +94,9 @@ pi@raspberrypi:~ $ rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
 pi@raspberrypi:~ $ rasctl -l
 
 +----+-----+------+-------------------------------------
-| ID | LUN | TYPE | DEVICE STATUS
+| ID | LUN | TYPE | IMAGE FILE
 +----+-----+------+-------------------------------------
-|  1 |  0  | SCHD | /home/pi/images/new_drive.hda
+|  1 |   0 | SCHD | /home/pi/images/new_drive.hda
 +----+-----+------+-------------------------------------
 ```
 
