@@ -6,6 +6,7 @@
   * [Connecting the RaSCSI](./Connecting-the-RaSCSI)
   * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
+  * [DaynaPort](./Dayna-Port-SCSI-Link)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
   * [Troubleshooting](./Troubleshooting)
 * Documentation
@@ -19,7 +20,6 @@
   * [Transceiver Comparison](./Transceiver-Comparison)
   * [SCSI Bus Capture](./SCSI-Bus-Capture)
   * [SCSI Network Card](./SCSI-Network-Card)
-    * [DaynaPort](./Dayna-Port-SCSI-Link)
     * [DaynaPort Command Set](./Dayna-Port-Command-Set)
     * [Nuvolink](./Nuvolink-SCSI-Card)
     * [Others](./Other-SCSI-Network-Cards)
