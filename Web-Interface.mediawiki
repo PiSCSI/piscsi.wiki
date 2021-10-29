@@ -74,7 +74,17 @@ pi@raspberrypi:~ $ groups www-data
 www-data : www-data pi
 ```
 
-'''7.''' The web interface is now ready to use.
+'''7.''' Create the config dir
+
+The RaSCSI Web Interface stores configuration files in a directly, by default ~/.config/rascsi . You need to create and adjust the permissions on this directory.
+
+```
+        mkdir -p ~/.config/rascsi
+        chmod -R 775 ~/.config/rascsi
+```
+
+
+'''8.''' The web interface is now ready to use.
 
 = Using the Web Control Interface =
 
