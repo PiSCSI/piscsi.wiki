@@ -171,7 +171,7 @@ AFP over TCP can be used on Mac OS 7.1 and later.  Mac OS 8.1 and later supports
 
 Note that the AppleShare Client 3.7.4 will refuse to install on a 7.1 System, so you will have to copy the AppleShare extension over manually.
 
-On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of the Linux user running Netatalk.
+On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of your Pi's Linux user account.
 
 On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
 
