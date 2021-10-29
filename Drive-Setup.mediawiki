@@ -1,12 +1,12 @@
 = Creating and attaching disk images =
 
-This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [https://github.com/akuker/RASCSI/wiki/Assembly assembly] of your RaSCSI (if needed), have the software covered in the [https://github.com/akuker/RASCSI/wiki/Setup-Instructions Setup Instructions] page and connected your RaSCSI as described in the [https://github.com/akuker/RASCSI/wiki/Connecting-the-RaSCSI Connecting the RaSCSI] instructions.  If you're starting here, consider checking those documents before proceeding.
+This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [[assembly]] of your RaSCSI (if needed), have the software covered in the [[Setup Instructions]] page and connected your RaSCSI as described in the [[Connecting the RaSCSI]] instructions.  If you're starting here, consider checking those documents before proceeding.
 
 __TOC__
 
 = Creating and attaching an empty SCSI hard drive image =
 
-Boiled down, RaSCSI simply presents one or more files on the Raspberry PI file system as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.  
+Boiled down, RaSCSI simply presents one or more files on the Raspberry PI file system as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.
 
 == Initial setup ==
 
@@ -90,14 +90,13 @@ rasctl -l
 And once done, you should see something similar to ...
 
 ```
-pi@raspberrypi:~ $ rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
 pi@raspberrypi:~ $ rasctl -l
 
-+----+----+------+-------------------------------------
-| ID | UN | TYPE | DEVICE STATUS
-+----+----+------+-------------------------------------
-|  1 |  0 | SCHD | /home/pi/images/new_drive.hda
-+----+----+------+-------------------------------------
++----+-----+------+-------------------------------------
+| ID | LUN | TYPE | DEVICE STATUS
++----+-----+------+-------------------------------------
+|  1 |  0  | SCHD | /home/pi/images/new_drive.hda
++----+-----+------+-------------------------------------
 ```
 
 From the <code>rasctl</code> output above, we see <code>new_drive.hda</code> image is now attached to SCSI ID 1. 
@@ -111,14 +110,14 @@ The following images show this process on a Macintosh running Mac OS 8 (I think)
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
 |On a Macintosh running Classic Mac OS you would open Apple's Drive Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
-'''Note:''' If you have issues initializing the drive, Consider trying [https://macintoshgarden.org/apps/lido-756 Lido] or [https://macintoshgarden.org/apps/scsiprobe SCSI Probe].  They can be more forgiving than Apple's Drive Setup.
+'''Note:''' If you have issues initializing the drive, Consider trying [https://macintoshgarden.org/apps/lido-756 Lido], [https://macintoshgarden.org/apps/scsiprobe SCSI Probe] or [https://macintoshgarden.org/apps/lacie-silverlining-531-more Silverlining].  They can be more forgiving than Apple's Drive Setup.
 
 |-
 |[[images/initialize_drive2.png]]
 |In the warning dialog box, click "Initialize".<BR><BR>'''Note:''' Be careful to initialize the correct drive!
 |-
 |[[images/initialize_drive1.png]]
-|After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .HDA you created.
+|After the drive initialization completes, you should have a drive called "Untitled" with approximately the same amount of space as the .hda you created.
 |}
 
 '''Note:''' This area is for Mac OS disk setup application notes. 
@@ -143,7 +142,7 @@ CD-ROM drivers that have been verified working with RaSCSI:
 * [https://macintoshgarden.org/apps/cd-sunrise-v22b CD-Sunrise 2.2c]
 * [https://macintoshgarden.org/apps/rapidcd RapidCD 1.0.4] (recommended for the highest CD-ROM image compatibility, but consumes a lot of memory)
 
-RaSCSI also supports mounting Magneto-Optical (MO) images. As of 2020-09-14, we have not tested this with an image directly from an MO disk. An article on the [https://nfggames.com/forum2/index.php?topic=4917.msg32235#msg32235 NFGames forum] indicates MO images need to be 228518400 bytes in size to work properly. This still needs testing.
+RaSCSI also supports mounting Magneto-Optical (MO) images.
 
 == What else can RaSCSI do? ==
 
@@ -153,9 +152,9 @@ As the RaSCSI software was originally written for use with the Sharp X68000 comp
 
 ```
 pi@raspberrypi:~ $ rascsi --help
-SCSI Target Emulator RaSCSI(*^..^*) version 1.47(Sep 11 2020, 03:44:06)
+SCSI Target Emulator RaSCSI(*^..^*) version 21.99 --DEVELOPMENT BUILD-- (Oct 27 2021, 20:43:18)
 Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
-Connect type : STANDARD
+Connect type : FULLSPEC
 
 Usage: rascsi [-IDn FILE] ...
 
@@ -165,17 +164,17 @@ Usage: rascsi [-IDn FILE] ...
 Usage: rascsi [-HDn FILE] ...
 
  n is X68000 SASI HD number(0-15).
- FILE is disk image file.
+ FILE is disk image file, "daynaport", or "bridge".
 
  Image type is detected based on file extension.
-  hdf : SASI HD image(XM6 SASI HD image)
-  hds : SCSI HD image(XM6 SCSI HD image)
-  hdn : SCSI HD image(NEC GENUINE)
-  hdi : SCSI HD image(Anex86 HD image)
-  nhd : SCSI HD image(T98Next HD image)
-  hda : SCSI HD image(APPLE GENUINE)
-  mos : SCSI MO image(XM6 SCSI MO image)
-  iso : SCSI CD image(ISO 9660 image)
+  hdf : SASI HD image (XM6 SASI HD image)
+  hds : SCSI HD image (Non-removable generic SCSI HD image)
+  hdr : SCSI HD image (Removable generic SCSI HD image)
+  hdn : SCSI HD image (NEC GENUINE)
+  hdi : SCSI HD image (Anex86 HD image)
+  nhd : SCSI HD image (T98Next HD image)
+  mos : SCSI MO image (MO image)
+  iso : SCSI CD image (ISO 9660 image)
 ```
 
 == How to detach an image with rasctl ==
@@ -187,16 +186,16 @@ In this section we will review the images currently attached to RaSCSI, and deta
 ```
 pi@raspberrypi:~ $ rasctl -l
 
-+----+----+------+-------------------------------------
-| ID | UN | TYPE | DEVICE STATUS
-+----+----+------+-------------------------------------
-|  1 |  0 | SCHD | /home/pi/images/new_drive.hda
-|  2 |  0 | SCHD | /home/pi/images/lando.hda
-|  3 |  0 | SCHD | /home/pi/images/griffin.hda
-|  4 |  0 | SCHD | /home/pi/images/is.hda
-|  5 |  0 | SCHD | /home/pi/images/awesome.hda
-|  6 |  0 | SCHD | /home/pi/images/small_drive.hda
-+----+----+------+-------------------------------------
++----+-----+------+-------------------------------------
+| ID | LUN | TYPE | DEVICE STATUS
++----+-----+------+-------------------------------------
+|  1 |  0  | SCHD | /home/pi/images/new_drive.hda
+|  2 |  0  | SCHD | /home/pi/images/lando.hda
+|  3 |  0  | SCHD | /home/pi/images/griffin.hda
+|  4 |  0  | SCHD | /home/pi/images/is.hda
+|  5 |  0  | SCHD | /home/pi/images/awesome.hda
+|  6 |  0  | SCHD | /home/pi/images/small_drive.hda
++----+-----+------+-------------------------------------
 ```
 
 '''2.''' We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>rasctl -l</code> again to show the still mounted images.
@@ -225,7 +224,7 @@ pi@raspberrypi:~ $ rasctl -l
 
 == Presenting SCSI disks when the RaSCSI service starts ==
 
-At this point we can start the RaSCSI service and attach images to it. If you want RaSCSI to present disks on the SCSI bus when the service starts up, follow the next few steps. 
+At this point we can start the RaSCSI service and attach images to it. If you want RaSCSI to present disks on the SCSI bus when the service starts up, follow the next few steps.
 
 The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
 
