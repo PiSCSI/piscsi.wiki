@@ -24,7 +24,7 @@ The '''ACT''' LED flashes only when images presented via RaSCSI are being access
 
 No need to re-write what many other sites have already covered. [https://computer.howstuffworks.com/scsi.htm This howstuffworks article] gives a good breakdown of the SCSI bus, controllers, connectors and other useful information. 
 
-The RaSCSI software and hardware work together to emulate one or more SCSI devices and present them to the SCSI bus. The upside to using software for this emulation is the ability to present multiple devices on the SCSI bus from a single piece of hardware. Where SCSI devices typically present a single SCSI ID, RaSCSI can present multiple. Examples of this are covered under [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup].
+The RaSCSI software and hardware work together to emulate one or more SCSI devices and present them to the SCSI bus. The upside to using software for this emulation is the ability to present multiple devices on the SCSI bus from a single piece of hardware. Where SCSI devices typically present a single SCSI ID, RaSCSI can present multiple. Examples of this are covered under [[Drive Setup]].
 
 = Termination =
 
@@ -63,5 +63,5 @@ If you decide to mount your RaSCSI inside your Macintosh, you will need a way to
 
 = Everything is connected, what next? =
 
-If you've made it this far, head to the [https://github.com/akuker/RASCSI/wiki/Drive-Setup Drive Setup page] to create a new disk image and present it to your Mac.
+If you've made it this far, head to the [[Drive Setup]] page to create a new disk image and present it to your Mac.
 
