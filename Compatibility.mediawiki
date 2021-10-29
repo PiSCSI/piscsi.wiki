@@ -77,22 +77,22 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Atari Falcon SCSI, HDDRIVER 11
 |✅
 |✅
-|21.99 develop
+|
 |-
 |Atari TT SCSI and ACSI, HDDRIVER 11
 |✅
 |✅
-|21.99 develop
+|
 |-
 |Atari TT System V Release 4.0 1.1-06
 |✅
 |✅
-|21.99 develop
+|
 |-
 |Atari TT Linux68k 2.0.36
 |✅
 |n/a (booted from TOS)
-|21.99 develop
+|
 |-
 |E-mu ESI-32 Sampler
 |✅
@@ -108,12 +108,12 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |Macintosh Performa 630, MacOS 7.6
 |✅
 |❔
-|21.99 develop
+|
 |-
 |Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
 |✅
 |n/a (booted from MacOS)
-|21.99 develop
+|
 |-
 |Macintosh Plus
 |✅
@@ -203,7 +203,7 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |Gentoo Linux with 5.4.141 kernel (Adaptec 2940AU)
 |✅
 |❔
-|21.99 develop
+|
 |-
 |AMIGA A500+ with A590
 |✅
@@ -238,7 +238,7 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |Digital VAXStation 3100
 |✅
 |✅
-|21.99 develop
+|
 |-
 |AMIGA 2000 with GVP HC+8 II
 |✅
