@@ -90,6 +90,7 @@ rasctl -l
 And once done, you should see something similar to ...
 
 ```
+pi@raspberrypi:~ $ rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
 pi@raspberrypi:~ $ rasctl -l
 
 +----+-----+------+-------------------------------------
