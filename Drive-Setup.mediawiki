@@ -225,7 +225,13 @@ pi@raspberrypi:~ $ rasctl -l
 
 == Presenting SCSI disks when the RaSCSI service starts ==
 
-At this point we can start the RaSCSI service and attach images to it. If you want RaSCSI to present disks on the SCSI bus when the service starts up, follow the next few steps.
+At this point we can start the RaSCSI service and attach images to it. There are two methods to have RaSCSI automatically present disks on the SCSI bus when the service starts up.
+
+=== Web Interface method ===
+The first approach requires the RaSCSI [[Web Interface]] to be installed. Launch the Web Interface and attach the devices that you want as your default configuration. Then click the 'Save' button under the ''Current RaSCSI Configuration'' heading. This will save a configuration file called '''default.json''' into the RaSCSI config directory (~/.config/rascsi). The next time the Web Interface starts up, it will read this configuration file and attach the devices.
+
+=== RaSCSI Service method ===
+The second approach involves modifying the RaSCSI service configuration, and is recommended only for advanced users, or those who prefer to not run the Web Interface.
 
 The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
 
@@ -299,7 +305,7 @@ pi@raspberrypi:~ $ rasctl -l
 
 = I have the hardware and software, what next? =
 
-If you've made it this far, you're awesome!!  The next part is how to make mounting/unmounting images easier. A web interface for RaSCSI has been developed to help in this area. Proceed to the [https://github.com/akuker/RASCSI/wiki/Web-Interface Web Interface] page. There we will learn about setting up the RaSCSI management web page, and how to use it.
+If you've made it this far, you're awesome!!  The next part is how to make mounting/unmounting images easier. A web interface for RaSCSI has been developed to help in this area. Proceed to the [[Web Interface]] page. There we will learn about setting up the RaSCSI management web page, and how to use it.
 
 = Mounting images on your Raspberry Pi locally (advanced) =
 
