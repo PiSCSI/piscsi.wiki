@@ -74,13 +74,10 @@ Below follows the manual steps to install it.
   70: -- -- -- -- -- -- -- -- 
 * Install python libraries
   sudo pip3 install adafruit-circuitpython-ssd1306
-* Clone the RaSCSI git repository (if you haven't already)
-  git clone https://github.com/akuker/RASCSI.git 
-* Copy the python script to /usr/local/bin and make it executable
-  sudo cp ~/RASCSI/src/oled_monitor/rascsi_oled_monitor.py /usr/local/bin/
-  sudo chmod +x /usr/local/bin/rascsi_oled_monitor.py
+* Clone the RaSCSI git repository and install RaSCSI (if you haven't already, follow the [[setup instructions]])
 * Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
-  rascsi_oled_monitor.py
+  cd ~/RASCSI/oled_monitor
+  ./start.sh
 
 === Create a systemd service to automatically run ===
 
