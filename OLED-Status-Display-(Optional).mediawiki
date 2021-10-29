@@ -48,10 +48,13 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 ''If you're really brave, you could solder the OLED board directly to the RaSCSI board.''
 
 == Software Install ==
-* Install pip3
-  sudo apt-get install python3-pip
-* Install i2ctools
-  sudo apt install -y i2c-tools
+
+You can use the ''easyinstall.sh'' script to automatically install the OLED Display software.
+
+Below follows the manual steps to install it.
+
+* Install required packages
+  sudo apt install python3-pip python3-pil python3-venv libjpeg-dev libpng-dev libopenjp2-7-dev i2c-tools -y
 * Enable i2c
   sudo raspi-config
   Select 3 “Interfacing Options”
@@ -59,7 +62,7 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
   reboot
 * Verify your screen is connected
   i2cdetect -y 1
-  you should see your module at address 0x3c fi not check your cabling:
+  you should see your module at address 0x3c; if not check your cabling:
        0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
   00:          -- -- -- -- -- -- -- -- -- -- -- -- --
   10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
@@ -71,7 +74,6 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
   70: -- -- -- -- -- -- -- -- 
 * Install python libraries
   sudo pip3 install adafruit-circuitpython-ssd1306
-  sudo apt-get install python3-pil
 * Clone the RaSCSI git repository (if you haven't already)
   git clone https://github.com/akuker/RASCSI.git 
 * Copy the python script to /usr/local/bin and make it executable
