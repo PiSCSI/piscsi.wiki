@@ -177,6 +177,12 @@ On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP 
 
 On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
 
+== Basilisk II ==
+
+The AFP share can be accessed also from within a network-enabled Mac emulator such as Basilisk II.
+
+In Basilisk II, make sure you configure the emulator with the ''slirp'' network interface, and install the AppleShare Client / Open Transport software on the emulated system as instructed above. In the TCP/IP control panel, configure DHCP and make sure you can ping the host Pi with OTTool or similar utility. At this point, you should be able to reach the shared drive through TCP, if not DDP.
+
 = Set up CUPS =
 TODO
 (This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
