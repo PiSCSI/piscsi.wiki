@@ -209,6 +209,7 @@ XReyRobert was the first one to check in the RaSCSI source code into GitHub. It 
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
 * [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
 * [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
+* [https://www.rascsi.de RaSCSI Control App for Android]
 
 == Hardware ==
 
