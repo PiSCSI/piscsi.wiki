@@ -347,7 +347,7 @@ S3000XL/S3200XL/CD3000XL|2.0|DB25|-|Working
 S2000|2.0|DB25|-|Working
 S5000/S6000|ver|HD50|-|Not tested
 Z4/Z8|1.45|HD50|-|Working
-Caveats: Akai S-series CD-ROM images must have the extension .hda and be mounted as HDD images. HDD images must be formatted with 1k sector size which is currently not supported by the web UI.
+Caveats: Akai S-series CD-ROM images must have the extension .hda and be mounted as HDD images. HDD images must be formatted with 1k sector size which is currently not supported by RaSCSI.
 
 
 ### Akai MPC
