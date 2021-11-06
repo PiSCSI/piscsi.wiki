@@ -31,6 +31,8 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 
 [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of RaSCSI assembly]
 
+[https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using RaSCSI on VAXstation / Alphaserver]
+
 = Project Comparison =
 {|class="wikitable"
 !scope="col"| 
