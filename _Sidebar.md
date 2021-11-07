@@ -17,7 +17,7 @@
   * [Hardware Samplers](./raSCSI-for-Hardware-Samplers)
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
-  * [Vintage Web Proxy](./Vintage Web Proxy)
+  * [Vintage Web Proxy](./Vintage-Web-Proxy)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)
