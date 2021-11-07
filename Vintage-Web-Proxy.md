@@ -1,6 +1,6 @@
 # Introduction
 
-If you're reading this, you may just have gotten your vintage computer online, through RaSCSI's DaynaPORT adapter emulation, other any other means. And now you're asking yourself, what's next? While a vintage computer is excellent for [telneting into a BBS](https://www.pcmag.com/news/7-modern-bbses-worth-calling-today) such as Level 29, or browsing websites made for vintage computers such as http://www.theoldnet.com or http://68k.news.
+If you're reading this, you may just have gotten your vintage computer online, through RaSCSI's [DaynaPORT adapter emulation](https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link), other any other means. And now you're asking yourself, what's next? While a vintage computer is excellent for [telneting into a BBS](https://www.pcmag.com/news/7-modern-bbses-worth-calling-today) such as Level 29, or browsing websites made for vintage computers such as http://www.theoldnet.com or http://68k.news.
 
 However, the broader modern Web is an unforgiving place for a vintage computer and its equally vintage browsers. The sheet amount of data that they send to the user agent, javascript libraries thousands of lines long, massive images in exotic formats, multimedia, etc... It may take minutes to load a page, and minutes more to parse and reflow the DOM over and over, and you're lucky if it doesn't crash when running out of memory.
 
