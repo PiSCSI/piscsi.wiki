@@ -1,19 +1,47 @@
 = What is RaSCSI =
 {|
 |RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
-
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
 
 == Where can I get one?? ==
-- akuker has the kits, pre-assembled versions and daisy chain boards available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie]. These ship to most countries from the US. If one of the shipping options is missing, feel free to reqest it.
+{|
+|[[images/320px-Flag_of_the_United_States.svg.png]]
+|<dl>
+<dt>[https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]] akuker's Tindie Store] </dt>
+<dd>- All RaSCSI configurations, daisy chain daughter board plus others</dd>
+<dt>[https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
+<dd>- Configured and ready to go, out of the box</dd>
+<dt>[https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
+</dl>
+|-
+|[[images/320px-Flag_of_Europe.svg.png]]
+|<dl>
+<dt>[https://samplerspa.de/ SamplerSpa.de] </dt>
+<dd>- Pre-assembled versions available for sale in Germany.</dd>
+<dd>- Great assortment of vintage storage accessories</dd>
+</dl>
+|-
+|[[images/320px-Flag_of_the_United_Kingdom.svg.png]]
+|<ul>
+<li><a href="https://www.intriguingindustries.co.uk/product/rascsi-assembled-standard-configuration-coming-soon/">Intriguing Industries</a></li>
+<li>[http://amigakit.amiga.store/rascsi-adapter-board-p-91280.html?aksid=bjnke5i310a60fqi2mq80ttda4&currency=GBP&aksid=bjnke5i310a60fqi2mq80ttda4 AmigaKit]</li>
+<ul>
+|-
+|[[images/320px-Flag_of_Japan.svg.png]]
+| <dl><dt>[https://gimons.booth.pm/ Gimmons Developer Works]</dt>
+<dd> - Original creator of the RaSCSI</dd></dl>
+|-
+|[images/do_it_yourself.png]
+| <dl>
+<dt>You are welcome to build your own!</dt>
+<dd>- The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
+<dd>- [https://www.jlcpcb.com JLCPCB] is commonly used, since they are able to pre-install the tiny resistors in the factory for a low fee.</dd>
+</dl>
+|}
 
-<a href="https://www.tindie.com/stores/landogriffin/?ref=offsite_badges&utm_source=sellers_akuker&utm_medium=badges&utm_campaign=badge_medium"> [[https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-mediums.png]]</a>
-
-- [https://samplerspa.de/ SamplerSpa.de] has the pre-assembled versions available for sale in Germany. He also has a great assortment of vintage storage accessories: https://samplerspa.de/
-
-- You are welcome to build your own! The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer. I typically use [https://www.jlcpcb.com JLCPCB], since they are able to pre-install the tiny resistors in the factory for a low fee.
+- 
 
 == Want to chat? ==
 <a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
