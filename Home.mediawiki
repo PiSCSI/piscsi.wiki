@@ -113,6 +113,13 @@ RaSCSI has been demonstrated on dozens of retro computing platforms and digital 
 |❌
 |❌
 |-
+|[https://play.google.com/store/apps/details?id=de.rascsi Android App]
+|✅
+|❌
+|❌
+|❌
+|❌
+|-
 |HD device
 |✅
 |✅
