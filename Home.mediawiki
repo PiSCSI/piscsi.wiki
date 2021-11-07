@@ -52,9 +52,9 @@ __TOC__
 = Introduction and history =
 RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site and documentation is in Japanese, the essence of that information has been captured and translated on the [[X68000]] wiki page.
 
-The purpose of this repository is to take the awesome work by GIMONS and adapt it for use with vintage Macintosh computers from the 1980's and 1990's. This project was forked from version 1.47 of GIMONS' RaSCSI project. As GIMONS releases update, feel free to pull them into this fork.  Be aware that as this project was translated to English, there are A LOT of differences if you try to compare the two projects.
+The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original RaSCSI project.
 
-RaSCSI could potentially work with other retro PCs that support SCSI, but as of September 2021, testing is primarily performed against Macs and Atari STs. Additional testing is appreciated, along with updating the system comparability table with your findings.
+RaSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/akuker/RASCSI/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30]
 
@@ -98,6 +98,20 @@ RaSCSI could potentially work with other retro PCs that support SCSI, but as of 
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
 |General SCSI
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
+|-
+|Run-time configurable
+|✅
+|✅
+|❌
+|❌
+|❌
+|-
+|HTML control interface
+|✅
+|❌
+|❌
+|❌
+|❌
 |-
 |HD device
 |✅
@@ -169,9 +183,6 @@ Benchmark testing has been performed with the RaSCSI on a few different Raspberr
 == Connection Method ==
 The hardware component of RaSCSI interfaces with GPIO pins on the Raspberry Pi to read/control the SCSI signals. As the Raspberry Pi GPIO pins operate at 3.3v and SCSI signalling is 5v, the RaSCSI interface uses bus transceivers allowing the Raspberry Pi to safely communicate on the SCSI bus. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As of Sept 2020, the suggested transceiver is the SN74LS641-1 from Texas Instruments. As development is still underway, a [[Transceiver-Comparison|comparison of different transceivers]] has been compiled.
 
-Through the amazing efforts of akuker, the RaSCSI boards can be purchased fully assembled or as a DIY kit. Information and pricing can be found on the 
-[https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ RaSCSI Tindie] page.
-
 {|
 |[[images/rascsi.png | width = 275px]]
 |[[images/Block_diagram.png]]
@@ -205,10 +216,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 = Additional Information =
 
 == What is 68kmla? ==
-[https://68kmla.org/forums/ 68kmla] is the “68k Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ part of a forum thread]. Stop by the forum and say Hi! (Seriously! We'd love to hear from you - what your rig is, etc.)
-
-== Who is XReyRobert? ==
-XReyRobert was the first one to check in the RaSCSI source code into GitHub. It appears that he isn't actively working on RaSCSI. Even though this repo shows as a fork from XReyRobert, this one is based on a newer version of RaSCSI and has a TON of updates.
+[https://68kmla.org/forums/ 68kmla] is the “68k Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ part of a forum thread]. This RaSCSI project has grown far beyond the original 68k MLA community though.
 
 ----
 
