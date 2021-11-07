@@ -33,7 +33,7 @@ On really old systems, such as 68000 Macs, it is recommended to turn off image l
 
 It is a recommended solution for late-90s or early 2000s systems such as mid to late era Power Macs, or Windows 95/98 machines.
 
-The author has tested and recommends the 0.11.1-noffmpeg release for ARM. By using the noffmpeg version, you avoid pulling in 500+ MB of audio and video libraries for multimedia transcoding to your Pi.
+The author has tested and recommends the _0.11.1-noffmpeg_ release for ARM. By using the noffmpeg version, you avoid pulling in 500+ MB of audio and video libraries for multimedia transcoding to your Pi. See related [related discussion thread on vogons.org](https://www.vogons.org/viewtopic.php?p=1015179#p1015179).
 
 Follow the [Linux installation](https://github.com/atauenis/webone/wiki/Linux-installation) instructions on that project's wiki to install and configure WebOne.
 
