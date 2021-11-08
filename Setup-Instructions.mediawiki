@@ -171,7 +171,8 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
 
 = (Optional) Compiling with Eclipse IDE (CDT) on x86/x86_64 =
 
-This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
+This setup does not create executable ARM binaries but is useful because Eclipse helps with browsing and refactoring the C++ sources. In addition, rasctl can be run on a different computer than the Pi and access rascsi remotely.
+With these C++ environment settings Eclipse CDT can compile and link, using the native compiler:
 
 ```
   CROSS_COMPILE= (empty)
@@ -179,7 +180,7 @@ This setup does not create executable ARM binaries but is useful because Eclipse
   EXTRA_FLAGS=-DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY
 ```
 
-Note that the EXTRA_FLAGS settings is currently only available in the develop branch. The EXTRA_FLAGS setting above in general resolves issues when compiling on other platforms than Raspberry Pi OS.
+The EXTRA_FLAGS setting above in general resolves issues when compiling on other platforms than Raspberry Pi OS 10, e.g. the current Raspberry Pi OS 11 or an X86/X64 PC.
 
 <!-- 
 = In development..... use the RaSCSI disk image =
