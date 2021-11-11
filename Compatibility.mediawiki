@@ -7,7 +7,7 @@ __TOC__
 = Raspberry Pi compatibility =
 RaSCSI has been tested with several Raspberry Pi models.
 
-{| class="wikitable sortable"
+{| class="wikitable"
 ! scope="col"| Raspberry Pi model
 ! scope="col"| Tested and working?
 |-
@@ -74,6 +74,91 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |
 |-
+|Apple Macintosh Performa 630, MacOS 7.6
+|✅
+|❔
+|21.10.01
+|-
+|Apple Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
+|✅
+|n/a (booted from MacOS)
+|21.10.01
+|-
+|Apple Macintosh Plus
+|✅
+|❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
+|
+|-
+|Apple Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
+|✅
+|✅
+|
+|-
+|Apple Macintosh SE, SE FDHD, SE/30
+|✅
+|✅
+|
+|-
+|Apple Macintosh Classic / Classic II
+|✅
+|✅
+|
+|-
+|Apple Macintosh Color Classic / Color Classic II
+|✅
+|✅
+|
+|-
+|Apple Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840
+|✅
+|✅ (Quadra 840av on 1p5 board)
+|
+|-
+|Apple Macintosh Quadra 950
+|✅
+|✅ 
+|
+|-
+|Apple Macintosh LCI/II/III
+|✅
+|✅
+|
+|-
+|Apple Macintosh 7600 (With G3 Card)
+|✅
+|✅
+|
+|-
+|Apple Macintosh PowerBook 180
+|✅
+|✅
+|
+|-
+|Apple Macintosh PowerBook 540c
+|✅
+|✅
+|
+|-
+|Apple Macintosh PowerBook 3400c
+|✅
+|✅
+|
+|-
+|Apple Macintosh PowerBook G3 (Wallstreet II)
+|✅
+|✅
+|
+|-
+|Apple PowerMac G4 Sawtooth w/ Grappler 930U PCI SCSI-3 Controller Card
+|✅
+|✅
+|21.10.01
+|-
+|Apple PowerMac G4 Quicksilver w/ Adaptec AHA-2930CU PCI SCSI Controller Card
+|✅
+|❔
+|
+|-
 |Atari Falcon SCSI, HDDRIVER 11
 |✅
 |✅
@@ -94,143 +179,27 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |n/a (booted from TOS)
 |21.10.01
 |-
-|E-mu ESI-32 Sampler
-|✅
-|❔
-|
-|-
-|Generic 486 w/ Adaptec 2940UW2 card.
-MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
+|Commodore Amiga A500+ with A590
 |✅
 |✅
 |
 |-
-|Macintosh Performa 630, MacOS 7.6
-|✅
-|❔
-|21.10.01
-|-
-|Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
-|✅
-|n/a (booted from MacOS)
-|21.10.01
-|-
-|Macintosh Plus
-|✅
-|❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
-|
-|-
-|Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
+|Commodore Amiga A500+ with A570 and scsi adapter
 |✅
 |✅
 |
 |-
-|Macintosh SE, SE FDHD, SE/30
-|✅
-|✅
-|
-|-
-|Macintosh Classic / Classic II
-|✅
-|✅
-|
-|-
-|Macintosh Color Classic / Color Classic II
-|✅
-|✅
-|
-|-
-|Macintosh Quadra/Centris 605 / 610 / 630 / 650 / 660 / 700 / 800 / 840
-|✅
-|✅ (Quadra 840av on 1p5 board)
-|
-|-
-|Macintosh Quadra 950
-|✅
-|✅ 
-|
-|-
-|Macintosh LCI/II/III
-|✅
-|✅
-|
-|-
-|Macintosh 7600 (With G3 Card)
-|✅
-|✅
-|
-|-
-|Macintosh PowerBook 180
-|✅
-|✅
-|
-|-
-|Macintosh PowerBook 540c
-|✅
-|✅
-|
-|-
-|Macintosh PowerBook 3400c
-|✅
-|✅
-|
-|-
-|Macintosh PowerBook G3 (Wallstreet II)
-|✅
-|✅
-|
-|-
-|PC-DOS 7.0 with Adaptec/Shuttle EPST LPT2SCSI Adapter (EPST.SYS)
-|✅
-|❔
-|
-|-
-|PowerMac G4 Graphite w/ Grappler 930U PCI SCSI-3 Controller Card
-|✅
-|✅
-|21.10.01
-|-
-|PowerMac G4 Quicksilver w/ Adaptec AHA-2930CU PCI SCSI Controller Card
-|✅
-|❔
-|
-|-
-|Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
-|✅
-|❔
-|
-|-
-|Gentoo Linux with 5.4.141 kernel (Adaptec 2940AU)
-|✅
-|❔
-|21.10.01
-|-
-|AMIGA A500+ with A590
-|✅
-|✅
-|
-|-
-|AMIGA A500+ with A570 and scsi adapter
-|✅
-|✅
-|
-|-
-|AMIGA A600 with squirrel scsi adapter
+|Commodore Amiga A600 with squirrel scsi adapter
 |✅
 |Not capable
 |
 |-
-|AMIGA A1200 with squirrel scsi adapter
+|Commodore Amiga A1200 with squirrel scsi adapter
 |✅
 |Not capable
 |
 |-
-|Sun SPARCStation 5/10
-|✅
-|✅
-|
-|-
-|Sun Ultra 1
+|Commodore Amiga 2000 with GVP HC+8 II
 |✅
 |✅
 |
@@ -245,7 +214,28 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |21.10.01
 |-
-|AMIGA 2000 with GVP HC+8 II
+|E-mu ESI-32 Sampler
+|✅
+|❔
+|
+|-
+|Linux, Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
+|✅
+|❔
+|
+|-
+|Linux, Gentoo with 5.4.141 kernel (Adaptec 2940AU)
+|✅
+|❔
+|21.10.01
+|-
+|PC-DOS 7.0 with Adaptec/Shuttle EPST LPT2SCSI Adapter (EPST.SYS)
+|✅
+|❔
+|
+|-
+|PC, 486 w/ Adaptec 2940UW2 card.
+MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |✅
 |✅
 |
@@ -253,6 +243,16 @@ MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0
 |Roland W30 (Sampling Workstation)
 |✅
 |✅ (remove boot floppy, must be ID6)
+|
+|-
+|Sun SPARCStation 5/10
+|✅
+|✅
+|
+|-
+|Sun Ultra 1
+|✅
+|✅
 |
 |-
 |Tested something else?
