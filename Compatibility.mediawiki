@@ -124,11 +124,6 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |
 |-
-|Apple Macintosh 7600 (With G3 Card)
-|✅
-|✅
-|
-|-
 |Apple Macintosh PowerBook 180
 |✅
 |✅
@@ -145,6 +140,16 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |
 |-
 |Apple Macintosh PowerBook G3 (Wallstreet II)
+|✅
+|✅
+|
+|-
+|Apple Power Macintosh 7600 (With G3 Card)
+|✅
+|✅
+|
+|-
+|Apple Power Macintosh 8600
 |✅
 |✅
 |
