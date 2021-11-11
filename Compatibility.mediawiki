@@ -74,6 +74,11 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |
 |-
+|Apple IIgs w/ A2SCSI card
+|❌ - read/write operations work in ProDOS but not GSOS
+|❔
+|21.10.01
+|-
 |Apple Macintosh Plus
 |✅
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
