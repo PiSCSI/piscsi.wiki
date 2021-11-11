@@ -114,6 +114,11 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |
 |-
+|Apple Macintosh Performa 450/475/476
+|✅
+|✅
+|21.10.01
+|-
 |Apple Macintosh Performa 630, Mac OS 7.6
 |✅
 |❔
