@@ -7,7 +7,7 @@ __TOC__
 = Raspberry Pi compatibility =
 RaSCSI has been tested with several Raspberry Pi models.
 
-{| class="wikitable"
+{| class="wikitable sortable"
 ! scope="col"| Raspberry Pi model
 ! scope="col"| Tested and working?
 |-
