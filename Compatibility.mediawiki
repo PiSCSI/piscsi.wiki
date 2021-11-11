@@ -74,16 +74,6 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |
 |-
-|Apple Macintosh Performa 630, Mac OS 7.6
-|✅
-|❔
-|21.10.01
-|-
-|Apple Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
-|✅
-|n/a (booted from Mac OS)
-|21.10.01
-|-
 |Apple Macintosh Plus
 |✅
 |❌ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
@@ -123,6 +113,16 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |✅
 |
+|-
+|Apple Macintosh Performa 630, Mac OS 7.6
+|✅
+|❔
+|21.10.01
+|-
+|Apple Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
+|✅
+|n/a (booted from Mac OS)
+|21.10.01
 |-
 |Apple Macintosh PowerBook 180
 |✅
