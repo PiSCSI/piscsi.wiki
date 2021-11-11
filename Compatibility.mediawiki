@@ -152,7 +152,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Apple Power Macintosh 8600
 |✅
 |✅
-|
+|21.10.01
 |-
 |Apple Power Macintosh G4 Sawtooth w/ Grappler 930U PCI SCSI-3 Controller Card
 |✅
