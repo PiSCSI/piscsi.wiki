@@ -189,12 +189,12 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |
 |-
-|Commodore Amiga 600 with squirrel SCSI adapter
+|Commodore Amiga 600 with Squirrel SCSI adapter
 |✅
 |Not capable
 |
 |-
-|Commodore Amiga 1200 with squirrel SCSI adapter
+|Commodore Amiga 1200 with Squirrel SCSI adapter
 |✅
 |Not capable
 |
