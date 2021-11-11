@@ -74,14 +74,14 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |
 |-
-|Apple Macintosh Performa 630, MacOS 7.6
+|Apple Macintosh Performa 630, Mac OS 7.6
 |✅
 |❔
 |21.10.01
 |-
 |Apple Macintosh Performa 630, MagicMac 6.20, HDDRIVER 11
 |✅
-|n/a (booted from MacOS)
+|n/a (booted from Mac OS)
 |21.10.01
 |-
 |Apple Macintosh Plus
@@ -119,7 +119,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅ 
 |
 |-
-|Apple Macintosh LCI/II/III
+|Apple Macintosh LC/LC II/LC III
 |✅
 |✅
 |
@@ -149,12 +149,12 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |
 |-
-|Apple PowerMac G4 Sawtooth w/ Grappler 930U PCI SCSI-3 Controller Card
+|Apple Power Macintosh G4 Sawtooth w/ Grappler 930U PCI SCSI-3 Controller Card
 |✅
 |✅
 |21.10.01
 |-
-|Apple PowerMac G4 Quicksilver w/ Adaptec AHA-2930CU PCI SCSI Controller Card
+|Apple Power Macintosh G4 Quicksilver w/ Adaptec AHA-2930CU PCI SCSI Controller Card
 |✅
 |❔
 |
@@ -179,22 +179,22 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |n/a (booted from TOS)
 |21.10.01
 |-
-|Commodore Amiga A500+ with A590
+|Commodore Amiga 500+ with A590
 |✅
 |✅
 |
 |-
-|Commodore Amiga A500+ with A570 and scsi adapter
+|Commodore Amiga 500+ with A570 and SCSI adapter
 |✅
 |✅
 |
 |-
-|Commodore Amiga A600 with squirrel scsi adapter
+|Commodore Amiga 600 with squirrel SCSI adapter
 |✅
 |Not capable
 |
 |-
-|Commodore Amiga A1200 with squirrel scsi adapter
+|Commodore Amiga 1200 with squirrel SCSI adapter
 |✅
 |Not capable
 |
@@ -229,7 +229,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |21.10.01
 |-
-|PC-DOS 7.0 with Adaptec/Shuttle EPST LPT2SCSI Adapter (EPST.SYS)
+|PC, PC-DOS 7.0 with Adaptec/Shuttle EPST LPT2SCSI Adapter (EPST.SYS)
 |✅
 |❔
 |
