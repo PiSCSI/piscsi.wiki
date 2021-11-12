@@ -17,7 +17,7 @@ NOTE: This process is not required if you've ran `easyinstall.sh`
 
 '''1.''' To install dependencies for the web interface:
 ```
-sudo apt install genisoimage python3 python3-venv nginx unzip
+sudo apt install genisoimage python3 python3-venv nginx unzip protobuf-compiler
 ```
 
 '''2.''' Gives nginx the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
@@ -36,7 +36,15 @@ www-data ALL=NOPASSWD: /bin/systemctl stop rascsi.service
 www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
 ```
 
-'''4.''' Once done, save your changes and exit.
+Once done, save your changes and exit.
+
+'''4.''' Compile the Python protobuf library
+
+This expects that you have checked out the RaSCSI code to ~/RASCSI as the pi user.
+
+```
+protoc -I=/home/pi/RASCSI/src/raspberrypi --python_out=/home/pi/RASCSI/src/web rascsi_interface.proto
+```
 
 '''5.''' Create the new service
 
