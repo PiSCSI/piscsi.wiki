@@ -222,7 +222,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |Commodore Amiga 3000
 |✅
 |✅
-|
+|21.10.01
 |-
 |Digital VAXstation 3100
 |✅
