@@ -49,7 +49,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 ! scope="col"| Bootable from RaSCSI?
 ! scope="col"| Software version
 |-
-|Akai MPC2000xl Sampler
+|Akai MPC2000XL Sampler
 |✅
 |❔
 |
@@ -59,7 +59,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |❔
 |
 |-
-|Akai S3000xl Sampler
+|Akai S3000XL Sampler
 |✅
 |❔
 |
