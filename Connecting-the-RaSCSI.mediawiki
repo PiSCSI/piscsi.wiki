@@ -73,4 +73,4 @@ If your RaSCSI setup is starting up but behaving erratically, it may not be gett
 
 One way to determine that the Raspberry Pi isn't getting enough power, is to observe the syslog and look for <code>Under-voltage detected!</code> messages.
 
-It is recommended to use a known good power supply rated for at least 2.5 amps (and maybe even higher for overclocked or otherwise highly powered Raspberry Pis.)
+It is recommended to use a known good power supply rated for at least 5V / 2.5 amps -- maybe even higher for overclocked or more powerful future generations of Raspberry Pis.
