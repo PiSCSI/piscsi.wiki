@@ -1,8 +1,8 @@
 = Security Notice! =
 
-As of 2020-09-10, there is [https://github.com/akuker/RASCSI/issues/265 no user authentication for the RaSCSI web interface]! Do NOT use this on a public network.
+By default, there is no user authentication for the RaSCSI Web Interface! If you intend to use it on a public network, it is strongly recommended that you [[Web Interface#Enable Authentication|enable authentication]].
 
-Anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
+Without authentication, anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
 
 __TOC__
 
@@ -152,3 +152,24 @@ The functionality of the web interface has been tested with the following "vinta
 
 [[images/rascsi_ui_vintage_211001.png | height=600px]]
 
+= Enable Authentication =
+
+The current develop branch of RaSCSI has opt-in Web Interface user authentication. While the Web Interface still communicates over unencrypted http, this won't protect against sophisticated malicious users and network sniffing, it does protect against casual attacks and misuse.
+
+'''Note:''' The below process has been automated in the easyinstall.sh script. Launch the script and choose the ''enable authentication for the RaSCSI Web Interface'' option to enable authentication and grant access to the user who launched the script.
+
+The Web Interface will enable authentication if the <code>rascsi</code> group exists on the system.
+
+```
+$ sudo groupadd rascsi
+```
+
+Only users who are members of this group will be allowed to authenticate in the Web Interface. This is an example for the ''pi'' user:
+
+```
+$ sudo usermod -a -G rascsi pi
+```
+
+Now when you load the Web Interface, you should see a login form in the header of the page. The login session will be stored in a browser cookie and retained as long as the cookie is alive. Use the Log Out function in the header to terminate the session.
+
+When authentication is enabled, anonymous users will only be able to carry out certain basic actions such as viewing device info or accessing RaSCSI logs.
