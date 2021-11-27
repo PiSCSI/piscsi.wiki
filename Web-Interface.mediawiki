@@ -148,6 +148,7 @@ If your Mac has a network connection, and can communicate with your Raspberry Pi
 The functionality of the web interface has been tested with the following "vintage" web browsers. The formatting doesn't look as good as a modern browser, but its still fully usable!
 * Netscape 3.x
 * Netscape 4.8.x
+* MacWeb 2.0
 
 [[images/rascsi_ui_vintage_211001.png | height=600px]]
 
