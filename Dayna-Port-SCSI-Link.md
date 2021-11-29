@@ -111,10 +111,10 @@ On the Mac side, in the TCP/IP or MacTCP control panel choose Manual and input:
 * Network mask 255.255.255.0
 * Router 10.10.20.1
 * Name server can be any DNS server; [Google's Public DNS servers](https://developers.google.com/speed/public-dns) work well for this purpose 
-** It’s recommended to specify at least two DNS addresses
 
+**Note:** It’s recommended to specify at least two DNS addresses
 
-<span style="color:Grey">Note: AppleTalk won't work to communicate with other devices on the network with this configuration.</span>
+**Note:** AppleTalk/DDP won't work to communicate with other devices on the network with this configuration, but TCP will work fine.
 
 
 # Attach a DaynaPORT adapter to your RaSCSI configuration
