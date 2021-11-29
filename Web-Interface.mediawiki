@@ -154,7 +154,7 @@ The functionality of the web interface has been tested with the following "vinta
 
 = Enable Authentication =
 
-The current develop branch of RaSCSI has opt-in Web Interface user authentication. While the Web Interface still communicates over unencrypted http, this won't protect against sophisticated malicious users and network sniffing, it does protect against casual attacks and misuse.
+As of v21.11.01, RaSCSI has opt-in Web Interface user authentication. While the Web Interface still communicates over unencrypted http, this won't protect against sophisticated malicious users and network sniffing, it does protect against casual attacks and misuse.
 
 '''Note:''' The below process has been automated in the easyinstall.sh script. Launch the script and choose the ''enable authentication for the RaSCSI Web Interface'' option to enable authentication and grant access to the user who launched the script.
 
