@@ -8,11 +8,24 @@ I don't have a report of what it looks like with a 21MB disk in the drive becaus
 
 ## Usage with RaSCSI
 
-As of RaSCSI v21.11.01, an Iomega Floptical 1.44MB named drive profile comes standard with the package, and you can also use the -N option with rasctl to set up a simulated Floptical device with RaSCSI.
+As of RaSCSI v21.11.01, an Iomega Floptical 1.44MB named drive profile comes standard with the package which can be used on the fly from the Web Interface. You can also use the -N option with rasctl on the command line to set up a simulated Floptical device with RaSCSI.
+
+```
+$ rasctl -i 6 -c attach -N "IOMEGA:Io20S         *F:PP33" -f floppy_image.hdr
+```
 
 The Floptical driver seems to only recognize an image if it is 1474560 bytes long. An existing HFS formatted image can be adjusted to fit this size.
 
-Disk images can be read from and written to. Applications and be launched and used. Disks ejected by dragging them to the trash can, and new ones inserted via RaSCSI.
+```
+$ sudo truncate --size 1474560 floppy_image.hdr
+```
+
+For convenience, it is recommended to give the floppy image files the file ending 'hdr' in order for RaSCSI to auto-detect them as removable disk images.
+
+What works:
+* Disk images can be read from and written to. 
+* Applications and be launched and used off the image. 
+* Disks ejected by dragging them to the trash can, and new ones inserted via RaSCSI.
 
 Current known limitations:
 * The inability to format disk images. An error is thrown when attempting to initialize. As a workaround, use existing good HFS formatted images or a [blank 1.44MB image](files/Blank_Floppy_HFS_1_44MB.hdr).
