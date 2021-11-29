@@ -135,7 +135,7 @@ RaSCSI has been demonstrated on dozens of retro computing platforms and digital 
 |✅
 |-
 |Floppy device
-|❌
+|✅
 |❌
 |❌
 |✅
