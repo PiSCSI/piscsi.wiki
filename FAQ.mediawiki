@@ -1,6 +1,6 @@
 Frequently Asked Questions about RaSCSI.
 
-= My RaSCSI is running very hot–is this normal? =
+= My RaSCSI is running very hot – is this normal? =
 
 The four SN74LS641-1 transceiver ICs that drive the SCSI bus on the RaSCSI are known to run hot. These chips are [rated for 70°C](https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/page-25#post-426873) so as long as they are kept below this temperature they should be fine. Some users have [attached heatsinks](https://github.com/akuker/RASCSI/issues/484#issuecomment-980522338) to their RaSCSIs as a precaution, but this is not mandatory.
 
