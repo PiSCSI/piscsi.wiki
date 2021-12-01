@@ -403,7 +403,7 @@ SP/SP Plus/SXII|ver|-|-|Not tested
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 S-550|ver|-|-|Not tested
-W-30|ver|DB25|80M|Working
+W-30|ver|DB25|80M|Working (remove boot floppy; must be ID6) 
 S-750/S-770|ver|-|-|Not tested
 S-760|ver|-|-|Working
 SP-700|ver|-|-|Not tested
