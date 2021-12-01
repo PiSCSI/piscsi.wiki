@@ -43,31 +43,13 @@ Note: It has only been tested on 32-bit operating systems.
 = System compatibility =
 This table contains the various systems RaSCSI has been tested with, and the test results. It also includes if the system was bootable from the RaSCSI presented SCSI disk.
 
+See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
+
 {| class="wikitable"
 ! scope="col"| System
 ! scope="col"| Tested and working?
 ! scope="col"| Bootable from RaSCSI?
 ! scope="col"| Software version
-|-
-|Akai MPC2000XL Sampler
-|✅
-|❔
-|
-|-
-|Akai S2000 Sampler
-|✅
-|❔
-|
-|-
-|Akai S3000XL Sampler
-|✅
-|❔
-|
-|-
-|Akai S1100 Sampler
-|✅
-|❔
-|
 |-
 |Apple IIe w/ SCSI Sandwich II card
 |✅
@@ -234,11 +216,6 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |21.10.01
 |-
-|E-mu ESI-32 Sampler
-|✅
-|❔
-|
-|-
 |Linux, Ubuntu 20 (Intel i3 w/ Tekram DC-390F SCSI card)
 |✅
 |❔
@@ -257,11 +234,6 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |PC, 486, MS-DOS 2/3/5/6/6.22, Windows 95, Windows NT 3.5/4.0, OS/2 4.0 with Adaptec 2940UW2 card
 |✅
 |✅
-|
-|-
-|Roland W30 (Sampling Workstation)
-|✅
-|✅ (remove boot floppy, must be ID6)
 |
 |-
 |Sun SPARCStation 5/10
