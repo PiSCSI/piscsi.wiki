@@ -27,9 +27,9 @@ If you want to learn more about the best mass storage solution for vintage sampl
 <p>
 <table><tr><td>
 <p>
-The project lead sells them on Tindie.  Ignore the part about being a Macintosh version, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
+The project lead sells them on Tindie.  Ignore the signs about it being a product for Macintosh, he was a little confused when he created that page and didn't realize how awesome this product would be for all of us sampler users.  This is the version to get:
 
-RaSCSI [Tindie Store](https://www.tindie.com/products/landogriffin/RaSCSI-macintosh-version/)
+RaSCSI [Tindie Store](https://www.tindie.com/products/landogriffin/rascsi-english-version-assembled/)
 </p>
 </td></tr></table>
 
