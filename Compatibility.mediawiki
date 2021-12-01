@@ -38,7 +38,7 @@ Any Raspberry Pi with a 40-pin connector should work fine. For the best performa
 
 The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but testing is performed against [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian).
 
-Note: RaSCSI is primarily used on 32-bit operating systems, but it has been proven to work with 64-bit too.
+'''Note:''' RaSCSI is primarily used on 32-bit operating systems, but it has been proven to work with 64-bit too.
 
 = System compatibility =
 This table contains the various systems RaSCSI has been tested with, and the test results. It also includes if the system was bootable from the RaSCSI presented SCSI disk.
@@ -261,6 +261,8 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 = Testing methods? =
 
 If you're looking to add a new system to the System compatibility list, please perform the following tests. The following items are considered the bare minimum of functionality, and should work on other systems with your same configuration.
+
+'''Note:''' If you are testing RaSCSI on a digital sampler, please update the [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]] section instead.
 
 == Tested and Working ==
 To be considered '''Tested and working''', please test and confirm the following functions work, and are working consistently.
