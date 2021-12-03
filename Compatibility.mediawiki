@@ -216,7 +216,7 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |✅
 |21.10.01
 |-
-|HP 712/100 (NeXTStep 3.3 and HP-UX 10.20)
+|HP 712/100 (NeXTStep 3.3 , HP-UX 10.20 and Debian GNU/Linux 3.0r6)
 |✅
 |✅
 |21.10.01
