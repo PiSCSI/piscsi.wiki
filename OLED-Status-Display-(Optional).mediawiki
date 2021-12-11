@@ -78,8 +78,10 @@ Below follows the manual steps to install it. This example uses the system Pytho
 * Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
   cd ~/RASCSI/oled_monitor
   python3 rascsi_oled_monitor.py
-* Or, so start with the display rotated 180 degrees:
-  python3 rascsi_oled_monitor.py 180
+* Or, so start with the display rotated 0 degrees and 64px vertical resolution:
+  python3 rascsi_oled_monitor.py 0 64
+
+'''Note:''' The script takes exactly two positional parameters: Rotation and vertical resolution. Rotation can be one of 0 or 180 degrees. Vertical resolution can be one of 32 or 64 pixels. You have to pass both to take effect. Without parameters, the script will default to 180 degrees rotation and 32px vertical resolution.
 
 === Create a systemd service to automatically run ===
 
