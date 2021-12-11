@@ -51,6 +51,11 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 ! scope="col"| Bootable from RaSCSI?
 ! scope="col"| Software version
 |-
+|Acorn StrongARM RISC PC w/ Eesox Fast SCSI II (RISC OS 3.70/4.29)
+|✅
+|✅
+|21.11.01 
+|-
 |Apple IIe w/ SCSI Sandwich II card
 |✅
 |❔
