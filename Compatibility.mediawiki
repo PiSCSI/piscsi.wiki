@@ -51,7 +51,12 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 ! scope="col"| Bootable from RaSCSI?
 ! scope="col"| Software version
 |-
-|Acorn StrongARM RISC PC w/ Eesox Fast SCSI II (RISC OS 3.70/4.39)
+|Acorn RISC PC w/ Eesox Fast SCSI II (RISC OS 3.70/4.39)
+|✅
+|✅
+|21.11.01 
+|-
+|Acorn RISC PC w/ PowerTec SCSI-3 (FW:Feb 97) (RISC OS 3.70/4.39)
 |✅
 |✅
 |21.11.01 
