@@ -17,6 +17,7 @@
 <dt>[https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
 <dd>- Kits and Fully Assembled versions</dd>
+<dd>- Wide Range of 8bit Computer Accessories and Parts</dd>
 </dl>
 |-
 |[[images/320px-Flag_of_Europe.svg.png]]
