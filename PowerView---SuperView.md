@@ -44,6 +44,7 @@ Output from [TattleTech 2.17](https://macintoshgarden.org/apps/tattletech):
 ***
 References:
 
+## Graphics chip
 - https://twitter.com/Foone/status/1273041667961040897
 - https://en.wikipedia.org/wiki/TMS34010
 - Masters Thesis: https://ttu-ir.tdl.org/bitstream/handle/2346/13183/31295005958391.pdf;sequence=1
@@ -53,3 +54,6 @@ References:
 - TMS34010 Users Guide: https://fabiensanglard.net/nbajamte/t34010_user_guide.pdf
 - TMS34010 Data Sheet: http://www.farnell.com/datasheets/84292.pdf
 - 68kmla discussion: https://68kmla.org/forums/topic/52647-so-what-is-a-scuzzygraph-exactly/
+
+## Other implementations
+ - https://github.com/jcs/RASCSI/commit/6da9e9f3ffcd38eb89413cd445f7407739c54bca
