@@ -195,7 +195,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 | Step | Screenshot |
 | --- | --- |
 | When you run the DaynaPort installer, it should auto-detect the SCSI/Link device. If not, your installation may not work correctly. | <a href="images/daynaport_installer_2.jpg"><img src="images/daynaport_installer_2.jpg" alt="DaynaPort Installer 2" width="600"></a> |
-| It is recommended to pick the _Custom Install_ or _Customize_ option, and then choose to install _DaynaPORT SCSI/Link_ only from the list. This avoids a situation where the Installer tries to overwrite newer versions of f.e. AppleTalk and fails with an error. | <a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer Custom" width="600"></a> |
+| It is recommended to pick the _Custom Install_ or _Customize_ option, and then choose to install _DaynaPORT SCSI/Link_ only from the list. This avoids a situation where the Installer tries to overwrite newer versions of f.e. AppleTalk and fails with an error. | <a href="images/daynaport_installer_custom.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer Custom" width="600"></a> |
 | You may get a warning about a later version of a file with a corrupted name. You can ignore this. | <a href="images/daynaport_installer_3.jpg"><img src="images/daynaport_installer_3.jpg" alt="DaynaPort Installer 3" width="600"></a> |
 | Once the install is complete, reboot the Macintosh. | <a href="images/daynaport_installer_4.jpg"><img src="images/daynaport_installer_4.jpg" alt="DaynaPort Installer 4" width="600"></a> |
 
