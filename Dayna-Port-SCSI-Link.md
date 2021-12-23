@@ -196,7 +196,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 
 When you run the DaynaPort installer, it should auto-detect the SCSI/Link device. If not, your installation may not work correctly.
 
-<a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer 1" width="200"></a>
+<a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer Custom" width="200"></a>
 
 It is recommended to choose Custom Install, and pick DaynaPORT SCSI/Link only from the list. This avoids a situation where the Installer tries to overwrite newer versions of f.e. AppleTalk and fails with an error.
 
