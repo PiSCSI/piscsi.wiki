@@ -192,23 +192,12 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
   - Mirrors: [Github](drivers/daynaport-installer-753.hqx), [VintageApple.org](https://vintageapple.org/macdrivers/network.shtml)
   - Alternative [DaynaPort 7.7.1 Drivers](http://www.bitsavers.org/pdf/apple/scsi/dayna/daynaPORT/DaynaPORT_7.7.1.iso)
 
-<a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_1.jpg" alt="DaynaPort Installer 1" width="200"></a>
-
-When you run the DaynaPort installer, it should auto-detect the SCSI/Link device. If not, your installation may not work correctly.
-
-<a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer Custom" width="200"></a>
-
-It is recommended to choose Custom Install, and pick DaynaPORT SCSI/Link only from the list. This avoids a situation where the Installer tries to overwrite newer versions of f.e. AppleTalk and fails with an error.
-
-<a href="images/daynaport_installer_2.jpg"><img src="images/daynaport_installer_2.jpg" alt="DaynaPort Installer 2" width="200"></a>
-
-You may get a warning about a later version of a file with a corrupted name. You can ignore this. 
-
-<a href="images/daynaport_installer_3.jpg"><img src="images/daynaport_installer_3.jpg" alt="DaynaPort Installer 3" width="200"></a>
-
-Once the install is complete, reboot the Macintosh.
-
-<a href="images/daynaport_installer_4.jpg"><img src="images/daynaport_installer_4.jpg" alt="DaynaPort Installer 4" width="200"></a>
+| Step | Screenshot |
+| --- | --- |
+| When you run the DaynaPort installer, it should auto-detect the SCSI/Link device. If not, your installation may not work correctly. | <a href="images/daynaport_installer_1.jpg"><img src="images/daynaport_installer_custom.jpg" alt="DaynaPort Installer Custom" width="200"></a> |
+| It is recommended to pick the _Custom Install_ or _Customize_ option, and then choose to install _DaynaPORT SCSI/Link_ only from the list. This avoids a situation where the Installer tries to overwrite newer versions of f.e. AppleTalk and fails with an error. | <a href="images/daynaport_installer_2.jpg"><img src="images/daynaport_installer_2.jpg" alt="DaynaPort Installer 2" width="200"></a> |
+| You may get a warning about a later version of a file with a corrupted name. You can ignore this. | <a href="images/daynaport_installer_3.jpg"><img src="images/daynaport_installer_3.jpg" alt="DaynaPort Installer 3" width="200"></a> |
+| Once the install is complete, reboot the Macintosh. | <a href="images/daynaport_installer_4.jpg"><img src="images/daynaport_installer_4.jpg" alt="DaynaPort Installer 4" width="200"></a> |
 
 **TODO: Create .HDA image with all of the needed drivers and upload to [Macintosh Garden](https://macintoshgarden.org/apps/rascsi-68kmla-edition)**
 
