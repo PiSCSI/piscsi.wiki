@@ -422,6 +422,7 @@ Model|Version|Connector|Max HD Size|Status
 A3000|ver|-|-|Working
 A4000/A5000|ver|-|-|Not tested
 EX5|ver|-|-|Not tested
+RS7000|v1.22|HD50|-|Working
 
 
 # Performance Tests
