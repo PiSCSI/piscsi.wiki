@@ -78,7 +78,8 @@ Data in: `01 09 08`
 
 
 ## **UNKNOWN** (C9)
-Command:  C9 00 00 31 00 00 03 00
+Command:  C9 00 00 31 00 00 03 LL
+* LL = Length in 16-bit **words**
 
 Function: ***Unknown at this time***
 
@@ -227,7 +228,8 @@ Dataout: (Note that 640x480/8 = 38400 = 0x9600)
 
 
 
-Lots of udpates....
+Lots of udpates.... (Maybe screensaver?)
+
 Command: `CA011AE6 00020003 009C00`
 Dataout: `FE7FFF3F FF3F`
 
@@ -262,20 +264,34 @@ Command: `CA0115E6 00020002 009C00`
 Dataout: `FE7FFE7F`
 
 
-
-
-
-
-
-
-
 ### Work
 Guess:   `CA <ADDRESS>.  <Length?>
+
 Command: `CA 00 00 00 00 50 01 E0` - Size: 96C0
+
 Command: `CA 00 00 00 00 50 01 E0` - Size: 96B4
+
 Command: `CA 00 00 00 00 02 00 10 00 9C 00` - Size: 0020
+
 Command: `CA 00 D3 94 00 0E 00 64 00 84 00` - Size: 57A0
+
 Command: `CA 00 00 00 00 50 01 E0 00 00 00` - Size: 96D7 
+
+
+
+
+
+
+Command: `CA011EA8 00010003 009E00` - Size 3
+Command: `CA011D68 00010003 009E00` - Size 3
+Command: `CA011A46 00020002 009C00` - Size 4
+Command: `CA011C28 00010003 009E00` - Size 4
+Command: `CA011906 00020003 009C00` - Size 6
+Command: `CA0117C6 00020003 009C00` - Size 6
+Command: `CA011AE6 00020003 009C00` - Size 6
+Command: `CA011AE6 00020003 009C00` - Size 6
+
+Command: `CA011686 000200
 
 ## **UNKNOWN** (CB)
 Command:  CB 00 00 00 01 00
