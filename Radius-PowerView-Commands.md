@@ -58,17 +58,20 @@ Data in:
 ```
 
 `00: 03000101 46000000 52414449 55532020`
-Device Type: 3
-Version: 1
-Response Data format: 1
-T10 Vendor ID: "`RADIUS  `"
+
+ * Device Type: 3
+ * Version: 1
+ * Response Data format: 1
+ * T10 Vendor ID: "`RADIUS  `"
 
 `10: 506F7765 72566965 77202020 20202020`
-Product Id: "`PowerView       `"
+
+ * Product Id: "`PowerView       `"
  
 `20: 56312E30 00000000 10002000 01000000`
-Product Revision: "V1.0"
-Serial Number: `0000000010002000`
+
+ * Product Revision: "V1.0"
+ * Serial Number: `0000000010002000`
 
 `30: 00020000 00000300 00000004 00000000`
 
