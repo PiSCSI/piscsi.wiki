@@ -44,6 +44,9 @@ Output from [TattleTech 2.17](https://macintoshgarden.org/apps/tattletech):
 ***
 References:
 
+## General info
+- https://www.reddit.com/r/VintageApple/comments/qvnz8w/radius_powerview_the_weird_powerbook_scsi/
+
 ## Graphics chip
 - https://twitter.com/Foone/status/1273041667961040897
 - https://en.wikipedia.org/wiki/TMS34010
