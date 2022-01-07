@@ -288,7 +288,7 @@ If you see your printer here, the only thing left is to configure the printer on
 ## When given the option to pick PPD (printer description file) choose plain ''LaserWriter'' from the list.
 # Print!
 
-== Sharing an AppleTalk printer ==
+== Sharing an AppleTalk printer over a modern network ==
 TODO
 (This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
 
