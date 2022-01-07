@@ -212,6 +212,8 @@ Note that for this to work, your printer must be CUPS (Apple AirPrint) compatibl
 
 ```
 $ lpstat -p -d
+printer HP_Tango_333AB4_ is idle.  enabled since Fri 07 Jan 2022 06:47:09 PST
+system default destination: HP_Tango_333AB4_
 $ lpoptions -d HP_Tango_333AB4_
 $ echo "TESTING" | lp
 ```
