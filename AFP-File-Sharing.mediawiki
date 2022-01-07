@@ -234,7 +234,14 @@ Once you have installed CUPS packages and started the daemons, or enabled the sy
 
 ```
 $ sudo usermod -a -G lpadmin $USER
-$ cupsctl --share-printers --remote-admin --remote-any
+$ cupsctl --share-printers --remote-admin WebInterface=yes
+```
+
+You may want to tweak the settings in '''/etc/cups/cupsd.conf''' to suite your environment, and tastes. Two recommended tweaks are to enable log rotation, and to disable the indefinite storing of print jobs, to avoid continuous increase in disk space taken up.
+
+```
+MaxLogSize 1000
+PreserveJobHistory No
 ```
 
 Note: I also had to change the port for web interface in '''/etc/cups/cupsd.conf''' since the default port wasn't accessible remotely in my environment.
