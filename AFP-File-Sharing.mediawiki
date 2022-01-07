@@ -15,7 +15,7 @@ This section assumes that you have already installed RaSCSI and therefore have t
 The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
 
 ```
-sudo apt install libssl-dev libdb-dev libcups2-dev autotools-dev automake libtool
+$ sudo apt install libssl-dev libdb-dev libcups2-dev autotools-dev automake libtool
 ```
 
 Note that libcups is required only for CUPS support. If you don't need an AppleTalk printer server, you can omit ''libcups2-dev''.
