@@ -240,8 +240,8 @@ The output should look something like this:
 
 ```
                        rascsi3b:ProDOS16 Image                     65280.205:3
+               HP Tango 333AB4 :LaserWriter                        65280.205:130
                        rascsi3b:Apple //e Boot                     65280.205:3
-   HP Tango Driverless rascsi3b:LaserWriter                        65280.205:133
                        rascsi3b:AFPServer                          65280.205:131
                        rascsi3b:TimeLord                           65280.205:129
                        rascsi3b:Apple //gs                         65280.205:3
