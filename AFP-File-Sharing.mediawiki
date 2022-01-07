@@ -248,11 +248,12 @@ The output should look something like this:
 
 ```
 
-If you see your printer here, the only thing left is to configure the printer on your vintage Mac in the Chooser. This part may vary depending on AppleTalk version, printer drivers on your system, and model and make of printer. What worked for my HP Tango was:
+If you see your printer here, the only thing left is to configure the printer on your vintage Mac in the Chooser. This part may vary depending on AppleTalk version, printer drivers on your system, and model and make of printer. The author has tested their HP Tango printer with LaserWriter 7 on System 7.1.1, and LaserWriter 8 on Mac OS 8.6:
 
-# Pick the LaserWriter 8 driver in the Chooser. Your printer should appear in the list of PostScript printers.
-# Select the printer and click Setup.
-# When given the option to pick PPD (printer description file) choose plain ''LaserWriter'' from the list.
+# Pick the LaserWriter driver in the Chooser. Your printer should appear in the list of PostScript printers.
+# If using LaserWriter 7 or earlier, just selecting the printer should be enough.
+## If using LaserWriter 8, click Setup.
+## When given the option to pick PPD (printer description file) choose plain ''LaserWriter'' from the list.
 # Print!
 
 == Sharing an AppleTalk printer ==
