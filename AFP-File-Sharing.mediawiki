@@ -187,9 +187,75 @@ The AFP share can be accessed also from within a network-enabled Mac emulator su
 
 In Basilisk II, make sure you configure the emulator with the ''slirp'' network interface, and install the AppleShare Client / Open Transport software on the emulated system as instructed above. In the TCP/IP control panel, configure DHCP and make sure you can ping the host Pi with OTTool or similar utility. At this point, you should be able to reach the shared drive through TCP, if not DDP.
 
-= Set up CUPS =
+= Print Server =
+Netatalk provides an AppleTalk compatible printer server daemon called papd. It can leverage the CUPS backend to share both modern printers with vintage Macs, as well as vintage AppleTalk printers with modern computers.
+
+First of all, make sure Netatalk was configured with ```--enable-cups``` during the Install steps above. Secondly, install the CUPS backend on your system.
+
+```
+$ sudo apt install cups
+```
+
+This guide will not cover all scenarios for setting up CUPS, since CUPS's own documentation should serve this purpose. However, I will cover some key steps and caveats that are specific to the Netatalk setup.
+
+Once you have installed CUPS packages and started the daemons, or enabled the systemd services for CUPS (including the cups-browsed web interface, for convenience), you will want to add yourself to the CUPS admin group, and set a few options to make remote administration possible. Skip these steps if you want a more secure setup.
+
+```
+$ sudo usermod -a -G lpadmin $USER
+$ cupsctl --share-printers --remote-admin --remote-any
+```
+
+Note: I also had to change the port for web interface in '''/etc/cups/cupsd.conf''' since the default port wasn't accessible remotely in my environment.
+
+== Sharing a modern printer over AppleTalk ==
+Note that for this to work, your printer must be CUPS (Apple AirPrint) compatible. The vast majority of modern printers are. You can test this by after going through the steps above pipe some text to ``` lp ```. First, list the printers that CUPS can see, then configure the default printer (HP Tango in my case), finally pipe a stream to lp for printing.
+
+```
+$ lpstat -p -d
+$ lpoptions -d HP_Tango_333AB4_
+$ echo "TESTING" | lp
+```
+
+If this is successful, you're ready to share the printer with Netatalk's papd. Here it is helpful to have the web interface ready. What you want to do is to go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces. I had luck with the 'driverless' interfaces of my HP printer. Add the printer, name it, and make sure you check ''Share This Printer'' before continuing.
+
+The next step is to configure papd. Edit '''/etc/netatalk/papd.conf''' and add the following line to the bottom of the file:
+
+```
+cupsautoadd:op=root:
+```
+
+Save, exit, and restart papd.
+
+At this stage, you want to test that the CUPS printer is shared over AppleTalk. This can be done using this command:
+
+```
+nbplkup
+```
+
+The output should look something like this:
+
+```
+                       rascsi3b:ProDOS16 Image                     65280.205:3
+                       rascsi3b:Apple //e Boot                     65280.205:3
+   HP Tango Driverless rascsi3b:LaserWriter                        65280.205:133
+                       rascsi3b:AFPServer                          65280.205:131
+                       rascsi3b:TimeLord                           65280.205:129
+                       rascsi3b:Apple //gs                         65280.205:3
+
+```
+
+If you see your printer here, the only thing left is to configure the printer on your vintage Mac in the Chooser. This part may vary depending on AppleTalk version, printer drivers on your system, and model and make of printer. What worked for my HP Tango was:
+
+- Pick the LaserWriter 8 driver in the Chooser. Your printer should appear in the list of PostScript printers.
+- Select the printer and click Setup.
+- When given the option to pick PPD (printer description file) choose plain ''LaserWriter'' from the list.
+- Print!
+
+== Sharing an AppleTalk printer ==
 TODO
 (This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
+
+= Time Server =
 
 = References =
 * [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
