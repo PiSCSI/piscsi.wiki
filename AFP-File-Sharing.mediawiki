@@ -73,6 +73,7 @@ At the bottom of the file, comment out the '~' share (you don't want to share th
 
 Note that ''adouble:v1 volcharset:ASCII'' is needed for compatibility with System 6.x and 7.x
 
+<!--
 Then edit:
 
 ```
@@ -84,6 +85,7 @@ Find the line that says '#ATALKD_RUN=no' and change it to:
 ```
 ATALKD_RUN=yes
 ```
+-->
 
 Next file to edit:
 
@@ -94,10 +96,14 @@ sudo pico /etc/netatalk/afpd.conf
 Add this to the bottom of the file:
 
 ```
-"RaSCSI-Pi" -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -defaultvol /etc/netatalk/AppleVolumes.default -systemvol /etc/netatalk/AppleVolumes.system -nosavepassword -nouservol -guestname "nobody" -setuplog "default log_maxdebug /var/log/afpd.log"
+- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -defaultvol /etc/netatalk/AppleVolumes.default -systemvol /etc/netatalk/AppleVolumes.system -nosavepassword -nouservol -guestname "nobody" -unixcodepage "LOCAL" -maccodepage "MAC_ROMAN" -setuplog "default log_maxdebug /var/log/afpd.log" -noicon
 ```
 
-Note that the ''-nosavepassword'' is a security measure and you may omit this if you're on a private network.
+You may customize the ''-uamlist'' option to disable and enable various authentication methods. For instance, remove uams_guest.so if you want to disallow guest access.
+
+Note that the ''-nosavepassword'' is for additional security, and you may opt omit this if you're on a private network.
+
+If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info.
 
 (Optional - Netatalk will autodetect the network in most cases) Finally, edit this file:
 
