@@ -302,6 +302,8 @@ Note: The current iteration of Timelord for Netatalk reports only GMT datetime. 
 = Apple II Boot =
 TODO - Netatalk comes with the a2boot daemon for netbooting Apple //e and //gs computers.
 
+The [http://ivanx.com/a2server/ A2SERVER] project has comprehensive information on a2boot.
+
 = References =
 * [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
 * [http://www.applefool.com/se30/#afpnetwork Classic Mac Networking Guide] by Mk.558
