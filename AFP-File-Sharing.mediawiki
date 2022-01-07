@@ -208,7 +208,7 @@ $ cupsctl --share-printers --remote-admin --remote-any
 Note: I also had to change the port for web interface in '''/etc/cups/cupsd.conf''' since the default port wasn't accessible remotely in my environment.
 
 == Sharing a modern printer over AppleTalk ==
-Note that for this to work, your printer must be CUPS (Apple AirPrint) compatible. The vast majority of modern printers are. You can test this by after going through the steps above pipe some text to ``` lp ```. First, list the printers that CUPS can see, then configure the default printer (HP Tango in my case), finally pipe a stream to lp for printing.
+Note that for this to work, your printer must be CUPS (Apple AirPrint) compatible. At the time of writing, the majority of modern printers are compatible. You can test this by after going through the steps above pipe some text to ``` lp ```. First, list the printers that CUPS can see, then configure the default printer (HP Tango in my case), finally pipe a stream to lp for printing.
 
 ```
 $ lpstat -p -d
@@ -220,7 +220,7 @@ $ echo "TESTING" | lp
 request id is HP_Tango_333AB4_-3 (0 file(s))
 ```
 
-If this is successful, you're ready to share the printer with Netatalk's papd. Here it is helpful to have the web interface ready. What you want to do is to go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces. I had luck with the 'driverless' interfaces of my HP printer. Add the printer, name it, and make sure you check ''Share This Printer'' before continuing.
+If this is successful, you're ready to share the printer with Netatalk's papd. Here it is helpful to have the web interface ready. What you want to do is to go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces, so choose the one that seems the most likely to work with generic spool queues. Add the printer, name it, and make sure you check ''Share This Printer'' before continuing.
 
 The next step is to configure papd. Edit '''/etc/netatalk/papd.conf''' and add the following line to the bottom of the file:
 
