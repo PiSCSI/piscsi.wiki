@@ -261,6 +261,11 @@ TODO
 (This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
 
 = Time Server =
+While not strictly speaking AppleTalk related, Netatalk also comes bundled with a [https://68kmla.org/bb/index.php?threads/doctorin-the-tardis-and-timelord-the-revived-appletalk-time-server.38553/ Timelord] compatible daemon that can be used to continuously synchronize vintage Macs' system clocks, enabling you to operate them without a PRAM battery, for instance.
+
+To use Timelord with Netatalk, you want to configure and compile it with the option '''--enable-timelord'''. Once the timelord daemon is running, you'd want to install the [https://macintoshgarden.org/apps/tardis-and-timelord Tardis Chooser extension] on your Mac and reboot. The extension will automatically sync the system clock on bootup. Now you should also have a 'tardis' option in the Chooser, from where you can manually sync the clock.
+
+Note: The current iteration of Timelord for Netatalk reports only GMT datetime. This is a known limitation.
 
 = References =
 * [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
