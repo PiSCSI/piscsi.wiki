@@ -208,7 +208,7 @@ $ cupsctl --share-printers --remote-admin --remote-any
 Note: I also had to change the port for web interface in '''/etc/cups/cupsd.conf''' since the default port wasn't accessible remotely in my environment.
 
 == Sharing a modern printer over AppleTalk ==
-Note that for this to work, your printer must be CUPS (Apple AirPrint) compatible. At the time of writing, the majority of modern printers are compatible. You can test this by after going through the steps above pipe some text to ``` lp ```. First, list the printers that CUPS can see, then configure the default printer (HP Tango in my case), finally pipe a stream to lp for printing.
+Note that for this to work, your printer must be CUPS (Apple AirPrint) compatible. At the time of writing, the majority of modern printers are compatible. You can test this by after going through the steps above pipe some text to '''lp'''. First, list the printers that CUPS can see, then configure the default printer (HP Tango in my case), finally pipe a stream to lp for printing.
 
 ```
 $ lpstat -p -d
