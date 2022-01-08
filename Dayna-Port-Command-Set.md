@@ -27,7 +27,7 @@ The following is a partial list of implemented SCSI commands:
 - 09    Retrieve Statistics
 - 0a    Write
 - 0c    Set Interface Mode / Set MAC Address
-- 0d    **Unknown startup command**
+- 0d    Multicast Enable Command
 - 0e    Enable/disable Interface
 - 12    Inquiry
 
