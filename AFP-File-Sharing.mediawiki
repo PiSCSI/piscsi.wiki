@@ -6,7 +6,7 @@ As of RaSCSI 21.11.1, the RaSCSI Web Interface has integration with Netatalk bui
 
 [[images/rascsi-appleshare.png|thumb|150px]]
 
-Note that it is not recommended to run Netatalk in parallel with RaSCSI on a Pi Zero / Zero W due to performance constraints.
+Note that the AppleTalk/DDP protocol is known to work poorly over wifi. If at all possible, use wired Ethernet. If you are using a Pi Zero W or later device that only has wifi, make sure you use the TCP/IP protocol instead.
 
 = Installation =
 
