@@ -244,7 +244,7 @@ MaxLogSize 1000
 PreserveJobHistory No
 ```
 
-Note: I also had to change the port for web interface in '''/etc/cups/cupsd.conf''' since the default port wasn't accessible remotely in my environment.
+Note: In the author's environment TCP port 631 (CUPS Web Interface default) was not open, so you may have to either edit '''/etc/cups/cupsd.conf''' or open the port in your firewall.
 
 Once you have configured everything to your satisfaction, just start or restart the '''cups''' service. If the package installer didn't enable the services for you, you may need to use ''systemctl'' to reload daemons and enable new services first.
 
