@@ -167,20 +167,14 @@ At this point, you should be able to run the Netatalk daemons on your Pi. Here i
 ```
 $ sudo cp distrib/systemd/*.service /etc/systemd/system/
 $ sudo systemctl daemon-reload
-$ sudo systemctl enable netatalk-cnid.service
-$ sudo systemctl enable netatalk.service
-$ sudo systemctl enable netatalk-atalkd.service
+$ sudo systemctl enable netatalk-cnid.service netatalk.service netatalk-atalkd.service
 $ sudo systemctl start netatalk-atalkd.service
 ```
 
 Optional:
 ```
-$ sudo systemctl enable netatalk-papd.service
-$ sudo systemctl enable netatalk-timelord.service
-$ sudo systemctl enable netatalk-a2boot.service
-$ sudo systemctl start netatalk-papd.service
-$ sudo systemctl start netatalk-timelord.service
-$ sudo systemctl start netatalk-a2boot.service
+$ sudo systemctl enable netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
+$ sudo systemctl start netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
 ```
 
 <!--
