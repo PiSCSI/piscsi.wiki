@@ -261,7 +261,9 @@ $ echo "TESTING" | lp
 request id is HP_Tango_333AB4_-3 (0 file(s))
 ```
 
+<!-- This part may be redundant
 If this is successful, you're ready to share the printer with Netatalk's papd. Here it is helpful to have the web interface ready. What you want to do is to go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces, so choose the one that seems the most likely to work with generic spool queues. Add the printer, name it, and make sure you check ''Share This Printer'' before continuing.
+-->
 
 The next step is to configure papd. Edit '''/etc/netatalk/papd.conf''' and add the following line to the bottom of the file:
 
