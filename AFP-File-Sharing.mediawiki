@@ -43,7 +43,7 @@ Run the configure script with the following parameters, then compile and install
 
 ```
 $ ./bootstrap
-$ ./configure --enable-ddp --enable-a2boot --enable-cups --enable-timelord --disable-zeroconf --disable-quota --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
+$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --disable-zeroconf --disable-quota --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
 ```
@@ -162,18 +162,14 @@ Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
 
 = Using Netatalk =
 
-At this point, you should be able to run the Netatalk daemons on your Pi. Here is how to run them as systemd services on a Raspbian system:
+At this point, you should be able to run the Netatalk daemons on your Pi.
 
 ```
-$ sudo cp distrib/systemd/*.service /etc/systemd/system/
-$ sudo systemctl daemon-reload
-$ sudo systemctl enable netatalk-cnid.service netatalk.service netatalk-atalkd.service
 $ sudo systemctl start netatalk-atalkd.service
 ```
 
 Optional:
 ```
-$ sudo systemctl enable netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
 $ sudo systemctl start netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
 ```
 
