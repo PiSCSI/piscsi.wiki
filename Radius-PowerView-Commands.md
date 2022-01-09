@@ -393,3 +393,26 @@ Data Out: *(Sequence may have lost a byte somewhere)*
 8A0: 2902A214 04050005 00050505 00400404
 8B0: 00028000 41212120 0000
 ```
+
+
+
+
+
+# Data Captures
+
+|              | 640x400 | 640x480 | 800x600 |
+|Black & White |[asdf](/radius/radius_640x400_bw.html)        | radius_640x480_bw.html         | radius_800x600_bw.html           |
+|16 Colors     |radius_640x400_16_colors.html | radius_640x480_16_colors.html  | radius_800x600_16_colors.html    |
+|256 Colors    |radius_640x400_256_colors.html| radius_640x480_256_colors.html | radius_800x600_256_colors.html radius_800x600_256_colors_2.html |
+  
+
+
+
+      
+
+   
+
+ 
+radius_color_change_16_to_256_colors.html
+         
+radius_color_change_bw_to_16_colors.html
