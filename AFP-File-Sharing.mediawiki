@@ -268,7 +268,7 @@ Save, exit, and restart papd.
 At this stage, you want to test that the CUPS printer is shared over AppleTalk. This can be done using this command:
 
 ```
-nbplkup
+$ nbplkup
 ```
 
 The output should look something like this:
