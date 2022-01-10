@@ -68,10 +68,10 @@ $ sudo pico /etc/netatalk/AppleVolumes.default
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory!) Then add this line:
 
 ```
-/home/pi/afpshare "Pi File Server" adouble:v1 volcharset:ASCII
+/home/pi/afpshare "Pi File Server"
 ```
 
-Note that ''adouble:v1 volcharset:ASCII'' is needed for compatibility with System 6.x and 7.x
+Tip: You can append ''adouble:v1 volcharset:ASCII'' if you are having issues with very old versions of Mac OS.
 
 <!--
 Then edit:
