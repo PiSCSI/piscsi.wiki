@@ -449,6 +449,8 @@ Type:     Input (Transitions to DATAOUT)
 
 Sequence: Command->Data Out->Status->Msg In
 
+![](./radius/Radius_CC_Data.png)
+
 Examples:
 
 Command: `CC 45 E0 00`
