@@ -449,6 +449,7 @@ Type:     Input (Transitions to DATAOUT)
 
 Sequence: Command->Data Out->Status->Msg In
 
+This data appears when the control panel is opened in ResEdit in the 337, 338 and 512 SCUZs.
 ![](./radius/Radius_CC_Data.png)
 
 Examples:
