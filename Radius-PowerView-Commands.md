@@ -492,22 +492,6 @@ Data Out: *(Sequence may have lost a byte somewhere)*
 
 
 
-# Data Captures
-
-|              | 640x400 | 640x480 | 800x600 |
-|--------------|---------|---------|---------|
-|Black & White |[640x400 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_640x400_bw.html)        | [640x480 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_640x480_bw.html)        | [800x600 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_800x600_bw.html)           |
-|16 Colors     |radius_640x400_16_colors.html | radius_640x480_16_colors.html  | radius_800x600_16_colors.html    |
-|256 Colors    |radius_640x400_256_colors.html| radius_640x480_256_colors.html | radius_800x600_256_colors.html radius_800x600_256_colors_2.html |
-  
-
-
-
-      
-
-   
-
- 
-radius_color_change_16_to_256_colors.html
-         
-radius_color_change_bw_to_16_colors.html
+# Random Notes:
+ * If there are any font tables, they should start with the magic number 0x0840 (assuming this really uses the TMS340)
+ * TIGA (Texas Instruments Graphics Architecture) data structures will start with 0x8101
