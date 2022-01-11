@@ -17,7 +17,7 @@ The following is a list of the observed SCSI commands:
 - C8    **UNKNOWN**
 - C9    **UNKNOWN**
 - CA    Write to frame buffer
-- CB    **UNKNOWN**
+- CB    Load Color Palette
 - CC    **UNKNOWN**
 
 
