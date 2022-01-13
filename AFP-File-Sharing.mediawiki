@@ -96,7 +96,7 @@ $ sudo pico /etc/netatalk/afpd.conf
 Add this to the bottom of the file:
 
 ```
-- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -nosavepassword -nouservol -noicon
+- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -nosavepassword -noicon
 ```
 
 You may customize the ''-uamlist'' option to disable and enable various authentication methods. For instance, remove uams_guest.so if you want to disallow guest access.
