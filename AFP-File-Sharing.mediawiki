@@ -96,7 +96,7 @@ $ sudo pico /etc/netatalk/afpd.conf
 Add this to the bottom of the file:
 
 ```
-- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -nosavepassword -nouservol -guestname "Guest" -noicon
+- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -nosavepassword -nouservol -noicon
 ```
 
 You may customize the ''-uamlist'' option to disable and enable various authentication methods. For instance, remove uams_guest.so if you want to disallow guest access.
@@ -106,6 +106,8 @@ Note that the ''-nosavepassword'' is for additional security, and you may opt om
 If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info. Similarly, if your host system uses a different codepage than UTF-8, you can specify that with ''-unixcodepage''.
 
 For troubleshooting, append something like this: -setuplog "default log_maxdebug /var/log/afpd.log"
+
+See the man page for 'afpd.conf' for a breakdown of all of the options available.
 
 (Optional - Netatalk will autodetect the network in most cases) Finally, edit this file:
 
