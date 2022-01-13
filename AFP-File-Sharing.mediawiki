@@ -103,6 +103,8 @@ You may customize the ''-uamlist'' option to disable and enable various authenti
 
 Note that the ''-nosavepassword'' is for additional security, and you may opt omit this if you're on a private network.
 
+The ''-noicon'' option is for letting the client use its built-in AppleShare icon, rather than one that Netatalk provides (which is monochrome only).
+
 If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info. Similarly, if your host system uses a different codepage than UTF-8, you can specify that with ''-unixcodepage''.
 
 For troubleshooting, append something like this: -setuplog "default log_maxdebug /var/log/afpd.log"
