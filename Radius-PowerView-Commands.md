@@ -503,3 +503,8 @@ Data Out: *(Sequence may have lost a byte somewhere)*
 # Random Notes:
  * If there are any font tables, they should start with the magic number 0x0840 (assuming this really uses the TMS340)
  * TIGA (Texas Instruments Graphics Architecture) data structures will start with 0x8101
+
+# Stream framebuffer over RTP
+```
+sudo ffmpeg     -re     -f fbdev     -framerate 10     -i /dev/fb0  -f rtp     -sdp_file video.sdp     "rtp://10.0.1.8:5004"
+```
