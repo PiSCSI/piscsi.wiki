@@ -14,10 +14,10 @@ All numbers are expressed in hexadecimal, unless otherwise noted.
 The following is a list of the observed SCSI commands:
 
 - 12    Inquiry
-- C8    **UNKNOWN**
-- C9    **UNKNOWN**
+- C8    Read register or configuration?
+- C9    Write register or configuration?
 - CA    Write to frame buffer
-- CB    **UNKNOWN**
+- CB    Load Color Palette
 - CC    **UNKNOWN**
 
 
@@ -77,27 +77,35 @@ Data in:
 
 `40: 05000000 000643F9 0000FF`
 
-## **UNKNOWN** (C8)
-Command:  C8 00 00 31 00 00 03 00
+## **UNKNOWN** (C8) Read Register???
+Command:  C8 00 00 AA AA 00 LL 00
+ * LL = Length of reponse
+ * AA = Address being read? Or ID of the data being requested?
 
-Function: ***Unknown at this time***
+Function: Poll data from the Powerview?
 
-Type:     XXXXInput (Transitions to DATAOUT)
+Seems to only have a few requests, with consistent responses. Potentially a way to read registers/data/information about the Powerview. Also appears to be the only command that transfers data TO the host.
 
-Host then sends: `XXXX00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
 
 Sequence: Command->Status->Data In->Status->Msg In
 
 Examples:
 
 Command: `C8 00 00 31 83 00 01 00`
+
 Data in: `00`
 
 Command: `C8 00 00 31 00 00 03 00`
+
 Data in: `01 09 08`
 
+Command: `C8 00 00 31 82 00 01 00`
 
-## **UNKNOWN** (C9)
+Data in: `01`
+
+**TODO: Try different monitors/devices to see if these responses change**
+
+## **UNKNOWN** (C9) Write Register?
 Command: `C9 00 00 21 81 00 LL 00`
 * LL = Length in bytes
 
@@ -142,23 +150,69 @@ Command: `C9 00 00 32 86 00 01 00`
 Data out: `3E`
 C9 comes repeatedly during a long spurt at startup. 
 
+
 ## Write to frame buffer (CA)
-Command: `CA 00 00 00 00 50 01 E0`
+`CA00095E 00010020 009E00`
+`CAffffff wwwwhhhh ??????`
 
-or
+where
+fffffff = offset into frame buffer
+wwww = (x) width of update in bytes (Not sure which)
+hhhh = (y) height of update in bytes (Not sure which)
 
-Command: `CA 01 1E A8 00 01 00 LL 00 9E 00` - Size 3
- * LL = Length
+### Full Frame Buffer transfer
 
-Function: ***Unknown at this time***
+|       |640x400   | 640x480    | 800x600   |
+|-------|----------|------------|-----------|
+| Black & White| `CA000000 00500190 000000` (0x80d7) | `CA000000 005001E0 000000` (0x99c2)  | `CA000000 00640258 000000` (0xf0b0)|
+| 16 Colors (4 bit color) | `CA000000 01400190 000000` (0x203a0)| `CA000000 014001E0 000000` (0x267ee) | `CA000000 01900258 000000` (0x3c39a)|
+| 256 Colors (8 bit color)  | `CA000000 02800190 000000` (0x40206) | `CA000000 028001E0 000000` (0x3f886) | `CA000000 03200258 000000` (0x78361)|
+
+## Frame Buffer Update
+
+Black & White
+ * `CA000000 00500190 000000` (0x5d26) - 640x400
+ * `CA00095E 00010020 009E00` (0x20) - 640x400
+ * `CA00095E 00010020 009E00` (0x20) - 640x400
+ * `CA000818 00040020 009800` (0x80) - 640x400
+ * `CA000814 00050020 009600` (0xa2) - 640x400
+ * `CA000814 00050020 009600` (0xa0) - 640x400
+ * `CA000812 00050020 009600` (0xa1) - 640x400
+ * `CA00076E 00050020 009600` (0xa2) - 640x400
+ * `CA0007FC 00050020 009600` (0x9e) - 640x400
+ * `CA000A7E 00050020 009600` (0xa5) - 640x400
+
+640x480 bw
+ * `CA000000 00020010 009C00` (0x20)
+ * `CA00351E 00010020 009E00` (0x20)
+ * `CA00365A 00030020 009A00` (0x60)
+ * `CA003796 00050020 009600` (0xa3)
+ * `CA003A0C 00050020 009600` (0xa0)
+ * `CA003C82 00050020 009600` (0xa0)
+
+800x600 bw
+ * `CA000000 00020010 00C400` (0x20)
+ * `CA01D238 00020004 00C400` (0x8)
+ * `CA01D0A8 00030006 00C200` (0x12)
+ * `CA01CF18 00030008 00C200` (0x18)
+ * `CA01CD88 0003000A 00C200` (0x1e)
+
+Function: Update the framebuffer
+
 Currently guessing that this updates the framebuffer.
 - The messages come at different sizes. Some huge, some tiny. 
 - Where I *think* the screensaver was showing the screensaver (Pyro fireworks), it was sending mostly FFFFFFF, with a few zeros sprinkled throughout.
 - I also think that a huge buffer of all F's was sent (approximately size 96D7 bytes). This happens to be approximately (640x480)/8 bits (with one bit color)
 
-Type:     XXXXInput (Transitions to DATAOUT)
+Type:     Input (Transitions to DATAOUT)
 
-Host then sends: `XXXX00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
+Maybe related to Figure 4-9 of https://fabiensanglard.net/nbajamte/t34010_user_guide.pdf
+
+| <----- 32bit -----> | <--16 bit--> | <-- 16-bit --> |
+|---------------------|--------------|----------------|
+| Offset              | Y            | X              |
+
+Origin is at top left of screen
 
 Examples:
 
@@ -323,31 +377,76 @@ Command: `CA011AE6 00020003 009C00` - Size 6
 
 Command: `CA011AE6 00020003 009C00` - Size 6
 
-## **UNKNOWN** (CB)
-Command:  CB 00 00 00 01 00
+## Load Color Palette (CB)
+Command:  CB 00 00 LL LL 00
+ * LL = Length in 32-bit words
 
-Function: ***Unknown at this time***
-
-Type:     Input (Transitions to DATAOUT)
+Function: Loads the color palette into the Radius PowerView
 
 Sequence: Command->Data Out->Status->Msg In
 
+Observations: During startup, the host seems to transfer several smaller `CB` messages during initialization. These seem to indicate different color depths during initialization.
+
+The current working theory is that when the PowerView is first initialized, it is loaded with the Black & White color palette (`00 FF FF FF 80 00 00 00`). Then, it will later be loaded with the color palette.
+
+Theory: We can probably key off this information to determine the current color depth of the display. I'm guessing that the host will load a new color palette. We can use the size of this (potentially) to figure out the color depth of the incoming framebuffers.
+
+__TODO: Need to capture the color palettes for the various grayscale color depths.__
+
+Each of the color palette entries appears to map to:
+
+II RR GG BB
+
+where:
+ * II = index (00 through FF)
+ * RR = Red 
+ * GG = Green
+ * BB = Blue
+
+**Assumption: The order of the R/G/B fields may be in a different order**
+
 Examples:
 
-Command: `CB 00 00 00 01 00`
-Data out: `00 00 64 00`
-
-Command: `CB 00 00 00 01 00`
-Data out: `00 00 00 64`
-
-Command: `CB 00 00 00 01 00`
-Data out: `00 00 00 00`
+**_Black and White Color Palette_**
 
 Command: `CB FF FF 00 02 00`
-Data out: `00 FF FF FF`
 
-Command: `CB FF FF 00 02 00`
-Data out: `00 FF FF FF 80 00 00 00` 
+Data: `00 FF FF FF 80 00 00 00`
+
+**_16 color (8 bit) Color Palette_**
+
+Command: `CB 00 00 00 10 00`
+
+Data: wc: (0x40)
+```
+00FFFFFF 01FCF305 02FF6402 03DD0806
+04F20884 054600A5 060000D4 0702ABEA
+081FB714 09006411 0A562C05 0B90713A
+0CC0C0C0 0D808080 0E404040 0F000000
+``` 
+**_256 color (16 bit) Color Palette_**
+
+Command: `CB 00 00 01 00 00`
+
+Data: (wc 0x400)
+```
+0: 00FFFFFF 01FFFFCC 02FFFF99 03FFFF66
+10: 04FFFF33 05FFFF00 06FFCCFF 07FFCCCC
+20: 08FFCC99 09FFCC66 0AFFCC33 0BFFCC00
+30: 0CFF99FF 0DFF99CC 0EFF9999 0FFF9966
+...
+3d0: F4000011 F5EEEEEE F6DDDDDD F7BBBBBB
+3e0: F8AAAAAA F9888888 FA777777 FB555555
+3f0: FC444444 FD222222 FE111111 FF000000
+```
+
+**_Some sort of test sequence?_**
+
+Command: `CB 00 00 00 01 00`
+ * Data out: `00 00 64 00` or 
+ * Data out: `00 00 00 64` or 
+ * Data out: `00 00 00 00`
+
 
 ## **UNKNOWN** (CC)
 Command:  CC 45 E0 00
@@ -357,6 +456,9 @@ Function: ***Unknown at this time***
 Type:     Input (Transitions to DATAOUT)
 
 Sequence: Command->Data Out->Status->Msg In
+
+This data appears when the control panel is opened in ResEdit in the 337, 338 and 512 SCUZs.
+![](./radius/Radius_CC_Data.png)
 
 Examples:
 
@@ -398,21 +500,11 @@ Data Out: *(Sequence may have lost a byte somewhere)*
 
 
 
-# Data Captures
+# Random Notes:
+ * If there are any font tables, they should start with the magic number 0x0840 (assuming this really uses the TMS340)
+ * TIGA (Texas Instruments Graphics Architecture) data structures will start with 0x8101
 
-|              | 640x400 | 640x480 | 800x600 |
-|Black & White |[asdf](/radius/radius_640x400_bw.html)        | radius_640x480_bw.html         | radius_800x600_bw.html           |
-|16 Colors     |radius_640x400_16_colors.html | radius_640x480_16_colors.html  | radius_800x600_16_colors.html    |
-|256 Colors    |radius_640x400_256_colors.html| radius_640x480_256_colors.html | radius_800x600_256_colors.html radius_800x600_256_colors_2.html |
-  
-
-
-
-      
-
-   
-
- 
-radius_color_change_16_to_256_colors.html
-         
-radius_color_change_bw_to_16_colors.html
+# Stream framebuffer over RTP
+```
+sudo ffmpeg     -re     -f fbdev     -framerate 10     -i /dev/fb0  -f rtp     -sdp_file video.sdp     "rtp://10.0.1.8:5004"
+```

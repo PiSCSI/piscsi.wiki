@@ -6,7 +6,7 @@ As of RaSCSI 21.11.1, the RaSCSI Web Interface has integration with Netatalk bui
 
 [[images/rascsi-appleshare.png|thumb|150px]]
 
-Note that the AppleTalk/DDP protocol is known to work poorly over wifi. If at all possible, use wired Ethernet. If you are using a Pi Zero W or later device that only has wifi, make sure you use the TCP/IP protocol instead.
+'''Note:''' The AppleTalk/DDP protocol is known to work poorly over wifi, unless you're using an Apple branded wifi router or one that explicitly supports it. In addition, we have had mixed success with Netatalk running in parallel with RaSCSI on a Pi Zero W. It may work acceptably well, or you may experience unrecoverable packet loss.
 
 = Installation =
 
@@ -43,7 +43,7 @@ Run the configure script with the following parameters, then compile and install
 
 ```
 $ ./bootstrap
-$ ./configure --enable-ddp --enable-a2boot --enable-cups --enable-timelord --disable-zeroconf --disable-quota --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
+$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --disable-zeroconf --disable-quota --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
 ```
@@ -68,10 +68,10 @@ $ sudo pico /etc/netatalk/AppleVolumes.default
 At the bottom of the file, comment out the '~' share (you don't want to share the entire /home directory!) Then add this line:
 
 ```
-/home/pi/afpshare "Pi File Server" adouble:v1 volcharset:ASCII
+/home/pi/afpshare "Pi File Server"
 ```
 
-Note that ''adouble:v1 volcharset:ASCII'' is needed for compatibility with System 6.x and 7.x
+Tip: You can append ''adouble:v1 volcharset:ASCII'' if you are having issues with very old versions of Mac OS.
 
 <!--
 Then edit:
@@ -96,14 +96,20 @@ $ sudo pico /etc/netatalk/afpd.conf
 Add this to the bottom of the file:
 
 ```
-- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -defaultvol /etc/netatalk/AppleVolumes.default -systemvol /etc/netatalk/AppleVolumes.system -nosavepassword -nouservol -guestname "nobody" -unixcodepage "LOCAL" -maccodepage "MAC_ROMAN" -setuplog "default log_maxdebug /var/log/afpd.log" -noicon
+- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx.so -nosavepassword -noicon
 ```
 
 You may customize the ''-uamlist'' option to disable and enable various authentication methods. For instance, remove uams_guest.so if you want to disallow guest access.
 
 Note that the ''-nosavepassword'' is for additional security, and you may opt omit this if you're on a private network.
 
-If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info.
+The ''-noicon'' option is for letting the client use its built-in AppleShare icon, rather than one that Netatalk provides (which is monochrome only).
+
+If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info. Similarly, if your host system uses a different codepage than UTF-8, you can specify that with ''-unixcodepage''.
+
+For troubleshooting, append something like this: -setuplog "default log_maxdebug /var/log/afpd.log"
+
+See the man page for 'afpd.conf' for a breakdown of all of the options available.
 
 (Optional - Netatalk will autodetect the network in most cases) Finally, edit this file:
 
@@ -162,18 +168,14 @@ Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
 
 = Using Netatalk =
 
-At this point, you should be able to run the Netatalk daemons on your Pi. Here is how to run them as systemd services on a Raspbian system:
+At this point, you should be able to run the Netatalk daemons on your Pi.
 
 ```
-$ sudo cp distrib/systemd/*.service /etc/systemd/system/
-$ sudo systemctl daemon-reload
-$ sudo systemctl enable netatalk-cnid.service netatalk.service netatalk-atalkd.service
 $ sudo systemctl start netatalk-atalkd.service
 ```
 
 Optional:
 ```
-$ sudo systemctl enable netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
 $ sudo systemctl start netatalk-papd.service netatalk-timelord.service netatalk-a2boot.service
 ```
 
@@ -255,10 +257,6 @@ $ echo "TESTING" | lp
 request id is HP_Tango_333AB4_-3 (0 file(s))
 ```
 
-<!-- This part may be redundant
-If this is successful, you're ready to share the printer with Netatalk's papd. Here it is helpful to have the web interface ready. What you want to do is to go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces, so choose the one that seems the most likely to work with generic spool queues. Add the printer, name it, and make sure you check ''Share This Printer'' before continuing.
--->
-
 The next step is to configure papd. Edit '''/etc/netatalk/papd.conf''' and add the following line to the bottom of the file:
 
 ```
@@ -270,7 +268,7 @@ Save, exit, and restart papd.
 At this stage, you want to test that the CUPS printer is shared over AppleTalk. This can be done using this command:
 
 ```
-nbplkup
+$ nbplkup
 ```
 
 The output should look something like this:
@@ -292,6 +290,11 @@ If you see your printer here, the only thing left is to configure the printer on
 ## If using LaserWriter 8, click Setup.
 ## When given the option to pick PPD (printer description file) choose plain ''LaserWriter'' from the list.
 # Print!
+
+=== Troubleshooting ===
+If the LaserWriter driver fails to properly spool the print job to the printer, you may want to try to configure is differently through CUPS. Here it is helpful to have the web interface ready. Go to the Administration page, Add Printer, then pick the printer you want to share from the list of detected ones. Note that one printer may expose several interfaces, so choose the one that seems the most likely to work with LaserWriter spool queues. Afterwards, check with the ''nbplkup'' command which printers are available over AppleTalk, and have a look in the Chooser if a different printer has been detected now.
+
+You may also try different PPD files and see it that makes a difference.
 
 == Sharing an AppleTalk printer over the network ==
 TODO
