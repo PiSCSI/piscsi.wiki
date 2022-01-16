@@ -216,15 +216,20 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |✅
 |21.10.01
 |-
+|Digital AlphaServer 1000 (OpenVMS)
+|✅
+|✅
+|21.10.01
+|-
 |Digital VAXstation 3100
 |✅
 |✅
 |21.10.01
 |-
-|Digital AlphaServer 1000 (OpenVMS)
+|Digital VAXStation 4000/60 (OpenVMS 7.3)
 |✅
 |✅
-|21.10.01
+|21.12.01
 |-
 |HP 712/100 (NeXTStep 3.3 , HP-UX 10.20 and Debian GNU/Linux 3.0r6)
 |✅
