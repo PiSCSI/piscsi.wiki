@@ -1,6 +1,6 @@
 = Congratulations on your purchase! =
 
-If you are reading this page, it is most likely because you have purchased the RaSCSI kit. Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI board.
+If you are reading this page, it is most likely because you have purchased the RaSCSI kit (full sized version). Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI board.
 
 If you have not yet purchased the RaSCSI board, you can pick up your very own RaSCSI board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
 
