@@ -1,3 +1,4 @@
+= Full Sized Versions =
 The table below shows the known versions of the RaSCSI hardware, and whether it has been tested with the "68kmla" version of the RaSCSI software.
 
 {| class="wikitable"
@@ -62,4 +63,36 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]
 |Added optional high-density connector for PowerBooks and [https://en.wikipedia.org/wiki/Berg_connector Berg] power connector.
+|}
+
+= RaSCSI Zero =
+The RaSCSI Zero is a compact version of the RaSCSI board that is intended for use with the Raspberry Pi Zero family. Differences from the Full Sized RaSCSI include:
+* Only has DB-25 connector. No ribbon cable connector.
+* Termination is always enabled. 
+* Smaller board size (same size as Raspberry Pi Zero)
+
+[[images/assembly/IMG_0771.png | width=500px]]
+
+{| class="wikitable"
+! scope="col"| RaSCSI Hw Version
+! scope="col"| Connection Type
+! scope="col"| Tested and working?
+! scope="col"| Schematic
+! scope="col"| Gerbers
+! scope="col"| Comments
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_zero_1p0 akuker RaSCSI Zero 1.0]
+|FULLSPEC<br>(Initiator or Target)
+|YES
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/rascsi_zero_sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/rascsi_zero.sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/gerbers/gerbers_rascsi_zero_1p0.zip Gerbers]
+|No major issues.
+|-
+|
+|
+|
+|
+|
+|
 |}
