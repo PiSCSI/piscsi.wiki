@@ -2,7 +2,7 @@
 
 If you are reading this page, it is most likely because you have purchased the RaSCSI Zero kit. Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI Zero board.
 
-If you have the full-sized version of the RaSCSI, see the assembly instructions [Full-Size-RaSCSI-Assembly here]
+If you have the full-sized version of the RaSCSI, see the assembly instructions [https://github.com/akuker/RASCSI/wiki/Full-Size-RaSCSI-Assembly here]
 
 If you have not yet purchased the RaSCSI board, you can pick up your very own RaSCSI board on [https://www.tindie.com/products/landogriffin/ Tindie].
 
@@ -10,8 +10,53 @@ __TOC__
 
 = Kit contents =
 
-The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy Chain Daughter Board is an optional add-on. It might not be included in your order.
+The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/ Tindie] contains everything you need to get going. If you In your package, you should see the following.
+
 [[images/assembly_zero/IMG_0742.png | width=200px]]
+
+
+Regardless if you are building from a kit, or purchased your own parts, confirm you have the following components before assembly. 
+
+{|
+|'''Quantity'''
+|'''Image'''
+|'''Description'''
+|'''Link'''
+|-
+|1
+|[[images/RZ_Bare_Board_1.png | width = 200px]] 
+|RaSCSI Zero Main Board with Resistors & LEDs<BR>
+pre-installed
+|[https://www.tindie.com/products/landogriffin/ Tindie]
+|-
+|1
+|[[images/assembly/db25_connector.jpg | width = 200px]]
+|DB-25 Connector
+|[https://lcsc.com/product-detail/D-Sub-Connectors_CONNFLY-Elec-DS1037-25FNAKT74-0CC_C77838.html LCSC]
+|-
+|4
+|[[images/assembly/SN74LS641.jpg | width = 200px]]
+|SN74LS641-1DW transceivers
+|[https://www.ti.com/store/ti/en/p/product/?p=SN74LS641-1DW Texas Instruments]
+|-
+|1
+|[[images/assembly/male-header-pins-40-pins-500x500.jpg | width = 200px]]
+|Breakaway pin headers
+|[https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-2-54mm-1x40P_C2337.html LCSC]
+|-
+|1
+|[[images/assembly/40-pin.png | width = 200px]]
+|40-pin female header
+|[https://lcsc.com/product-detail/Pin-Header-Female-Header_BOOMELE-Boom-Precision-Elec-C50982_C50982.html LCSC]
+|-
+|1
+|[[images/assembly/microusb.jpg | width = 200px]]
+|Micro USB connector
+|[https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html LCSC]
+|}
+
+
+
 [[images/assembly_zero/IMG_0746.png | width=200px]]
 [[images/assembly_zero/IMG_0747.png | width=200px]]
 [[images/assembly_zero/IMG_0748.png | width=200px]]
