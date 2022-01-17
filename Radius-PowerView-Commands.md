@@ -14,8 +14,8 @@ All numbers are expressed in hexadecimal, unless otherwise noted.
 The following is a list of the observed SCSI commands:
 
 - 12    Inquiry
-- C8    **UNKNOWN**
-- C9    **UNKNOWN**
+- C8    Read register or configuration?
+- C9    Write register or configuration?
 - CA    Write to frame buffer
 - CB    Load Color Palette
 - CC    **UNKNOWN**
@@ -77,27 +77,35 @@ Data in:
 
 `40: 05000000 000643F9 0000FF`
 
-## **UNKNOWN** (C8)
-Command:  C8 00 00 31 00 00 03 00
+## **UNKNOWN** (C8) Read Register???
+Command:  C8 00 00 AA AA 00 LL 00
+ * LL = Length of reponse
+ * AA = Address being read? Or ID of the data being requested?
 
-Function: ***Unknown at this time***
+Function: Poll data from the Powerview?
 
-Type:     XXXXInput (Transitions to DATAOUT)
+Seems to only have a few requests, with consistent responses. Potentially a way to read registers/data/information about the Powerview. Also appears to be the only command that transfers data TO the host.
 
-Host then sends: `XXXX00 09 00 07 FF FF FF 00` (The last 00 might not actually be there?)
 
 Sequence: Command->Status->Data In->Status->Msg In
 
 Examples:
 
 Command: `C8 00 00 31 83 00 01 00`
+
 Data in: `00`
 
 Command: `C8 00 00 31 00 00 03 00`
+
 Data in: `01 09 08`
 
+Command: `C8 00 00 31 82 00 01 00`
 
-## **UNKNOWN** (C9)
+Data in: `01`
+
+**TODO: Try different monitors/devices to see if these responses change**
+
+## **UNKNOWN** (C9) Write Register?
 Command: `C9 00 00 21 81 00 LL 00`
 * LL = Length in bytes
 
@@ -449,6 +457,9 @@ Type:     Input (Transitions to DATAOUT)
 
 Sequence: Command->Data Out->Status->Msg In
 
+This data appears when the control panel is opened in ResEdit in the 337, 338 and 512 SCUZs.
+![](./radius/Radius_CC_Data.png)
+
 Examples:
 
 Command: `CC 45 E0 00`
@@ -489,22 +500,11 @@ Data Out: *(Sequence may have lost a byte somewhere)*
 
 
 
-# Data Captures
+# Random Notes:
+ * If there are any font tables, they should start with the magic number 0x0840 (assuming this really uses the TMS340)
+ * TIGA (Texas Instruments Graphics Architecture) data structures will start with 0x8101
 
-|              | 640x400 | 640x480 | 800x600 |
-|--------------|---------|---------|---------|
-|Black & White |[640x400 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_640x400_bw.html)        | [640x480 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_640x480_bw.html)        | [800x600 B&W](https://raw.githubusercontent.com/wiki/akuker/RASCSI/radius/radius_800x600_bw.html)           |
-|16 Colors     |radius_640x400_16_colors.html | radius_640x480_16_colors.html  | radius_800x600_16_colors.html    |
-|256 Colors    |radius_640x400_256_colors.html| radius_640x480_256_colors.html | radius_800x600_256_colors.html radius_800x600_256_colors_2.html |
-  
-
-
-
-      
-
-   
-
- 
-radius_color_change_16_to_256_colors.html
-         
-radius_color_change_bw_to_16_colors.html
+# Stream framebuffer over RTP
+```
+sudo ffmpeg     -re     -f fbdev     -framerate 10     -i /dev/fb0  -f rtp     -sdp_file video.sdp     "rtp://10.0.1.8:5004"
+```
