@@ -2,7 +2,8 @@
 
 * [Home](/akuker/RASCSI/wiki)
 * Initial Setup
-  * [Assembly](./Assembly)
+  * [Assembly](./Full-Size-RaSCSI-Assembly)
+  * [Assembly](./RaSCSI-Zero-Assembly)
   * [Connecting the RaSCSI](./Connecting-the-RaSCSI)
   * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
