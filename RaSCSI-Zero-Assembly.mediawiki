@@ -80,13 +80,13 @@ Apply some flux to the transceiver pads. To speed the process up, you could appl
 |Place the transceivers, checking that the pins line up with the pads nicely.<BR><BR>
 '''Note:''' Also ensure the dimple on the transceiver matches up with the circle on the silkscreen.<BR><BR>
 This is discussed at the top of this section.
-|[[images/assembly_zero/IMG_0747.png | width=200px]]
+|[[images/assembly_zero/IMG_0747.png | width=500px]]
 |-
 |Solder the transceivers into place. If you're not familiar with surface mount soldering, there are several great demonstrations available on [[https://youtu.be/EW9Y8rDm4kE?t=374 YouTube]] 
-| [[images/assembly_zero/IMG_0748.png | width=200px]]
+| [[images/assembly_zero/IMG_0748.png | width=500px]]
 |-
 |Before moving on, inspect your work for bridges between the transceiver pins.
-|[[assembly/WIN_20200905_18_42_18_Pro.jpg | width=200px]]
+|[[images/assembly/WIN_20200905_18_42_18_Pro.jpg | width=500px]]
 |}
 
 
@@ -94,9 +94,9 @@ This is discussed at the top of this section.
 
 {|
 |Clean and prep the pads for the USB connector, and apply flux.
-|[[images/assembly_zero/ING_0750.png | width = 500px]]
+|[[images/assembly_zero/IMG_0750.png | width = 500px]]
 |-
-|Locate the USB connector in the holes.<BR>
+|Place the USB connector in the holes.<BR>
 The connector should also center the pins on the pads nicely.<BR>
 Solder the top pins in place.
 |[[images/assembly_zero/IMG_0751.png | width = 500px]]
@@ -110,27 +110,27 @@ Solder the top pins in place.
 
 {|
 |Take the straight 40-pin breakaway header and cut it EXACTLY in half. You should end up with two headers that are 20 pins long.
-|[[images/assembly_zero/IMG_0753.png | width=200px]]
+|[[images/assembly_zero/IMG_0753.png | width=500px]]
 |-
 | Insert the breakaway headers into the RaSCSI Zero board as shown here. Make sure you match the orientation of the board. The pins should point AWAY from the transceivers. <br>
 Use the 20 pin female header as a guide to hold the male pins straight while you're soldering.
-| [[images/assembly_zero/IMG_0755.png | width=200px]]
+| [[images/assembly_zero/IMG_0755.png | width=500px]]
 |-
 | Flip the board and solder all of the male pins into the RaSCSI Zero board. You can remove the female header after a few pins are soldered in each row.
-[[images/assembly_zero/IMG_0757.png | width=200px]]
+|[[images/assembly_zero/IMG_0757.png | width=500px]]
 |}
 
 == Install the DB 25 connector ==
 
 {|
 |Snap the DB-25 connector in the RaSCSI board. The mechanical clips should hold it in place. The DB-25 connector should be installed on the same side as the resistors. It should NOT be installed on the same side as the transceivers.
-|[[images/assembly_zero/IMG_0758.png | width=200px]]
+|[[images/assembly_zero/IMG_0758.png | width=500px]]
 |-
 | Solder all of the pins of the DB-25 connector
-|[[images/assembly_zero/IMG_0760.png | width=200px]]
+|[[images/assembly_zero/IMG_0760.png | width=500px]]
 |-
 | Flood the mechanical standoffs with solder to re-enforce the DB-25 connector. Since there may be long cables attached to this connector, you want to have the additional mechanical strength.
-[[images/assembly_zero/IMG_0762.png | width=200px]]
+|[[images/assembly_zero/IMG_0762.png | width=500px]]
 |}
 
 == Install the Disk Activity LED Connector ==
@@ -139,33 +139,33 @@ Use the 20 pin female header as a guide to hold the male pins straight while you
 | This step is OPTIONAL. You only need to install the 2-pin LED connector if you're using the RaSCSI Zero with an external LED.<br>
 Insert the 2-pin right angle header into the holes, as shown. Solder these two pins into place.<br>
 Tip: you can use the table to hold the right angle header in place (as shown here). Be careful not to touch the pins while soldering. They'll get VERY hot.
-| [[images/assembly_zero/IMG_0763.png | width=200px]]
+| [[images/assembly_zero/IMG_0763.png | width=500px]]
 |}
 
 = Assemble the Raspberry Pi Zero =
 
 {|
 | Prepare your Raspberry Pi Zero, Zero W or Zero 2 W by making sure that the pads are clean. You may want to clean them with 99% Isopropyl Alcohol.
-|[[images/assembly_zero/IMG_0765.png | width=200px]]
+|[[images/assembly_zero/IMG_0765.png | width=500px]]
 |-
 |Next, you should solder the 2x20 pin female socket to the BOTTOM of the Raspberry Pi Zero.
-|[[images/assembly_zero/IMG_0766.png | width=200px]]
+|[[images/assembly_zero/IMG_0766.png | width=500px]]
 |-
 |You should now have the 2x20 pin female socket attached to the BOTTOM of the Raspberry Pi Zero.
-|[[images/assembly_zero/IMG_0763.png | width=200px]]
+|[[images/assembly_zero/IMG_0763.png | width=500px]]
 |}
 
 = Final Assembly =
 
 {|
 |You should now have a fully assembled RaSCSI Zero with the male pins on the same side as the resistors. Double check that your assembled pieces match this image.
-|[[images/assembly_zero/IMG_0768.png | width=200px]]
+|[[images/assembly_zero/IMG_0768.png | width=500px]]
 |-
 |You can now install the Raspberry Pi Zero on top of the RaSCSI Zero as shown here. 
-|[[images/assembly_zero/IMG_0773.png | width=200px]]
+|[[images/assembly_zero/IMG_0773.png | width=500px]]
 |-
 |You can now continue with setting up the SD card and configuring your RaSCSI Zero!
-|[[images/assembly_zero/IMG_0771.png | width=200px]]
+|[[images/assembly_zero/IMG_0771.png | width=500px]]
 |}
 
 = You're done! =
