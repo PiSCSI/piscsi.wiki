@@ -1,6 +1,9 @@
 = Full Sized Versions =
 The table below shows the known versions of the RaSCSI hardware, and whether it has been tested with the "68kmla" version of the RaSCSI software.
 
+[[images/assembly/IMG_9516.jpg | width=200px]]
+
+
 {| class="wikitable"
 ! scope="col"| RaSCSI Hw Version
 ! scope="col"| Connection Type
@@ -71,7 +74,7 @@ The RaSCSI Zero is a compact version of the RaSCSI board that is intended for us
 * Termination is always enabled. 
 * Smaller board size (same size as Raspberry Pi Zero)
 
-[[images/assembly/IMG_0771.png | width=500px]]
+[[images/assembly_zero/IMG_0771.png | width=200px]]
 
 {| class="wikitable"
 ! scope="col"| RaSCSI Hw Version
