@@ -343,6 +343,7 @@ S950|ver|DB25|-|Not tested
 S1000/S1000PB|ver|CN50|-|Not tested
 S1100|ver|CN50|-|Working
 S2800/S3000/S3200/CD3000|ver|DB25|-|Not tested
+S2800i|ver|CN50|-|Working
 S3000XL/S3200XL/CD3000XL|2.0|DB25|-|Working
 S2000|2.0|DB25|-|Working
 S5000/S6000|ver|HD50|-|Not tested
@@ -355,7 +356,7 @@ Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 MPC60/MPC60 mk2|ver|DB25|-|Not tested
 MPC3000|ver|DB25|-|Not tested
-MPC2000|ver|DB25|-|Not tested
+MPC2000|ver|DB25|-|Working
 MPC2000XL|ver|HD50|-|Working
 MPC4000|ver|HD50|-|Not tested
 
