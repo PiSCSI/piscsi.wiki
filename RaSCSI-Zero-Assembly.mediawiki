@@ -55,6 +55,58 @@ pre-installed
 |[https://lcsc.com/product-detail/USB-Connectors_XKB-Connectivity-U254-051N-4BH806_C319170.html LCSC]
 |}
 
+= Orientation options =
+Please take careful note of the orientation of the RaSCSI Zero board, as well as the orientation of the Raspberry Pi Zero. If you assemble these incorrectly, DAMAGE MAY OCCUR!
+
+= Assembly Instructions =
+
+== Install Transceivers ==
+
+The following section covers installing the transceivers.
+
+{|
+|'''Note:''' Several people have had a common mistake while<BR>
+assembling their RaSCSI the first time. Please make a special<BR>
+note of the orientation of IC1 and IC2 vs IC3 and IC4<BR>
+(the transceivers). Don't assume that they are all oriented the<BR>
+same way. Check that the dot on the chip (indicating pin 1)<BR>
+matches the circle on the board.
+|[[images/assembly/rotated_transceivers.png]]
+|-
+|Make sure the PCB is clean of debris.<BR>A quick wipe down with Isopropyl Alcohol 99% will work.<BR>
+Apply some flux to the transceiver pads. To speed the process up, you could apply flux to all pads to be soldered. This may speed up assembly.
+|[[images/assembly_zero/IMG_0746.png | width=200px]]
+|-
+|Place the transceivers, checking that the pins line up with the pads nicely.<BR><BR>
+'''Note:''' Also ensure the dimple on the transceiver matches up with the circle on the silkscreen.<BR><BR>
+This is discussed at the top of this section.
+|[[images/assembly_zero/IMG_0747.png | width=200px]]
+|-
+|Solder the transceivers into place. If you're not familiar with surface mount soldering, there are several great demonstrations available on [[https://youtu.be/EW9Y8rDm4kE?t=374 YouTube]] 
+| [[images/assembly_zero/IMG_0748.png | width=200px]]
+|-
+|Before moving on, inspect your work for bridges between the transceiver pins.
+|[[assembly/WIN_20200905_18_42_18_Pro.jpg | width=200px]]
+|}
+
+
+== Install the USB Port ==
+
+{|
+|Clean and prep the pads for the USB connector, and apply flux.
+|[[images/assembly/WIN_20200905_19_11_59_Pro.jpg | width = 500px]]
+|-
+|Locate the USB connector in the holes.<BR>
+The connector should also center the pins on the pads nicely.
+|[[images/assembly/WIN_20200905_19_12_18_Pro.jpg | width = 500px]]
+|-
+|Solder the top pins in place.
+|[[images/assembly/WIN_20200905_19_14_04_Pro.jpg | width = 500px]]
+|-
+|And finally solder the bottom pins in place.
+|[[images/assembly/WIN_20200905_19_14_59_Pro.jpg | width = 500px]]
+|-
+|}
 
 
 [[images/assembly_zero/IMG_0746.png | width=200px]]
