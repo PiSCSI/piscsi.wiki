@@ -18,10 +18,8 @@ rasctl -c attach -i 4 -f powerview
 * I've never tried to emulate multiple PowerViews at the same time.
 
 ## Known limitations
-* Only Black and White color depth works. Other color depths will result in a goofy looking display
 * Debug text information is displayed below the window
-* Random colors will fill some/all of the screen when starting/stopping RaSCSI and/or adding/removing the PowerView device
-* There may be a 1 pixel wide "tail" to the right of the cursor
+* If you re-start the PowerView emulation, you need to change resolution/color depth OR reboot the host. Right now, the emulation only detects color depth and resolution upon a change (or during boot-up). 
 
 
 # Background
