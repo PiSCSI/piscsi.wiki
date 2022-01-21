@@ -1,10 +1,10 @@
 # Beta Version Quickstart
 
 * You'll need to install the [PowerView Drivers](https://macintoshgarden.org/apps/radius-powerview-driver-101) on your Mac
-** [Other Versions](https://www.macintoshrepository.org/27766-powerview) are available to try as well. Version 1.01 is what the developer is using to test.
+* [Other Versions](https://www.macintoshrepository.org/27766-powerview) are available to try as well. Version 1.01 is what the developer is using to test.
 * The current beta of the Powerview emulation takes over the HDMI output of the Raspberry Pi
-** You won't be able to use the HDMI output for a console, so make sure you have SSH set up
-** Make sure you're using a monitor/display with a resolution higher than 1024x768 (even though the PowerView can only display 800x600)
+* You won't be able to use the HDMI output for a console, so make sure you have SSH set up
+* Make sure you're using a monitor/display with a resolution higher than 1024x768 (even though the PowerView can only display 800x600)
 * The web interface will NOT work with this feature branch (yet)
 * To use this branch, perform the following:
 ```
