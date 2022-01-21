@@ -256,6 +256,11 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |✅
 |
 |-
+|Sun SPARCstation IPC
+|✅
+|✅ ([https://github.com/akuker/RASCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
+|21.12.1
+|-
 |Sun SPARCStation 5/10
 |✅
 |✅
