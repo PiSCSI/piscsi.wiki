@@ -43,7 +43,7 @@ Run the configure script with the following parameters, then compile and install
 
 ```
 $ ./bootstrap
-$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --disable-zeroconf --disable-quota --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
+$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
 ```
