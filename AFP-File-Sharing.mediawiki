@@ -18,7 +18,7 @@ The following process has been automated through the ''easyinstall.sh'' script. 
 $ sudo apt install libssl-dev libdb-dev libcups2-dev autotools-dev automake libtool
 ```
 
-Note that libcups is required only for CUPS support. If you don't need an AppleTalk printer server, you can omit ''libcups2-dev''.
+Note that libcups (and libavahi) is required for CUPS and zeroconf support. If you don't need an AppleTalk printer server, or service discovery on Mac OS X, you can omit ''libcups2-dev''.
 
 We will use a release from the Netatalk 2.2 codebase in this guide, since AFP support was deprecated in Netatalk 3.x in favor of Apple's more recent file sharing standards. Netatalk supports both AFP over DDP (AppleTalk) as well as AFP over TCP for later versions of classic Mac OS that has a TCP/IP stack.
 
@@ -43,7 +43,7 @@ Run the configure script with the following parameters, then compile and install
 
 ```
 $ ./bootstrap
-$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
+$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --enable-zeroconf --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
 ```
