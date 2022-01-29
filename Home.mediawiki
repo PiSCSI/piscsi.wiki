@@ -62,11 +62,14 @@ The purpose of this repository is to take the awesome work by GIMONS and build u
 
 RaSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/akuker/RASCSI/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
-[https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30]
+== Select Tutorial Videos ==
+Warning: Older videos may contain outdated information, since RaSCSI is a rapidly developing project.
 
-[https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of RaSCSI assembly]
-
-[https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using RaSCSI on VAXstation / Alphaserver]
+* [https://www.youtube.com/watch?v=-qRG-0Pne-I The Macintosh Librarian tutorial and demonstration on a Color Classic] (Dec 30, 2021)
+* [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using RaSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
+* [https://www.youtube.com/watch?v=Pat42MNRhhA Mac84 tutorial and DaynaPORT Ethernet interface how-to] (Jul 31, 2021)
+* [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30] (Oct 11, 2020)
+* [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of RaSCSI assembly] (Oct 10, 2020)
 
 = Project Comparison =
 {|class="wikitable"
