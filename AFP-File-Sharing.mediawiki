@@ -6,7 +6,7 @@ As of RaSCSI 21.11.1, the RaSCSI Web Interface has integration with Netatalk bui
 
 [[images/rascsi-appleshare.png|thumb|150px]]
 
-'''Note:''' The AppleTalk/DDP protocol is known to work poorly over wifi, unless you're using an Apple branded wifi router or one that explicitly supports it. In addition, we have had mixed success with Netatalk running in parallel with RaSCSI on a Pi Zero W. It may work acceptably well, or you may experience unrecoverable packet loss.
+'''Note:''' The AppleTalk/DDP protocol is known to work poorly over a wifi AP, unless you're using an Apple branded wifi router or one that explicitly supports it.
 
 = Installation =
 
