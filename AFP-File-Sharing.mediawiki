@@ -209,13 +209,13 @@ In Basilisk II, make sure you configure the emulator with the ''slirp'' network 
 = Print Server =
 Netatalk provides an AppleTalk compatible printer server daemon called papd. It can leverage the CUPS backend to share both modern printers with vintage Macs, as well as vintage AppleTalk printers with modern computers.
 
-First of all, make sure Netatalk was configured with ```--enable-cups``` during the Install steps above. Secondly, install the CUPS backend on your system.
+First of all, make sure Netatalk was configured with ``` --enable-cups ``` during the Install steps above. Secondly, install the CUPS backend on your system.
 
 ```
 $ sudo apt install cups
 ```
 
-This guide will not cover all scenarios for setting up CUPS, since CUPS's own documentation should serve this purpose. However, I will cover some key steps and caveats that are specific to the Netatalk setup.
+This guide will not cover all scenarios for setting up CUPS, since [http://www.cups.org/doc/admin.html CUPS's own documentation] should serve this purpose. However, I will cover some key steps and caveats that are specific to the Netatalk setup.
 
 Once you have installed CUPS packages and started the daemons, or enabled the systemd services for CUPS (including the cups-browsed web interface, for convenience), you will want to add yourself to the CUPS admin group, and set a few options to make remote administration possible. Skip these steps if you want a more secure setup.
 
