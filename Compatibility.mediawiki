@@ -281,6 +281,11 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |✅
 |
 |-
+|Silicon Graphics Indigo2 IP22
+|✅
+|✅
+|
+|-
 |Tested something else?
 |Add it Here
 | 
