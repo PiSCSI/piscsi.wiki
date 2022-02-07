@@ -169,7 +169,7 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |Atari ST/STE ACSI, HDDRIVER 11
 |✅
 |✅
-|21.10.01
+|21.10.01, ICD compatible since 22.02.01
 |-
 |Atari Falcon SCSI, HDDRIVER 11
 |✅
