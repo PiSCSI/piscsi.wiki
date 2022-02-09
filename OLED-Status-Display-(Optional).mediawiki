@@ -53,7 +53,7 @@ You will need to solder a pin header on your OLED board (if it didn't come with 
 
 You can use the ''easyinstall.sh'' script to automatically install the OLED Display software.
 
-Below follows the manual steps to install it. This example uses the system Python3, and not the virtualized venv Python environment (unlike what easyinstall.sh does.)
+Below follows the manual steps to install it.
 
 * Install required packages
   sudo apt install python3-pip python3-pil python3-venv libjpeg-dev libpng-dev libopenjp2-7-dev i2c-tools -y
@@ -77,6 +77,11 @@ Below follows the manual steps to install it. This example uses the system Pytho
 * Clone the RaSCSI git repository and install RaSCSI (if you haven't already, follow the [[setup instructions]])
 * Install python libraries
   cd ~/RASCSI/python/oled
+* Make a virtual environment called venv
+  python3 -m venv venv
+* Activate the newly created environment
+  source venv/bin/activate
+* Install the dependencies
   sudo pip3 install -r requirements.txt
 * Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
   PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py
