@@ -31,4 +31,4 @@
     * [Radius Power View Commands](./Radius-PowerView-Commands)
   * [Iomega Floptical](./Iomega-Floptical)
   * [X68000](./X68000)
-  * [Rules for adding new device types](./Adding-Devices)
+  * [Rules for adding new device types](./rules-for-adding-new-device-types)
