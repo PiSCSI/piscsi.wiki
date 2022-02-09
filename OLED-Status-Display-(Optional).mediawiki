@@ -74,42 +74,47 @@ Below follows the manual steps to install it. This example uses the system Pytho
   50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
   60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
   70: -- -- -- -- -- -- -- -- 
-* Install python libraries
-  sudo pip3 install adafruit-circuitpython-ssd1306
 * Clone the RaSCSI git repository and install RaSCSI (if you haven't already, follow the [[setup instructions]])
+* Install python libraries
+  cd ~/RASCSI/python/oled
+  sudo pip3 install -r requirements.txt
 * Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
-  cd ~/RASCSI/oled_monitor
-  python3 rascsi_oled_monitor.py
+  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py
 * Or, so start with the display rotated 0 degrees and 64px vertical resolution:
-  python3 rascsi_oled_monitor.py 0 64
+  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py --rotation 0 --height 64
 
 '''Note:''' The script takes exactly two positional parameters: Rotation and vertical resolution. Rotation can be one of 0 or 180 degrees. Vertical resolution can be one of 32 or 64 pixels. You have to pass both to take effect. Without parameters, the script will default to 180 degrees rotation and 32px vertical resolution.
 
 === Create a systemd service to automatically run ===
 
 Copy the systemd service description file using the following command:
- sudo cp ~/RASCSI/src/oled_monitor/monitor_rascsi.service /etc/systemd/system/
+ sudo cp ~/RASCSI/python/oled/service-infra/rascsi-oled.service /etc/systemd/system/
 
 After you've installed the monitor_rascsi.service file, you'll need to enable it with the following command:
- sudo systemctl enable monitor_rascsi.service
+ sudo systemctl enable rascsi-oled.service
 
 ''Note: If you modify the monitor_rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
 
 You can start the service (without rebooting) using the following command:
- sudo systemctl start monitor_rascsi.service
+ sudo systemctl rascsi-oled.service
 
-When you run 'systemctl status monitor_rascsi.service', it should be reported that the RaSCSI Monitor is Loaded and Active:
-  pi@rascsi:~/RASCSI/src/oled_monitor $ sudo systemctl status monitor_rascsi.service 
-  ● monitor_rascsi.service - Monitor RaSCSI service
-     Loaded: loaded (/etc/systemd/system/monitor_rascsi.service; enabled; vendor preset: enabled)
-     Active: active (running) since Fri 2020-07-10 12:21:08 CDT; 3s ago 
-   Main PID: 14017 (rascsi_oled_mon)
-      Tasks: 1 (limit: 4915)
-     Memory: 5.5M
-     CGroup: /system.slice/monitor_rascsi.service
-              14017 /usr/bin/python /usr/local/bin/rascsi_oled_monitor.py
-  Jul 10 12:21:08 rascsi systemd[1]: Started Monitor RaSCSI service.
+When you run 'systemctl status rascsi-oled.service', it should be reported that the RaSCSI Monitor is Loaded and Active:
+```
+pi@rascsi:~/RASCSI/python/oled $ sudo systemctl status rascsi-oled.service
+● rascsi-oled.service - RaSCSI-OLED service
+   Loaded: loaded (/etc/systemd/system/rascsi-oled.service; disabled; vendor preset: enabled)
+   Active: active (running) since Wed 2022-02-09 15:29:00 CET; 49s ago
+ Main PID: 13827 (bash)
+    Tasks: 2 (limit: 877)
+   CGroup: /system.slice/rascsi-oled.service
+           ├─13827 bash /home/pi/RASCSI/python/oled/start.sh
+           └─13845 python3 src/rascsi_oled_monitor.py
 
+feb 09 15:29:00 rascsi systemd[1]: Started RaSCSI-OLED service.
+feb 09 15:29:22 rascsi RASCSIMON[13827]: Starting OLED Screen...
+feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen rotation parameter given; falling back to the default.
+feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen height parameter given; falling back to the default.
+```
 = Additional Details =
 * Adafruit introduction to SSD1306 OLED displays: [https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black]
 * Adafruit library used for this python script: [https://github.com/adafruit/Adafruit_Python_SSD1306]
