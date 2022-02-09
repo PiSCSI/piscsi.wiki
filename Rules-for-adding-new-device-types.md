@@ -7,3 +7,5 @@ Steps for adding a new device type:
 3. Add code to handle (return) the device type properties to the RascsiReponse class.
 4. Add the device-type specific implementation in new .cpp/.h files.
 5. Update the manpages.
+
+Devices should only inherit from the Disk class if they make use of images files. Otherwise they cannot be disks.
