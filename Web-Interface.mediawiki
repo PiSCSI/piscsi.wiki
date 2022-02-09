@@ -43,14 +43,14 @@ Once done, save your changes and exit.
 This expects that you have checked out the RaSCSI code to ~/RASCSI as the pi user.
 
 ```
-protoc -I=/home/pi/RASCSI/src/raspberrypi --python_out=/home/pi/RASCSI/src/web rascsi_interface.proto
+protoc -I=/home/pi/RASCSI/src/raspberrypi --python_out=/home/pi/RASCSI/python/web/src rascsi_interface.proto
 ```
 
 '''5.''' Create the new service
 
 ```
-    sudo cp -f ~/RASCSI/src/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
-    sudo cp -f ~/RASCSI/src/web/service-infra/502.html /var/www/html/502.html
+    sudo cp -f ~/RASCSI/python/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
+    sudo cp -f ~/RASCSI/python/web/service-infra/502.html /var/www/html/502.html
 
     sudo cp ~/RASCSI/src/web/service-infra/rascsi-web.service /etc/systemd/system/rascsi-web.service
     sudo systemctl daemon-reload
@@ -97,7 +97,7 @@ chmod -R 775 ~/.config/rascsi
 If you are not using the rascsi-web service, or have stopped the service, you can launch the Web Interface manually like this:
 
 ```
-cd ~/RASCSI/src/web
+cd ~/RASCSI/python/web
 ./start.sh
 ```
 
