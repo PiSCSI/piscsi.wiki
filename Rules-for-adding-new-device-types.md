@@ -9,4 +9,4 @@ Steps for adding a new device type:
 5. Verify that _rasctl -s_ reports the correct device type properties.
 6. Update the manpages.
 
-Devices should only inherit from the Disk class if they make use of image files. Only devices backed by image files can be disks. Otherwise the Device class should be the superclass.
+Devices should inherit from the PrimaryDevice or ModeSenseDevice classes. Only devices backed by image files should inherit from the Disk class.
