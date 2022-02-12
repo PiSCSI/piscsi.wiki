@@ -152,8 +152,8 @@ Switched by `PI-IND`:
 
 LS, LVTH, LVT, AHCT, F, AHC, ALS, F, ABT, HCT, 
 
-| Families	| Voltage| Process  | Bus-Hold |Series Damping | Resistors | IOFF | Schmitt Triggers |Overvoltagetolerant Inputs| Power-off Output Disable | Power-up 3-State|
-|---------------|--------|----------|---|---|---|---|---|---|---|
+| Families      | Voltage| Process  | Bus-Hold | Series Damping Resistors | IOFF F (Partial Power Down)| Schmitt Triggers | Overvoltagetolerant Inputs | Power-off Output Disable  | Power-up 3-State |
+| ------------- | ------ | -------- |---|---|---|---|---|---|---|
 | ABT		| 5	 | Bi-CMOS  | X | X |   |   |   | X | X |
 | AHC		| 3.3, 5 | CMOS     |   |   |   |   | X | X |   |
 | AHCT/HCT	| 5	 | CMOS     |   |   |   |   | X | X |   |
@@ -163,45 +163,11 @@ LS, LVTH, LVT, AHCT, F, AHC, ALS, F, ABT, HCT,
 | LVT/LVTH *	| 3.3	 | Bi-CMOS  | X | X | X |   |   | X | X |
 
 
-
-
-| Families	| Bus-Hold |Series Damping | Resistors | IOFF | Schmitt Triggers |Overvoltagetolerant Inputs| Power-off Output Disable | Power-up 3-State|
-|---------------|----------|---------------|-----------|------|------------------|--------------------------|--------------------------|------------------|
-| ABT		|
-| AHC		|
-| AHCT/HCT	|
-| ALS		|  
-| F		|
-| LS		|
-| | 
-
 * LVT/LVTH: The original LVT devices had the bus-hold feature. The LVTH replacements for these devices not only have bus hold, but also
 have the High-Impedance State During Power Up and Power Down feature
 
 
 
-
-Encoders/
-Decoders
-Digital Comp/
-Parity Gen.
-Gates
-Transceivers
-Level Translators
-Phase Lock Loops
-Bus-Hold
-Series Damping
-Resistors
-IOFF (Partial
-Power Down)
-Schmitt Triggers
-Overvoltagetolerant Inputs
-Power-off
-Output Disable
-Power-up 3-State
-Bipolar
-CMOS
-B
 
 
 ## What about NTS0104?
