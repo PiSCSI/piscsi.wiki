@@ -3,7 +3,7 @@ The original RaSCSI uses the [SN74LS641](https://www.ti.com/lit/ds/symlink/sn74l
 
 | Product | Chip and Datasheet | Cost ($) | Qty needed | Notes |
 | - | - |  - |  - |  - | 
-| RaSCSI Original Version | [SN74LS641-1](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D) | 3.30 |  4 |  VCC is 5v |
+| RaSCSI Original Version | [SN74LS641-1](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D) | [$3.66 US](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D)|  4 |  VCC is 5v |
 | [Scuznet](https://github.com/saybur/scuznet) | [SN74LVTH126DR](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVTH126DR/?qs=sGAEpiMZZMtYFXwiBRPs0%252b5WI0cyeyLc) |  0.64 |  4 |  - | 
 | Scsi2SD - According to [LC-SCSI](https://github.com/pgodwin/LC-SCSI/wiki) | [SN74LVT245B](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVT245BPWR?qs=afYny40WCj1v38f4br9Q%2Fg%3D%3D), [Data Sheet](https://www.ti.com/lit/ds/symlink/sn74lvt245b.pdf) |  0.90 |  4 |  VCC is 3.3v | 
 | Scsi2SD V5.1 (2018d) | SN74LVT125 [SOIC-14](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVT125DR?qs=6gY4t2uohMwiYO%252BkwyNnEQ%3D%3D), [TSSOP-14](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LVT125PWR?qs=%252BWCn1GN4mVw7a5M8tQ6X9A%3D%3D), [Data Sheet](https://www.ti.com/lit/ds/symlink/sn74lvt125.pdf) | 0.87 | ? | "3.3V ABT Quadruple Bus Buffer with 3-state outputs"
