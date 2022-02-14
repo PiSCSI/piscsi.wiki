@@ -1,0 +1,75 @@
+# Overview
+
+You can optionally attach the RaSCSI Control Board to your RaSCSI pHAT. It's designed to be used for a minimal hardware-based UI for RaSCSI which sits on top of the full-size pHat or RaSCSI Zero board and it's made to match the RaSCSI Zero size and holes. The RaSCSI Control Board communicates with the Pi through the I2C bus. It features an OLED display, two buttons and a rotary encoder. The RaSCSI Control Board is used along with the RaSCSI Control Board software (ctrlboard) which **is/will be** bundled with RaSCSI.
+
+<img src="https://user-images.githubusercontent.com/884834/153959141-000e0f48-17de-4a7a-8e25-10d064f46a29.jpg" height="450">
+
+The RaSCSI Control Board software currently covers the following functionality:
+* Attaching/Inserting/Detaching/Ejecting disk images to the SCSI slots.
+* Displaying information about the attached/inserted disk images.
+* Loading Profiles
+* Shutting down the Pi
+
+# Usage
+
+The UI navigation is simple and is entirely based on the rotary encoder. The software is essentially consists of three navigation layers:
+
+* The SCSI slot screen
+* The slot action menu
+* Follow-up menus to the slot action menus.
+
+In each screen, the first menu entry is always "return" which allows you to go back to the previous menu navigation layer.
+
+In addition, there are two buttons on the Control Board. The actions on these buttons are currently fixed and preconfigured. Both buttons open a cycle menu that allows to cycle between multiple entries by pressing the buttons multiple times. The first cycle entry is always "Return ->" which prevents accidental button actions. If a cycling selection isn't changed for 3 seconds, the selected entry is chosen.
+
+* Button 1 (top button): Load Profile
+* Button 2 (bottom button): Shutdown
+
+## SCSI Slot Screen
+
+When the software loads, a screen with the 7 SCSI slots is shown with possible. By pressing the rotary encoder on a SCSI slot, the slot is selected for the slot action menu.
+
+## Slot Action Menu
+
+In the slot action menu, the following actions can be performed:
+
+* Attach/Insert: inserts/Attaches an image. When selected, a follow-up menu opens where the image to attach/insert can be chosen.
+* Detach/Eject: detached/ejects an image from a slot. When selected, the current image on the chosen slot is detached/ejected. If an image is ejected, it is detached when performed a second time on an empty drive.
+* Info: displays information such as ID, LUN, filename, image type etc. of the image on the selected slot. On empty slots, only "Return" is shown.
+* Load profile: opens a follow-up menu with the profiles stored in the RaSCSI web interface. When a profile is selected, it is loaded.
+* Shutdown: When selected, the Raspberry Pi performs a graceful shutdown.
+
+# Hardware Assembly
+
+There are two assembly variants of the control board:
+* Variant 1: the RaSCSI hat, either the full-size one or the Zero hat, must have stacking headers installed for this variant. If the RaSCSI hat has those GPIO stacking headers soldered, it's possible install a female GPIO pin header on P1 to connect the control board to the RaSCSI hat.
+* Variant 2: if the RaSCSI hat does not have stacking headers installed, female 2.54mm pin header sockets must be installed on the RaSCSI full-size hat J3 and J4. The RaSCSI Zero hat cannot be used with Variant 2 as the necessary pin on J4 does not exist.
+
+The control board contains 0805 SMD components as well as a 16TSSOP IC. Hence, not everyone might feel comfortable soldering these surface-mount components. Assembly files for JLCPCB can be found in the GIT repository under hw/ctrl_board_v1p5/gerbers: ctrl_board_bottom-pos.csv (CPL File) as well as ctrl_board_jlcpcb_bom.csv (BOM File). Make sure to select assembly of the bottom side for the assembly service.
+
+| Quantity | Label   | Description                                           | Link |
+|----------|---------|-------------------------------------------------------|------|
+|  13      | R1-R13  | 10k 0805 resistors                                    |      |
+|  1       | C1      | 100nF 0805 ceramic capacitor                          |      |
+|  2       | SW1,SW2 | 4 pin push button 6x6mm                               |      |
+|  1       | SW4     | Rotary encoder 15x12mm with push button               |      |
+|  1       | J2      | 0.96" I2C SSD1306 128x64 pixel OLED                   |      |
+|  1       | U1      | PCA9554APW,118 I2C I/O Expander 16TSSOP               |      |
+|          |         |                                                       |      |
+|  1       | P1      | Variant 1: GPIO pin header female                     |      |
+|  1       | J4      | Variant 2: 2 pin 2.54mm pin header aux GPIO connector |      |
+|  1       | J1      | Variant 2: 4 pin 2.54mm pin header RaSCSI connector   |      |
+
+Additional notes for the assembly.
+* For variant 2, JP4 needs to be solder-bridged.
+* For the RaSCSI control board hat to sit tight and stable, it's useful (or let's rather say essential) to install four M2.5 spacers between the RaSCSI hat and the control board hat.
+
+# Hardware Installation
+
+No matter what the chosen variant is, the control board hat usually sits on top of the RaSCSI hat. There might be custom case or enclosure designs that require a cable between the RaSCSI hat and the control board, for example, when the control board is installed in a 19" casing or similar.
+
+# Software Installation
+
+
+# Additional Details
+
