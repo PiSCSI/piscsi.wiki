@@ -104,7 +104,7 @@ If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
 ```
 cd ~/RASCSI
 sudo systemctl stop rascsi
-git fetch --all
+git pull
 cd ~/RASCSI/src/raspberrypi 
 make clean
 make all CONNECT_TYPE=FULLSPEC
@@ -118,7 +118,7 @@ If you have the '''STANDARD''' board (version 1.6 or older) use this...
 ```
 cd ~/RASCSI
 sudo systemctl stop rascsi
-git fetch --all
+git pull
 cd ~/RASCSI/src/raspberrypi 
 make clean
 make all CONNECT_TYPE=STANDARD
