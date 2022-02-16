@@ -102,7 +102,7 @@ Warning: Older videos may contain outdated information, since RaSCSI is a rapidl
 |English
 |-
 |Primary target systems
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]<br />
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs],<br />
 [https://en.wikipedia.org/wiki/Atari_ST Atari 16/32 Bit Computers]
 |[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
