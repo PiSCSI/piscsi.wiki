@@ -37,6 +37,36 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |Added optional high-density connector for PowerBooks and [https://en.wikipedia.org/wiki/Berg_connector Berg] power connector.
 |}
 
+= RaSCSI Target Board =
+The RaSCSI Target Board is a minimal spec , low component count DIY version intended for enclosed applications ( external scsi housings etc. )
+
+* Low component count
+* 50 pin ribbon connector only
+* No Parity
+* No Termination
+{| class="wikitable"
+! scope="col"| RaSCSI Hw Version
+! scope="col"| Connection Type
+! scope="col"| Tested and working?
+! scope="col"| Schematic
+! scope="col"| Gerbers
+! scope="col"| Comments
+|-
+|[https://www.levosretrocomputerprojects.co.uk/index.php/rascsi/rascsi-target-board]
+|STANDARD spec ( Target only )
+|YES
+|
+|
+|No major issues.
+|-
+|
+|
+|
+|
+|
+|
+|}
+
 = RaSCSI Zero =
 The RaSCSI Zero is a compact version of the RaSCSI board that is intended for use with the Raspberry Pi Zero family. Differences from the Full Sized RaSCSI include:
 * Only has DB-25 connector. No ribbon cable connector.
