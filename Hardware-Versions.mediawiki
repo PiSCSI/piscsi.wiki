@@ -57,7 +57,7 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 |[https://www.levosretrocomputerprojects.co.uk/index.php/rascsi/rascsi-target-board Alan Leverett v1.0]
 |STANDARD spec<br> ( Target only )
 |YES
-|
+|[https://levosretrocomputerprojects.co.uk/images/RaSCSI/min-spec.png PNG]
 |[https://www.pcbway.com/project/shareproject/RaSCSI_Target_Board_e1f340ee.html PCBWay]
 |No major issues.
 |-
