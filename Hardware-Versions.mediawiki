@@ -44,6 +44,8 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 * 50 pin ribbon connector only
 * No Parity
 * No Termination
+* Intended for DIY
+
 {| class="wikitable"
 ! scope="col"| RaSCSI Hw Version
 ! scope="col"| Connection Type
