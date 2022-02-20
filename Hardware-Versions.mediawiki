@@ -38,8 +38,8 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 |}
 
 = RaSCSI Target Board =
-The RaSCSI Target Board is a minimal spec , low component count DIY version intended for enclosed applications ( external scsi housings etc. )<br>
-[[https://levosretrocomputerprojects.co.uk/images/RaSCSI/20220219_144152.jpg | width=200px]]
+The RaSCSI Target Board is a minimal spec , low component count DIY version intended for enclosed applications ( external scsi housings etc. )<br><br>
+[[https://levosretrocomputerprojects.co.uk/images/RaSCSI/20220219_144152.jpg | width=300px]]
 * Low component count
 * 50 pin ribbon connector only
 * No Parity
