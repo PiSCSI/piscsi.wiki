@@ -39,6 +39,11 @@ In the slot action menu, the following actions can be performed:
 * Load profile: opens a follow-up menu with the profiles stored in the RaSCSI web interface. When a profile is selected, it is loaded.
 * Shutdown: When selected, the Raspberry Pi performs a graceful shutdown.
 
+## Screensaver and auto-refresh
+The screen of the menu automatically goes blank after 25 seconds. The menu can be woken up again by pushing a button or moving the rotary encoder.
+
+The SCSI ID list is refreshed every 6 seconds when active in case things are changed in the Web interface.
+
 # Hardware Assembly
 
 There are two assembly variants of the control board:
@@ -70,6 +75,14 @@ No matter what the chosen variant is, the control board hat usually sits on top 
 
 # Software Installation
 
+The installation of the Control Board UI is integrated into easyinstall.sh as as separate installation option under experimental features. It is declared experimental as it hasn't been widely tested by end users yet. However, the UI has been tested on multiple raspberry pi devices and should work fine for most. At some point in the future, it will probably be merged with the RASCSI OLED service.
+
+Please note that the installation of the Control Board UI automatically disables the rascsi-oled service and vice-versa as only one of them can be active at the same time.
+
+The easyinstall.sh script also takes care of detecting your Raspberry Pi model and automatically enabling i2c and adjusting i2c baudrates that worked well during tests.
 
 # Additional Details
 
+* The Control Board UI cannot be used with an OLED alone. The complete RaSCSI Control Board hardware with OLED, rotary encoder and two buttons is required. The Control Board UI detects on startup whether all necessary devices are present.
+* The Control Board UI currently requires and SSD1306 128x64 display. While the Control Board UI generally supports different displays (such as SH1106) and resolutions, this is currently not enabled and accessible for users.
+* On Pi 3, Pi Zero 2 and Pi 4 models, transition animations are enabled. For smaller/older models, animations are disabled.
