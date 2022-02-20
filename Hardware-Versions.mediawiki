@@ -58,7 +58,7 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 |STANDARD spec<br> ( Target only )
 |YES
 |
-|
+|[https://www.pcbway.com/project/shareproject/RaSCSI_Target_Board_e1f340ee.html PCBWay]
 |No major issues.
 |-
 |
