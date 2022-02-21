@@ -139,6 +139,20 @@ on the RaSCSI board.
 |[[images/assembly/RaSCSI_Options.png]]
 |}
 
+
+
+
+{|
+|<PRE>
+
+As a general convention, the FEMALE socket is usually pointing down and the MALE pins are pointing up.
+
+</PRE>
+|[[https://user-images.githubusercontent.com/34318535/154880911-60ac03dd-ab4c-47fb-96e7-a8933c5d99f8.png]]
+|}
+
+
+
 = Assembly Instructions =
 
 {|
