@@ -272,11 +272,14 @@ The board should look similar to this.
 |}
 
 == Correction for issue # 672 ==
-{|
-| There is a potential issue with the RaSCSI board versions 2.4 and 2.5 when it is assembled with the DB-25 connector. If you are installing the DB-25 connector on your board, it is highly recommended that you make a small "cut" on your board. Over time, it appears that the DB-25 shield will wear through the solder mask and may come into contact with the 5v signal right below it. This essentially shorts 5v to Ground. Making this small cut will prevent this from happening.
+
+There is a potential issue with the RaSCSI board versions 2.4 and 2.5 when it is assembled with the DB-25 connector. If you are installing the DB-25 connector on your board, it is highly recommended that you make a small "cut" on your board. Over time, it appears that the DB-25 shield will wear through the solder mask and may come into contact with the 5v signal right below it. This essentially shorts 5v to Ground. Making this small cut will prevent this from happening.
 
 https://github.com/akuker/RASCSI/issues/672
 
+
+{|
+|
 A short video on how to cut a trace on a circuit board is available here:
 https://www.youtube.com/watch?v=hT41OF4UX6Y
 
@@ -284,7 +287,7 @@ Use a razor blade or exacto knife to cut the copper trace under the green solder
 
 (Make sure there is no power applied to the RaSCSI board.)
 
-|[[images/assembly/issue_672_workaround.png | width = 500px]]
+|[[images/issue_672_workaround.png | width = 500px]]
 |}
 
 == Solder DB-25 and 50 pin SCSI connectors ==
