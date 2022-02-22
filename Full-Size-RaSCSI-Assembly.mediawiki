@@ -280,14 +280,13 @@ https://github.com/akuker/RASCSI/issues/672
 
 {|
 |
-A short video on how to cut a trace on a circuit board is available here:
-https://www.youtube.com/watch?v=hT41OF4UX6Y
-
 Use a razor blade or exacto knife to cut the copper trace under the green solder mask on the top of the RaSCSI board. 
-
+<BR><BR>
 (Make sure there is no power applied to the RaSCSI board.)
-
-|[[images/issue_672_workaround.png | width = 500px]]
+<BR><BR>
+A short video on how to cut a trace on a circuit board is available here:<BR>
+https://www.youtube.com/watch?v=hT41OF4UX6Y<BR>
+|[[images/issue_672_workaround.png]]
 |}
 
 == Solder DB-25 and 50 pin SCSI connectors ==
