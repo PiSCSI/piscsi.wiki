@@ -52,18 +52,25 @@ There are two assembly variants of the control board:
 
 The control board contains 0805 SMD components as well as a 16TSSOP IC. Hence, not everyone might feel comfortable soldering these surface-mount components. Assembly files for JLCPCB can be found in the GIT repository under hw/ctrl_board_v1p5/gerbers: ctrl_board_bottom-pos.csv (CPL File) as well as ctrl_board_jlcpcb_bom.csv (BOM File). Make sure to select assembly of the bottom side for the assembly service.
 
-| Quantity | Label   | Description                                           | Link |
-|----------|---------|-------------------------------------------------------|------|
-|  13      | R1-R13  | 10k 0805 resistors                                    |      |
-|  1       | C1      | 100nF 0805 ceramic capacitor                          |      |
-|  2       | SW1,SW2 | 4 pin push button 6x6mm                               |      |
-|  1       | SW4     | Rotary encoder 15x12mm with push button               |      |
-|  1       | J2      | 0.96" I2C SSD1306 128x64 pixel OLED                   |      |
-|  1       | U1      | PCA9554APW,118 I2C I/O Expander 16TSSOP               |      |
-|          |         |                                                       |      |
-|  1       | P1      | Variant 1: GPIO pin header female                     |      |
-|  1       | J4      | Variant 2: 2 pin 2.54mm pin header aux GPIO connector |      |
-|  1       | J1      | Variant 2: 4 pin 2.54mm pin header RaSCSI connector   |      |
+The URLs provided are just examples.
+
+| Quantity | Label   | Description                                                        | Link |
+|----------|---------|--------------------------------------------------------------------|------|
+|  13      | R1-R13  | 10k 0805 resistors                                                 |      |
+|  1       | C1      | 100nF 0805 ceramic capacitor                                       |      |
+|  2       | SW1,SW2 | 4 pin push button 6x6mm                                            |      |
+|  1       | SW4     | [Rotary encoder 15x12mm with push button][encoder]                 |      |
+|  1       | J2      | 0.96" I2C SSD1306 128x64 pixel OLED                                |      |
+|  1       | U1      | [PCA9554APW,118 I2C I/O Expander 16TSSOP][pca9554]                 |      |
+|          |         |                                                                    |      |
+|  1       | P1      | Variant 1: [GPIO pin header female][gpio]                          |      |
+|  1       | J4      | Variant 2: [2 pin 2.54mm pin header aux GPIO connector][pinheader] |      |
+|  1       | J1      | Variant 2: [4 pin 2.54mm pin header RaSCSI connector][pinheader]   |      |
+
+[pca9554]: https://www.digikey.com/en/products/detail/nxp-usa-inc/PCA9554APW-118/1157073
+[encoder]: https://www.digikey.com/en/products/detail/bourns-inc/PEC11L-4120F-S0020/4699171
+[gpio]: https://www.lcsc.com/product-detail/Female-Headers_BOOMELE-Boom-Precision-Elec-C50982_C50982.html
+[pinheader]: https://www.lcsc.com/product-detail/Pin-Headers_BOOMELE-Boom-Precision-Elec-C2337_C2337.html
 
 Additional notes for the assembly.
 * For variant 2, JP4 needs to be solder-bridged.
