@@ -217,11 +217,11 @@ $ sudo apt install cups
 
 This guide will not cover all scenarios for setting up CUPS, since [http://www.cups.org/doc/admin.html CUPS's own documentation] should serve this purpose. However, I will cover some key steps and caveats that are specific to the Netatalk setup.
 
-Once you have installed CUPS packages and started the daemons, or enabled the systemd services for CUPS (including the cups-browsed web interface, for convenience), you will want to add yourself to the CUPS admin group, and set a few options to make remote administration possible. Skip these steps if you want a more secure setup.
+Once you have installed CUPS packages and started the daemons, or enabled the systemd services for CUPS (including the cups-browser web interface, for convenience), you will want to add yourself to the CUPS admin group, and set a few options to make remote administration possible. Skip these steps if you want a more secure setup.
 
 ```
 $ sudo usermod -a -G lpadmin $USER
-$ cupsctl --share-printers --remote-admin WebInterface=yes
+$ cupsctl --remote-admin WebInterface=yes
 ```
 
 You may want to tweak the settings in '''/etc/cups/cupsd.conf''' to suite your environment, and tastes. Two recommended tweaks are to enable log rotation, and to disable the indefinite storing of print jobs, to avoid continuous increase in disk space taken up.
