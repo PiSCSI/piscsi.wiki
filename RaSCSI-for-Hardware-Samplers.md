@@ -422,8 +422,8 @@ Synclavier|ver|-|-|Not tested
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 A3000|ver|-|-|Working
-A4000/A5000|ver|-|-|Not tested
-EX5|ver|-|-|Not tested
+A4000/A5000|ver|-|-|A4000 working
+EX5/EX5R|ver|-|-|EX5R working
 RS7000|v1.22|HD50|-|Working
 
 
