@@ -1,6 +1,0 @@
-## A set of RaSCSI tools for Atari 16/32 bit computers
-
-With the SCSI Printer device (SCLP) and the Host Services device (SCHS) RaSCSI supports two devices that are neither mass storage nor network devices. For both device types special free drivers for Atari 16/32 bit computers are available: The <a href="https://www.hddriver.net/en/rascsi_tools.html">RaSCSI Client Tools</a>.
-
-With these tools you can print files from the Atari via RaSCSI and set the Atari's clock based on RaSCSI's realtime clock service. In addition, you can shut down RaSCSI, e.g. as part of the Atari shutdown sequence in case you are using the MiNT operating system.
-
