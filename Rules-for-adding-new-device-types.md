@@ -1,4 +1,4 @@
-Before adding a new device check that none of the existing types is appropriate.
+Before adding a new device type check that none of the existing types is appropriate.
 
 Steps for adding a new device type:
 
