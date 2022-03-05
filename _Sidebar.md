@@ -19,7 +19,7 @@
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
   * [Vintage Web Proxy](./Vintage-Web-Proxy)
-  * [RaSCSI Client Tools for Atari Computers](./Client-Tools)
+  * [RaSCSI Client Tools for Atari Computers](./RaSCSI-Client-Tools)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)
