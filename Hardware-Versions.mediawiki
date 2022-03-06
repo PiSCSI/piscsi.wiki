@@ -35,6 +35,14 @@ The table below shows the known versions of the RaSCSI hardware, and whether it 
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]
 |Added optional high-density connector for PowerBooks and [https://en.wikipedia.org/wiki/Berg_connector Berg] power connector.
+|-
+|[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_2p5 akuker 2.5]
+|FULLSPEC<br>(Initiator or Target)
+|Yes
+|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p5/rascsi_2p5_sch.pdf PDF]<br>
+[https://github.com/akuker/RASCSI/blob/develop/hw/rascsi_2p5/rascsi_2p5.kicad_sch KiCad]
+|[https://github.com/akuker/RASCSI/blob/develop/hw/rascsi_2p5/gerbers/rascsi_2p5b_gerbers.zip Gerbers]
+|Updated to make external activity LED brighter (bypassed the extra 2k resistor)
 |}
 
 = RaSCSI Target Board =
