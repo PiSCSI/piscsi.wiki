@@ -19,6 +19,7 @@
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
   * [Vintage Web Proxy](./Vintage-Web-Proxy)
+  * [RaSCSI Control Android App](./RaSCSI-Control-Android-App)
   * [RaSCSI Client Tools for Atari Computers](./RaSCSI-Client-Tools)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
