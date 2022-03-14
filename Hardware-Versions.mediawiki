@@ -96,7 +96,7 @@ The RaSCSI Zero is a compact version of the RaSCSI board that is intended for us
 |[https://github.com/akuker/RASCSI/tree/master/hw/rascsi_zero_1p0 akuker RaSCSI Zero 1.0]
 |FULLSPEC<br>(Initiator or Target)
 |YES
-|[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/rascsi_zero_sch.pdf PDF]<br>
+|[https://github.com/akuker/RASCSI/wiki/sch/rascsi_zero_1p0_sch.pdf PDF]<br>
 [https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/rascsi_zero.sch KiCad]
 |[https://github.com/akuker/RASCSI/blob/master/hw/rascsi_zero_1p0/gerbers/gerbers_rascsi_zero_1p0.zip Gerbers]
 |No major issues.
