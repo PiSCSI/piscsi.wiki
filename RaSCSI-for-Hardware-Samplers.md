@@ -377,7 +377,7 @@ Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 EPS/EPSm|ver|DB25|-|Not working with SP-1 interface, SP-2 not untested
 EPS 16+|ver|-|-|Not tested
-ASR 10/88|ver|-|-|Not tested (most likely working, see TS-10)
+ASR 10/88|ver|-|-|Working
 ASR-X/ASR-X Pro|ver|-|-|Not tested
 TS-10/12|2.3|DB25|-|Working
 Caveats: Ensoniq CD-ROM images may need the extension .hds and be mounted as HDD images
