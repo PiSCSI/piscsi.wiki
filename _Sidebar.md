@@ -31,6 +31,7 @@
     * [Others](./Other-SCSI-Network-Cards)
   * [SCSI Video Card](./PowerView---SuperView)
     * [Radius Power View Commands](./Radius-PowerView-Commands)
+  * [SCSI Printer](./SCSI-Printer)
   * [Iomega Floptical](./Iomega-Floptical)
   * [X68000](./X68000)
   * [Rules for adding new device types](./rules-for-adding-new-device-types)
