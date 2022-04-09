@@ -34,7 +34,7 @@ Run the configure script with the following parameters, then compile and install
 
 ```
 $ ./bootstrap
-$ ./configure --enable-systemd --enable-ddp --enable-a2boot --enable-cups --enable-timelord --enable-zeroconf --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
+$ ./configure --enable-systemd --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
 ```
@@ -63,20 +63,6 @@ At the bottom of the file, comment out the '~' share (you don't want to share th
 ```
 
 Tip: You can append ''adouble:v1 volcharset:ASCII'' if you are having issues with very old versions of Mac OS.
-
-<!--
-Then edit:
-
-```
-$ sudo pico /etc/default/netatalk
-```
-
-Find the line that says '#ATALKD_RUN=no' and change it to:
-
-```
-ATALKD_RUN=yes
-```
--->
 
 Next file to edit:
 
@@ -129,7 +115,7 @@ rascsi_bridge
 == AppleTalk Support in Kernel ==
 In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. Without this kernel module, you will only be able to use Netatalk with TCP.
 
-To check if your kernel has AppleTalk support, you can issue this command and inspect the output:
+To check if your kernel has AppleTalk support, first start the atalkd daemon, then issue this command and inspect the output:
 
 ```
 $ lsmod | grep appletalk
