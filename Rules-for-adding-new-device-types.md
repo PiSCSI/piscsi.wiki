@@ -4,7 +4,7 @@ Steps for adding a new device type:
 
 1. Add the device type to the PbDeviceType enum of the protobuf definition in `rascsi_interface.proto`.
 2. Add code for creating the device type to the DeviceFactory class in `devices/device_factory.cpp`. The device instance and all device-specific properties have to be created by this class.
-3. Add the device type specific implementation in new .cpp/.h files.
+3. Add the device type specific implementation in new .cpp/.h files located in the devices folder.
 4. Ensure to initialize the device type with its device type properties.
 5. Verify that _rasctl -s_ reports the correct device type properties.
 6. Update the manpages.
