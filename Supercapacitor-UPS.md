@@ -31,6 +31,8 @@ For me, the pin names were very confusing. Here's my conversion table:
 | Pin 11 (D11) |  5                    | Pin 0                | SDA            |
 | Pin 10 (D10) |  1                    |  Reset               | Reset          |
 
+You'll need to install the [TinyWireS](https://github.com/nadavmatalon/TinyWireS) library following [these instructions](https://www.baldengineer.com/installing-arduino-library-from-github.html).
+
 # "Official" RaSCSI version
 
 For the RaSCSI, akuker will be focusing on the 12v version of Dr. Baker's UPS. A modified version of this is being designed and will be offered in the Tindie store (when it is ready). 
