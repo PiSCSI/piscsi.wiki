@@ -20,6 +20,17 @@ Note that for my initial prototype, I did not populate all of the connectors. I 
 
 For programming the ATTin85, I followed these instructions: https://create.arduino.cc/projecthub/arjun/programming-attiny85-with-arduino-uno-afb829
 
+For me, the pin names were very confusing. Here's my conversion table:
+
+| Arduino Pin  | ATtiny85 Physical Pin | ATtiny85 Logical Pin | UPS Board Name |
+| ------------ | --------------------- | -------------------- | -------------- |
+| 5v           |  8                    | Vcc                  | +5v            |
+| Gnd          |  4                    | Gnd                  | Gnd            |
+| Pin 13 (D13) |  7                    | Pin 2                | SCL            |
+| Pin 12 (D12) |  6                    | Pin 1                | VIN_Sense      |
+| Pin 11 (D11) |  5                    | Pin 0                | SDA            |
+| Pin 10 (D10) |  1                    |  Reset               | Reset          |
+
 # "Official" RaSCSI version
 
 For the RaSCSI, akuker will be focusing on the 12v version of Dr. Baker's UPS. A modified version of this is being designed and will be offered in the Tindie store (when it is ready). 
