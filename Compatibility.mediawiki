@@ -74,7 +74,7 @@ See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 |Apple Lisa 2 w/ Sun Remarketing SCSI Controller Card SRI661-SC01
 |✅
 |❌ (May work with a different ROM on the card)
-|22.04.01-dev
+|22.05.01
 |-
 |Apple Macintosh Plus
 |✅
