@@ -8,6 +8,7 @@
   * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
+  * [Control Board (Optional)](./RaSCSI-Control-Board)
   * [Troubleshooting](./Troubleshooting)
 * Documentation
   * [Hardware Versions](./Hardware-Versions)
