@@ -42,7 +42,7 @@ In the slot action menu, the following actions can be performed:
 ## Screensaver and auto-refresh
 The screen of the menu automatically goes blank after 25 seconds. The menu can be woken up again by pushing a button or moving the rotary encoder.
 
-The SCSI ID list is refreshed every 6 seconds when active in case things are changed in the Web interface.
+The SCSI ID list is refreshed every 6 seconds when active.
 
 # Hardware Assembly
 
