@@ -12,7 +12,7 @@ The RaSCSI Control Board software currently covers the following functionality:
 
 # Usage
 
-The UI navigation is simple and is entirely based on the rotary encoder. The software is essentially consists of three navigation layers:
+The UI navigation is simple and is entirely based on the rotary encoder. The software essentially consists of three navigation layers:
 
 * The SCSI slot screen
 * The slot action menu
