@@ -1,6 +1,6 @@
-At the time of writing, a SCSI printer is implemented as ''SCLP'' in develop.
+A SCSI printer is implemented as ''SCLP'' device since RaSCSI release 22.05.
 
-Device drivers for [Atari ST](https://github.com/akuker/RASCSI/wiki/RaSCSI-Client-Tools) are available.
+Device drivers for [Atari ST/TT/Falcon](https://github.com/akuker/RASCSI/wiki/RaSCSI-Client-Tools) are available.
 
 # Development Resources
 
