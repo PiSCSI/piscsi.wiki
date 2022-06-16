@@ -51,7 +51,7 @@
 - 
 
 == Want to chat? ==
-<a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
+<a href="https://discord.gg/PyS58u6">[[https://user-images.githubusercontent.com/271734/174078170-32d692fb-2dbb-4ac0-9661-5046fe7f1567.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
 
 __TOC__
 
