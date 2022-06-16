@@ -1,6 +1,6 @@
 = Creating and attaching disk images =
 
-This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [[assembly]] of your RaSCSI (if needed), have the software covered in the [[Setup Instructions]] page and connected your RaSCSI as described in the [[Connecting the RaSCSI]] instructions.  If you're starting here, consider checking those documents before proceeding.
+This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [[Full Size RaSCSI Assembly|full size]] or [[RaSCSI Zero Assembly|Zero]] assembly of your RaSCSI (if needed), have the software covered in the [[Setup Instructions]] page and connected your RaSCSI as described in the [[Connecting the RaSCSI]] instructions.  If you're starting here, consider checking those documents before proceeding.
 
 __TOC__
 
