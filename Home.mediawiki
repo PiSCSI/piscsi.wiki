@@ -51,7 +51,7 @@
 - 
 
 == Want to chat? ==
-<a href="https://discord.gg/PyS58u6">[[images/discard_logo_scaled.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
+<a href="https://discord.gg/PyS58u6">[[https://user-images.githubusercontent.com/271734/174078170-32d692fb-2dbb-4ac0-9661-5046fe7f1567.png | 100px]]</a> Join us on [https://discord.gg/PyS58u6 Discord] with questions, concerns or to just socialize with some vintage computing users.
 
 __TOC__
 
@@ -221,7 +221,7 @@ The hardware component of RaSCSI interfaces with GPIO pins on the Raspberry Pi t
 |}
 
 == Assembling your own ==
-For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[assembly]] page for instructions on building your own RaSCSI board. 
+For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[Full Size RaSCSI Assembly|full size]] or [[RaSCSI Zero Assembly|Zero]] assembly page for instructions on building your own RaSCSI board. 
 
 == Alternate Connection Method ==
 Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
