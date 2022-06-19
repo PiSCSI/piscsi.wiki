@@ -4,6 +4,8 @@ You can optionally attach the RaSCSI Control Board to your RaSCSI pHAT. It's des
 
 <img src="https://user-images.githubusercontent.com/884834/153959141-000e0f48-17de-4a7a-8e25-10d064f46a29.jpg" height="450">
 
+[Schematic](https://github.com/akuker/RASCSI/files/8936235/Control_Board_1p5_Schematic.pdf)
+
 The RaSCSI Control Board software currently covers the following functionality:
 * Attaching/Inserting/Detaching/Ejecting disk images to the SCSI slots.
 * Displaying information about the attached/inserted disk images.
