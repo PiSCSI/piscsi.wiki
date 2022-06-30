@@ -16,7 +16,7 @@ __TOC__
 = Clone & build the RaSCSI software =
 The next step is to download the RaSCSI software from GitHub and build it.
 
-'''1.''' Log into the Raspberry Pi. The default username/password are pi/raspberry. You should change the password as soon as you log in!
+'''1.''' [https://tutorials-raspberrypi.com/raspberry-pi-default-login-password/ Log into the Raspberry Pi.]
 
 '''1a.''' If you've installed Raspberry Pi OS with the desktop, open a terminal window.
 
