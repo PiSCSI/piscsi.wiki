@@ -148,25 +148,13 @@ Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
 At this point, you should be able to run the Netatalk daemons on your Pi.
 
 ```
-$ sudo systemctl start atalkd.service
+$ sudo systemctl start atalkd.service afpd.service
 ```
 
 Optional:
 ```
 $ sudo systemctl start papd.service timelord.service a2boot.service
 ```
-
-<!--
-If you configured it with --enable-debian the following management script is available.
-
-```
-$ sudo /etc/init.d/netatalk start
-```
-
-The commands stop and restart are also available for managing the service.
-
-If you want Netatalk to start up automatically on Pi boot, you can add the line above to /etc/rc.local , or another startup script of your choice.
--->
 
 == Connect with DDP (AppleTalk) ==
 AFP over DDP is plug and play, with available servers detected automatically.
@@ -176,7 +164,7 @@ On System 6.0.x and later, open up Chooser and select AppleTalk. The file server
 On Mac OS X 10.8 or earlier, open the Finder and select Network from the left drawer. The file server should be detected automatically.
 
 == Connect with TCP ==
-With AFP over TCP, you have to enter the IP address to the AFP file server manually.
+With AFP over TCP, you have to enter the IP address to the AFP file server manually in Classic Mac OS.
 
 AFP over TCP can be used on Mac OS 7.1 and later.  Mac OS 8.1 and later supports AFP over TCP out of the box, but on older versions you need to install [https://macintoshgarden.org/apps/appleshare-client-372 AppleShare Client 3.7.4] (or later.) You may also need to install [https://macintoshgarden.org/apps/open-transport-13-gold-master Open Transport 1.3] if a compatible version of OT is not already installed.
 
@@ -185,6 +173,8 @@ Note that the AppleShare Client 3.7.4 will refuse to install on a 7.1 System, so
 On classic Mac OS, open the Chooser, click on AppleTalk, and then the Server IP Address button. Enter the IP address of the Pi, then the username and password of your Pi's Linux user account.
 
 On Mac OS X 10.8 or earlier, enter the Go menu, Connect to Server, enter afp://[ip address], Connect, and then the same username and password as above.
+
+If you have configured Netatalk with support for SLP (for Mac OS X 10.0 and 10.1) or Zeroconf (for Mac OS X 10.2 or later) service discovery should work, and the file server should automatically be listed in the Network drawer.
 
 == Mac Emulators ==
 
@@ -195,7 +185,7 @@ In Basilisk II, make sure you configure the emulator with the ''slirp'' network 
 = Print Server =
 Netatalk provides an AppleTalk compatible printer server daemon called papd. It can leverage the CUPS backend to share both modern printers with vintage Macs, as well as vintage AppleTalk printers with modern computers.
 
-First of all, make sure Netatalk was configured with ``` --enable-cups ``` during the Install steps above. Secondly, install the CUPS backend on your system.
+First of all, make sure Netatalk was configured with CUPS support. Secondly, install the CUPS backend on your system.
 
 ```
 $ sudo apt install cups
@@ -278,14 +268,12 @@ TODO
 (This should be a good starting point: [https://emaculation.com/doku.php/appletalk_printserver_macos_and_osx#optional_set_up_the_print_server] )
 
 = Time Server =
-While not strictly speaking AppleTalk related, Netatalk also comes bundled with a [https://68kmla.org/bb/index.php?threads/doctorin-the-tardis-and-timelord-the-revived-appletalk-time-server.38553/ Timelord] compatible daemon that can be used to continuously synchronize vintage Macs' system clocks, enabling you to operate them without a PRAM battery, for instance.
+Netatalk also comes bundled with a [https://68kmla.org/bb/index.php?threads/doctorin-the-tardis-and-timelord-the-revived-appletalk-time-server.38553/ Timelord] compatible daemon that can be used to continuously synchronize vintage Macs' system clocks, enabling you to operate them without a PRAM battery, for instance.
 
-To use Timelord with Netatalk, you want to configure and compile it with the option '''--enable-timelord'''. Once the timelord daemon is running, you'd want to install the [https://macintoshgarden.org/apps/tardis-and-timelord Tardis Chooser extension] on your Mac and reboot. Now you should have a 'tardis' option in the Chooser, from where you can choose available time servers to sync with. The extension will automatically sync the system clock on bootup against the chosen server. 
-
-Note: The current iteration of Timelord for Netatalk reports only GMT datetime. This is a known limitation.
+Once the timelord daemon is running, you'd want to install the [https://macintoshgarden.org/apps/tardis-and-timelord Tardis Chooser extension] on your Mac and reboot. Now you should have a 'tardis' option in the Chooser, from where you can choose available time servers to sync with. The extension will automatically sync the system clock on bootup against the chosen server. 
 
 = Apple II Boot =
-TODO - Netatalk comes with the a2boot daemon for netbooting Apple //e and //gs computers.
+Netatalk comes with the a2boot daemon for netbooting Apple //e and //gs computers.
 
 The [http://ivanx.com/a2server/ A2SERVER] project has comprehensive information on a2boot.
 
