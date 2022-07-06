@@ -113,7 +113,7 @@ rascsi_bridge
 ```
 
 == AppleTalk Support in Kernel ==
-In order to use AppleTalk / AFP over DDP the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. Without this kernel module, you will only be able to use Netatalk with TCP.
+In order to use AppleShare / AFP over AppleTalk (DDP) the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. Without this kernel module, you will only be able to use Netatalk with TCP.
 
 To check if your kernel has AppleTalk support, first start the atalkd daemon, then issue this command and inspect the output:
 
