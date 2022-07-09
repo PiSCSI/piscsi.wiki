@@ -328,4 +328,4 @@ The following steps require attaching a Hard Drive image with RaSCSI and present
 
 To be considered '''Bootable from RaSCSI''', please test and confirm the following functions work, and are working consistently.
 
-'''1.''' If possible, confirm that your system will boot it's main operating system from the RaSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
+'''1.''' If possible, confirm that your system will boot its main operating system from the RaSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
