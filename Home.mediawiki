@@ -38,7 +38,7 @@
 |-
 |[[images/320px-Flag_of_Japan.svg.png]]
 | <dl><dt>[https://gimons.booth.pm/ Gimons Developer Works]</dt>
-<dd> - Original creator of the RaSCSI</dd></dl>
+<dd> - Original creator of RaSCSI</dd></dl>
 |-
 |[[images/do_it_yourself.png]]
 | <dl>
