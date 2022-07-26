@@ -106,12 +106,11 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |English
 |-
 |Primary target systems
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs],<br />
-[https://en.wikipedia.org/wiki/Atari_ST Atari 16/32 Bit Computers]
+|Conforming to the SCSI standard
 |[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |General SCSI
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh PCs]
+|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |-
 |Run-time configurable
 |✅
@@ -120,7 +119,7 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |-
-|HTML control interface
+|Web app control interface
 |✅
 |❌
 |❌
