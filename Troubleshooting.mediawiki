@@ -6,7 +6,6 @@ Schematics for the RaSCSI Reloaded are available in pdf format. Choose the one t
 === Full-size ===
 * [/akuker/RASCSI/wiki/sch/rascsi_1p5_sch.pdf 1p5]
 * [/akuker/RASCSI/wiki/sch/rascsi_1p6_sch.pdf 1p6]
-* [/akuker/RASCSI/wiki/sch/rascsi_2p1_sch.pdf 2p1]
 * [/akuker/RASCSI/wiki/sch/rascsi_2p2_sch.pdf 2p2]
 * [/akuker/RASCSI/wiki/sch/rascsi_2p3_sch.pdf 2p3]
 * [/akuker/RASCSI/wiki/sch/rascsi_2p4_sch.pdf 2p4]
