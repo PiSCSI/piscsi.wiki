@@ -11,7 +11,7 @@
 |<dl>
 <dt>[https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]] akuker's Tindie Store] </dt>
 <dd>- Support the maintainer of the Github repository ;]</dd>
-<dd>- All RaSCSI configurations, daisy chain daughter board plus others</dd>
+<dd>- All RaSCSI Reloaded configurations, daisy chain daughter board plus others</dd>
 <dt>[https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
 <dt>[https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
