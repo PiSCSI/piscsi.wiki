@@ -4,9 +4,7 @@ The RaSCSI service caches data in RAM. When power is pulled from a RaSCSI/Raspbe
 
 # Prototype Phase: Dr. Scott M. Baker design
 
-Dr. Scott M. Baker has designed two different UPS versions that will work with the RaSCSI. He has generously made these available on this blog for other people to use. 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/j5Bv8r3TVPM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Dr. Scott M. Baker has designed two different UPS versions that will work with the RaSCSI. He has generously made these available on this blog for other people to use. [https://www.youtube.com/watch?v=j5Bv8r3TVPM Tutorial video].
 
 ## Assembly
 ![image](https://user-images.githubusercontent.com/34318535/165860429-e71abe1e-e8b8-42eb-8194-94afd55ff2b6.png)
