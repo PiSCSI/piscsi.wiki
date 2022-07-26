@@ -1,5 +1,19 @@
 = Hardware troubleshooting =
-Schematics for the RaSCSI Reloaded are available here: https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf
+
+== Schematics ==
+Schematics for the RaSCSI Reloaded are available in pdf format. Choose the one that corresponds to the hardware revision of your particular board.
+
+=== Full-size ===
+* [/akuker/RASCSI/wiki/sch/rascsi_1p5_sch.pdf 1p5]
+* [/akuker/RASCSI/wiki/sch/rascsi_1p6_sch.pdf 1p6]
+* [/akuker/RASCSI/wiki/sch/rascsi_2p1_sch.pdf 2p1]
+* [/akuker/RASCSI/wiki/sch/rascsi_2p2_sch.pdf 2p2]
+* [/akuker/RASCSI/wiki/sch/rascsi_2p3_sch.pdf 2p3]
+* [/akuker/RASCSI/wiki/sch/rascsi_2p4_sch.pdf 2p4]
+* [/akuker/RASCSI/wiki/sch/rascsi_2p5_sch.pdf 2p5]
+
+=== Zero ===
+* [/akuker/RASCSI/wiki/sch/rascsi_zero_1p0_sch.pdf 1p0]
 
 == Termination ==
 First step in troubleshooting is to check the termination. Seriously. Check this.
