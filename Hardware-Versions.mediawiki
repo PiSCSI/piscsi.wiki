@@ -1,5 +1,5 @@
 = Full Sized Versions =
-The table below shows the known versions of the RaSCSI hardware, and whether it has been tested with the "68kmla" version of the RaSCSI software.
+The table below shows the known versions of the RaSCSI hardware, and whether it has been tested with the Reloaded version of the RaSCSI software.
 
 [[images/assembly/IMG_9516.jpg | width=200px]]
 
