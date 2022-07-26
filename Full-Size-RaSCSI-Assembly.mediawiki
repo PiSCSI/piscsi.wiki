@@ -1,16 +1,16 @@
 = Congratulations on your purchase! =
 
-If you are reading this page, it is most likely because you have purchased the RaSCSI kit (full sized version). Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI board.
+If you are reading this page, it is most likely because you have purchased the RaSCSI Reloaded kit (full sized version). Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI Reloaded board.
 
 If you have the RaSCSI Zero version, see the assembly instructions [https://github.com/akuker/RASCSI/wiki/RaSCSI-Zero-Assembly here]
 
-If you have not yet purchased the RaSCSI board, you can pick up your very own RaSCSI board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
+If you have not yet purchased one, you can pick up your very own RaSCSI Reloaded board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
 
 __TOC__
 
 = Kit contents =
 
-The RaSCSI kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy Chain Daughter Board is an optional add-on. It might not be included in your order.
+The RaSCSI Reloaded kit available on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie] contains everything you need to get going. If you In your package, you should see the following. Note that the Daisy Chain Daughter Board is an optional add-on. It might not be included in your order.
 
 {|
 |[[images/assembly/IMG_9510.jpg | width = 709px height = 533px]]
@@ -103,7 +103,7 @@ A header is included for mounting an optional OLED screen to the RaSCSI board. T
 {|
 |<PRE>
 
-The RaSCSI has been designed to work with multiple
+The RaSCSI Reloaded board has been designed to work with multiple
 Raspberry Pi models. With that, you have two options on how to
 attach the RaSCSI pHAT to the Raspberry Pi. 
 
