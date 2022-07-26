@@ -1,4 +1,4 @@
-= RaSCSI Compatibility details =
+= RaSCSI Reloaded Compatibility details =
 
 Below you will find information around the various compatibility aspects of the RaSCSI hardware and software. As the project is under active development, this page will get frequent updates. As much as the page lists systems that work with RaSCSI, configurations listed do not indicate an guarantee on the setup, just that someone just like you has tested and verified it works for them.
 
@@ -329,3 +329,7 @@ The following steps require attaching a Hard Drive image with RaSCSI and present
 To be considered '''Bootable from RaSCSI''', please test and confirm the following functions work, and are working consistently.
 
 '''1.''' If possible, confirm that your system will boot its main operating system from the RaSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
+
+= Japanese Home Computers =
+
+See [[X68000#Compatibility]] for notes on the compatibility of GIMONS's RaSCSI with Japanese home computers.
