@@ -331,4 +331,4 @@ To be considered '''Bootable from RaSCSI''', please test and confirm the followi
 = See Also =
 
 * [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
-* [[X68000#Compatibility]] has notes on the compatibility of GIMONS's RaSCSI with Japanese home computers
+* [[Japanese Home Computer Compatibility]] (GIMONS's RaSCSI)
