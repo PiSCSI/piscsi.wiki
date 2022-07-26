@@ -43,8 +43,6 @@ The RaSCSI software does not have any special software requirements beyond a Lin
 = System compatibility =
 This table contains the various systems RaSCSI has been tested with, and the test results. It also includes if the system was bootable from the RaSCSI presented SCSI disk.
 
-See also: [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
-
 {| class="wikitable"
 ! scope="col"| System
 ! scope="col"| Tested and working?
@@ -332,4 +330,5 @@ To be considered '''Bootable from RaSCSI''', please test and confirm the followi
 
 = See Also =
 
+* [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 * [[X68000#Compatibility]] has notes on the compatibility of GIMONS's RaSCSI with Japanese home computers
