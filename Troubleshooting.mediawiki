@@ -1,5 +1,5 @@
 = Hardware troubleshooting =
-Schematics for the RaSCSI are available here: https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf
+Schematics for the RaSCSI Reloaded are available here: https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf
 
 == Termination ==
 First step in troubleshooting is to check the termination. Seriously. Check this.
