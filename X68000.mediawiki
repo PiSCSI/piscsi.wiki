@@ -164,7 +164,7 @@ SASI images use the 'hdf' file extension. Recommended image sizes are 10441728 b
 SASI support was introduced in RaSCSI 1.24, and as of RaSCSI version 1.46, a unique disk image size of 22437888 bytes will be recognized as a special 20MB drive to be used only with MZ-2500/MZ-2800/MZ-1F23 systems (unique block size of 1024).
 
 == SCSI Magneto-Optical (MO) Disks ==
-MOS file format (extension '.mos'). On the X68000 platform, the MO image size should one of the following 4 types.
+MOS file format (extension '.mos'). On the X68000 platform, the MO image size should be one of the following 4 types.
 * 128MB type (127,398,912 bytes) 
 * 230MB type (228,518,400 bytes) 
 * 540MB type (533,248,000 bytes) 
