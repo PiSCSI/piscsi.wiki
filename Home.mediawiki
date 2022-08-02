@@ -168,13 +168,6 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |-
-|Sharp X68000 Net device
-|❌
-|✅
-|❌
-|❌
-|❌
-|-
 |DaynaPort SCSI/Link
 |✅
 |❌
