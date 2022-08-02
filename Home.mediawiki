@@ -52,7 +52,7 @@
 __TOC__
 
 = Introduction and history =
-RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000]. As GIMON's web site and documentation is in Japanese, the essence of that information has been captured and translated on the [[X68000]] wiki page.
+RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000].
 
 The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original RaSCSI project.
 
@@ -71,14 +71,14 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 {|class="wikitable"
 !scope="col"| 
 !scope="col"| RaSCSI Reloaded
-!scope="col"| RaSCSI<BR>(GIMONS)
+!scope="col"| RaSCSI-X68k
 !scope="col"| BlueSCSI
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
 |Links to more information
 |[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
-|[http://retropc.net/gimons/rascsi/ Homepage]
+|[https://github.com/rdmark/RASCSI-X68k GitHub]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
@@ -98,7 +98,7 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |English
 |-
 |Primary target systems
-|Conforming to the SCSI standard
+|SCSI standards compliant
 |[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |General SCSI
@@ -189,9 +189,9 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |✅
 |-
-|Host Services (e.g. realtime clock)
-|✅
-|❌
+|Host Specific Features
+|✅Atari ST<br>- Printer<br>- Real-time clock<br>- Remote shutdown
+|✅X68000<br>- Neptune-X Ethernet<br>- Remote file system<br>- Native RASCTL.X
 |❌
 |❌
 |❌
