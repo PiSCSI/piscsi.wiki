@@ -183,11 +183,11 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |✅
 |-
 |Host Specific Features
-|✅Atari ST<br>- Printer<br>- Real-time clock<br>- Remote shutdown
-|✅X68000<br>- Neptune-X Ethernet<br>- Remote file system<br>- Native RASCTL.X
-|❌
-|❌
-|❌
+|Atari ST<br>- Printer<br>- Real-time clock<br>- Remote shutdown
+|X68000<br>- Neptune-X Ethernet<br>- Remote file system<br>- Native RASCTL.X
+|N/A
+|N/A
+|MacSD Commander
 |}
 
 = Raspberry Pi and System compatibility = 
