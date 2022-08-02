@@ -71,41 +71,29 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 {|class="wikitable"
 !scope="col"| 
 !scope="col"| RaSCSI Reloaded
-!scope="col"| RaSCSI-X68k
 !scope="col"| BlueSCSI
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
 |Links to more information
 |[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
-|[https://github.com/rdmark/RASCSI-X68k GitHub]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
 |-
 |Cost
 |$$
-|$$
 |$
 |$$
 |$$$
 |-
-|Code & Documentation
-|English
-|Japanese
-|English
-|English
-|English
-|-
 |Primary target systems
 |SCSI standards compliant
-|[https://en.wikipedia.org/wiki/X68000 Sharp X68000]
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |General SCSI
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |-
 |Run-time configurable
-|✅
 |✅
 |❌
 |❌
@@ -116,11 +104,9 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |❌
-|❌
 |-
 |[https://play.google.com/store/apps/details?id=de.rascsi Android App]
 |✅
-|❌
 |❌
 |❌
 |❌
@@ -130,10 +116,8 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |✅
 |✅
 |✅
-|✅
 |-
 |CD device
-|✅
 |✅
 |❌
 |✅
@@ -142,19 +126,16 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |Floppy device
 |✅
 |❌
-|❌
 |✅
 |❌
 |-
 |Removable device
 |✅
 |❌
-|❌
 |✅
 |❌
 |-
 |MO device
-|✅
 |✅
 |❌
 |✅
@@ -166,11 +147,9 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |❌
-|❌
 |-
 |DaynaPort SCSI/Link
 |✅
-|❌
 |❌
 |❌
 |❌
@@ -179,15 +158,7 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |❌
-|❌
 |✅
-|-
-|Host Specific Features
-|Atari ST<br>- Printer<br>- Real-time clock<br>- Remote shutdown
-|X68000<br>- Neptune-X Ethernet<br>- Remote file system<br>- Native RASCTL.X
-|N/A
-|N/A
-|MacSD Commander
 |}
 
 = Raspberry Pi and System compatibility = 
@@ -271,3 +242,4 @@ Additionally, a web interface can be used to attach and detach images, manage th
 
 == Others ==
 * [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ The original RaSCSI development thread on 68kmla]
+* [https://github.com/rdmark/RASCSI-X68k RASXSI-X68k], a fork of the final version of GIMONS' RaSCSI
