@@ -242,4 +242,4 @@ Additionally, a web interface can be used to attach and detach images, manage th
 
 == Others ==
 * [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ The original RaSCSI development thread on 68kmla]
-* [https://github.com/rdmark/RASCSI-X68k RASXSI-X68k], a fork of the final version of GIMONS' RaSCSI
+* [https://github.com/rdmark/RASCSI-X68k RASXSI-X68k], a fork of GIMONS' RaSCSI that retains support for the X68000
