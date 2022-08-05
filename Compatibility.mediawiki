@@ -26,9 +26,11 @@ RaSCSI has been tested with several Raspberry Pi models.
 |3 A
 |Yes
 |-
-|3 B or B+
-|3 B tested <br>
-3 B+ tested
+|3 B
+|Yes
+|-
+|3 B+
+|Yes
 |-
 |4 B
 |Yes
