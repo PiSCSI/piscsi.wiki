@@ -2,4 +2,4 @@ The RaSCSI Reloaded development team is not actively testing on the Sharp X68000
 
 [https://github.com/rdmark/RASCSI-X68k RaSCSI-X68k] is a fork of the original RaSCSI codebase by GIMONS. It maintains the original feature set geared towards X68000, such as the Net Device and Host Services.
 
-That said, RaSCSI Reloaded has not actively discarded X68000 specific code, and is aiming to conform to the SCSI standard, so while untested it may still function as a storage device emulator for most Japanese home computers.
+That said, RaSCSI Reloaded is aiming to conform to the SCSI standard, so while untested it is likely to still function as a storage device emulator for most Japanese home computers. At the time of writing the project hasn't discarded the the X68000 Host Bridge device code, and still maintains SASI support (for now).
