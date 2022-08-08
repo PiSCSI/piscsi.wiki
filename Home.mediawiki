@@ -186,7 +186,7 @@ For those who have purchased the DIY kit on [https://www.tindie.com/products/lan
 Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
 
 == Expansion options ==
-The RaSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display to the RaSCSI ]].
+The RaSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display]] or a [[RaSCSI-Control-Board|Control Board]] to the RaSCSI.
 
 -----
 
