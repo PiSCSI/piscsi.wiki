@@ -148,7 +148,7 @@ Warning: Older videos may contain outdated information, since RaSCSI Reloaded is
 |❌
 |❌
 |-
-|DaynaPort SCSI/Link
+|Ethernet device<br>(DaynaPort SCSI/Link)
 |✅
 |❌
 |❌
