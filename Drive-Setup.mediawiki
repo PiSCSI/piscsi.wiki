@@ -110,10 +110,11 @@ The following images show this process on a Macintosh running Mac OS 8 (I think)
 
 {|class="wikitable"
 |[[images/initialize_drive3.png]]
-|On a Macintosh running Classic Mac OS you would open Apple's Drive Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
-'''Note 1:''' Apple HD SC Setup is notoriously picky about which drives to initialize, and how large partitions it will create. You can spoof the INQUIRY data to pretend to be a particular old drive, but that will give you a very small partition (e.g. 20MB). Better is to use a [https://macintoshgarden.org/apps/apple-hd-sc-setup-753-patch patched version of the tool] to bypass these limitations.
+|On a Macintosh running Classic Mac OS you would open Apple's Drive Setup or HD SC Setup. Once open, you should see your new drive in the list as <nowiki><not initialized></nowiki>.<BR><BR>
 
-'''Note 2:''' If you have issues initializing the drive, you may try [https://lowendmac.com/2007/format-any-hard-drive-for-older-macs-with-patched-apple-tools/ patching Apple Drive Setup] to bypass hard coded limitations. Or, you may also consider trying a 3rd party tool such as [https://macintoshgarden.org/apps/lido-756 Lido], [https://macintoshgarden.org/apps/scsiprobe SCSI Probe] or [https://macintoshgarden.org/apps/lacie-silverlining-531-more Silverlining].  They can be more forgiving than Apple's Drive Setup. However, do not use the Lido driver with a Mac Plus, as they're not compatible.
+* '''Note 1:''' Apple HD SC Setup and earlier versions of Drive Setup has fine grained whitelisting about what drives it will initialize, and how large partitions it will create on those drives. You can spoof the INQUIRY data to pretend to be a particular old drive, but that will give you a very small partition (e.g. 20MB). Better is to use a [https://macintoshgarden.org/apps/apple-hd-sc-setup-753-patch patched version of the tool] to bypass these limitations.
+* '''Note 2:''' If you have issues initializing the drive, you may try [https://lowendmac.com/2007/format-any-hard-drive-for-older-macs-with-patched-apple-tools/ patching Apple Drive Setup] to bypass hard coded limitations. Or, you may also consider trying a 3rd party tool such as [https://macintoshgarden.org/apps/lido-756 Lido], [https://macintoshgarden.org/apps/scsiprobe SCSI Probe] or [https://macintoshgarden.org/apps/lacie-silverlining-531-more Silverlining].  They can be more forgiving than Apple's Drive Setup.
+* '''Note 3:''' At the time of writing, only ''Silverlining'' drivers are confirmed working with the ''Macintosh Plus''. Lido drivers and Apple drivers are known to not be compatible with a RaSCSI emulated drive on the Plus. See [https://github.com/akuker/RASCSI/issues/656 issue#656] for more information.
 
 |-
 |[[images/initialize_drive2.png]]
