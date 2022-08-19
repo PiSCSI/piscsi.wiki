@@ -73,7 +73,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |-
 |Apple Lisa 2 w/ Sun Remarketing SCSI Controller Card SRI661-SC01
 |✅
-|❌ (May work with the QuickBoot mod)
+|❔ (May work with the QuickBoot mod)
 |22.05.01
 |-
 |Apple Macintosh Plus
