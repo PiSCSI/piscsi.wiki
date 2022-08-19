@@ -77,8 +77,8 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |22.05.01
 |-
 |Apple Macintosh Plus
-|✅ [https://github.com/akuker/RASCSI/issues/656 Issue #656]
-|✅ [https://github.com/akuker/RASCSI/issues/40 Issue #40]
+|✅ (Use [https://github.com/akuker/RASCSI/wiki/Drive-Setup#Initializing_a_new_disk_on_Classic_Mac_OS Silverlining drivers])
+|✅
 |22.07.02
 |-
 |Apple Macintosh II, IIx, IIcx, IIci, IIfx, IIsi
@@ -333,4 +333,4 @@ To be considered '''Bootable from RaSCSI''', please test and confirm the followi
 = See Also =
 
 * [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
-* [[X68000#Compatibility|Japanese Home Computer Compatibility]] (GIMONS's RaSCSI)
+* [https://github.com/rdmark/RASCSI-X68k/wiki#Compatibility Japanese Home Computer Compatibility] (RaSCSI-X68k)
