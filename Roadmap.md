@@ -1,0 +1,12 @@
+This page summarizes RaSCSI feature projects.
+
+# Current
+Project|Details|References|Status
+---|---|---|---
+SCSI Video Card | Emulating a PowerView SCSI video card | [wiki](https://github.com/akuker/RASCSI/wiki/PowerView---SuperView), [branch](https://github.com/akuker/RASCSI/tree/feature_powerview) | On Hold
+New Web UI | Modern and flexible Web UI that can be easily customized for particular use cases | [branch](https://github.com/akuker/RASCSI/tree/eric/newweb) | On Hold
+Super UPS | A Supercapacitor UPS hat for graceful shutdown on loss of power | [wiki](https://github.com/akuker/RASCSI/wiki/supercapacitor-ups) | Active
+
+# Past
+Project|Details|Status
+---|---|---
