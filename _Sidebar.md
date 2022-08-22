@@ -1,6 +1,7 @@
 <img src="images/rascsi_logo2_scaled.png" width="48">
 
 * [Home](/akuker/RASCSI/wiki)
+  * [Roadmap](./Roadmap)
 * Initial Setup
   * [Assembly - Full Size](./Full-Size-RaSCSI-Assembly)
   * [Assembly - RaSCSI Zero](./RaSCSI-Zero-Assembly)
