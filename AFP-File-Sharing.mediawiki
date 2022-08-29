@@ -10,9 +10,9 @@ As of RaSCSI 21.11.1, the RaSCSI Web Interface has integration with Netatalk bui
 
 = Installation =
 
-This section assumes that you have already installed RaSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
+'''Note:''' The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
 
-The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
+This section assumes that you have already installed RaSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
 
 ```
 $ sudo apt install libssl-dev libdb-dev libcups2-dev libavahi-client-dev libgcrypt20-dev autotools-dev automake libtool
