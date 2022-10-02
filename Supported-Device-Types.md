@@ -6,7 +6,7 @@ Device|Key|Supported Platforms|Notes
 ---|---|---|---
 Hard Disk Drive|SCHD|all|
 CD/DVD Drive|SCCD|all|The [Apple CD-ROM drivers](https://github.com/akuker/RASCSI/wiki/Drive-Setup#Mounting_CD_ISO_or_MO_images) in combination with RaSCSI is known to lead to incompatibility with particular ISO images
-Removable Disk Drive|SCRM|all*|Functionality may depend on INQUIRY masquerading and proprietary device drivers, f.e. [Iomega Floptical](Iomega-Floptical)
+Removable Disk Drive|SCRM|all*|*Functionality may depend on INQUIRY masquerading and proprietary device drivers, f.e. [Iomega Floptical](Iomega-Floptical)
 Magneto-Optical Drive|SCMO|NeXT, X68000, etc.|
 DaynaPORT SCSI/Link|SCDP|Macintosh, Atari ST|Requires [device drivers](Dayna-Port-SCSI-Link)
 Host Bridge|SCBR|X68000|Enables ethernet networking and mounting a remote file system. Requires [device drivers](https://github.com/rdmark/RASCSI-X68k/wiki)
