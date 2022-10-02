@@ -13,6 +13,7 @@
   * [Troubleshooting](./Troubleshooting)
 * Documentation
   * [Hardware Versions](./Hardware-Versions)
+  * [Supported Device Types](./Supported-Device-Types)
   * [Web Interface](./Web-Interface)
   * [DaynaPort Ethernet Adapter](./Dayna-Port-SCSI-Link)
   * [Benchmarks](./Benchmarks)
