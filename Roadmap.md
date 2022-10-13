@@ -1,4 +1,4 @@
-This page summarizes RaSCSI feature projects.
+This page summarizes the status of major new features for RaSCSI.
 
 # Current
 Project|Details|References|Status
