@@ -176,17 +176,17 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 ```
 
-= Compiling on x86/x86_64 Linux PCs with the Eclipse IDE (CDT) =
+= Compiling on x86/x86_64 Linux PCs =
 
-Using the Eclipse IDE for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud.
-A lot of the rascsi code does not require the RaSCSI hardware and can be run and tested on a regular Linux PC. rasctl can be run on a Linux PC without restrictions and can access rascsi on the Pi remotely.
-With these C++ environment settings the complete code compiles with g++ or clang++ on x86/x86_64 PCs, and also compiles with Eclipse CDT:
+A lot of the rascsi code does not require the RaSCSI hardware and can be run and tested on a regular Linux PC. rasctl can be run on a Linux PC without restrictions and can access rascsi on the Pi remotely with the -h option.
+With these environment settings the complete RaSCSI code compiles with g++ or clang++ (faster than g++) on x86/x86_64 PCs:
 
 ```
-  CROSS_COMPILE= (empty)
-  DEBUG=1
-  EXTRA_FLAGS="-DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY"
+   EXTRA_FLAGS="-DSPDLOG_FMT_EXTERNAL -DFMT_HEADER_ONLY"
 ```
+
+Using the Eclipse IDE for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud, even though in contrast to the SonarCloud web UI it reports some false positives.
+
 
 <!-- 
 = In development..... use the RaSCSI disk image =
