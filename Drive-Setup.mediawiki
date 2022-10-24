@@ -171,10 +171,10 @@ Usage: rascsi [-idn[:m] FILE] ...
   hd1 : SCSI-1 HD image (Non-removable generic SCSI-1 HD image)
   hds : SCSI HD image (Non-removable generic SCSI HD image)
   hdr : SCSI HD image (Removable generic HD image)
-  hdn : SCSI HD image (NEC GENUINE)
+  hda : SCSI HD image (Apple compatible image)
+  hdn : SCSI HD image (NEC compatible image)
   hdi : SCSI HD image (Anex86 HD image)
   nhd : SCSI HD image (T98Next HD image)
-  hda : SCSI HD image (APPLE GENUINE)
   mos : SCSI MO image (MO image)
   iso : SCSI CD image (ISO 9660 image)
 ```
