@@ -155,28 +155,26 @@ Seriously, who named this section ?  :)
 As the RaSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help. The list of supported image types is at the bottom.
 
 ```
-pi@raspberrypi:~ $ rascsi --help
-SCSI Target Emulator RaSCSI(*^..^*) version 21.99 --DEVELOPMENT BUILD-- (Oct 27 2021, 20:43:18)
+$ rascsi --help
+SCSI Target Emulator RaSCSI Reloaded version 22.11 --DEVELOPMENT BUILD--  (Oct 23 2022 21:39:11)
 Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
-Connect type : FULLSPEC
+Copyright (C) 2020-2022 Contributors to the RaSCSI Reloaded project
+Connect type: FULLSPEC
 
-Usage: rascsi [-IDn FILE] ...
+Usage: rascsi [-idn[:m] FILE] ...
 
- n is SCSI identification number(0-7).
- FILE is disk image file.
+ n is SCSI device ID (0-7).
+ m is the optional logical unit (LUN) (0-31).
+ FILE is a disk image file, "daynaport", "bridge", "printer" or "services".
 
-Usage: rascsi [-HDn FILE] ...
-
- n is X68000 SASI HD number(0-15).
- FILE is disk image file, "daynaport", or "bridge".
-
- Image type is detected based on file extension.
-  hdf : SASI HD image (XM6 SASI HD image)
+ Image type is detected based on file extension if no explicit type is specified.
+  hd1 : SCSI-1 HD image (Non-removable generic SCSI-1 HD image)
   hds : SCSI HD image (Non-removable generic SCSI HD image)
-  hdr : SCSI HD image (Removable generic SCSI HD image)
+  hdr : SCSI HD image (Removable generic HD image)
   hdn : SCSI HD image (NEC GENUINE)
   hdi : SCSI HD image (Anex86 HD image)
   nhd : SCSI HD image (T98Next HD image)
+  hda : SCSI HD image (APPLE GENUINE)
   mos : SCSI MO image (MO image)
   iso : SCSI CD image (ISO 9660 image)
 ```
