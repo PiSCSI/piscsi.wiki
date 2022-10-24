@@ -131,22 +131,22 @@ The following images show this process on a Macintosh running Mac OS 8 (I think)
 
 The instructions up to this point are great for new users of the RaSCSI software. The following sections dig deeper into things you can do with RaSCSI.
 
-== Mounting CD ISO or MO images ==
+== Mounting CD / DVD ISO or MO images ==
 
-RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. 
+RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD or DVD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. In most cases, drivers work out of the box with RaSCSI. You may have to use INQUIRY masquerading to get certain drivers to recognize the emulated optical drive.
 
-'''Note:''' The Apple CD-ROM drivers in classic versions of Mac OS will NOT work with RaSCSI out of the box. Additional details can be found in [https://github.com/akuker/RASCSI/issues/1 Issue #1]. A patch is needed in order Mac OS to recognize the drive. You can read more about [https://web.archive.org/web/20040404121044/http://www.resexcellence.com/hack_html_99/12-21-98.shtml ResExcellence's CD-ROM driver hack]. For detailed data on CD-ROM driver compatibility, see this [https://docs.google.com/spreadsheets/d/1g7WkncMj3IakksxiDnP4jbrsBUTnVnattWzr0tzC8zM/edit#gid=0 test report].
+=== Mac OS Drivers ===
 
-CD-ROM drivers that have been verified working with RaSCSI:
+'''Note:''' As of RaSCSI v22.10.01, any Apple CD-ROM and DVD driver for classic Mac OS should work as-is. In previous versions of RaSCSI, they did NOT work with RaSCSI out of the box, which is why patched versions of the Apple drivers are provided below.
 
-* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD/DVD Driver 1.2.2] pre-patched (recommended for Mac OS 8.6)
-* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.4.2] pre-patched
-* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.3.1] pre-patched (recommended System Software 6.0.x and low memory Macs)
+Macintosh CD-ROM drivers that have been verified working with RaSCSI:
+
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD/DVD Driver 1.2.2] patched (recommended for Mac OS 8.6)
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.4.2] patched
+* [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.3.1] patched (recommended System Software 6.0.x and low memory Macs)
 * [https://macintoshgarden.org/apps/cddvd-drive-tuneup-203 CD/DVD TuneUp 2.0.3]
 * [https://macintoshgarden.org/apps/cd-sunrise-v22b CD-Sunrise 2.2c]
 * [https://macintoshgarden.org/apps/rapidcd RapidCD 1.0.4] (recommended for the highest CD-ROM image compatibility, but consumes a lot of memory)
-
-RaSCSI also supports mounting Magneto-Optical (MO) images.
 
 == What else can RaSCSI do? ==
 
