@@ -15,7 +15,7 @@ RaSCSI has been tested with several Raspberry Pi models.
 |Not supported.<BR>Only has 26 pin GPIO header.
 |-
 |A+ or B+
-|Assumed working, but not verified
+|Yes
 |-
 |2 B
 |Yes
