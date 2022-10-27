@@ -5,6 +5,39 @@ Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PR
 
 As of RaSCSI Reloaded v22.10.01, SASI support has been deprecated.
 
+== X68000 OS support ==
+Human68k 3.02 is recommended to use all functions, because the Ethernet function and the remote drive function are provided only by the Human68k device driver. If you are using only SCSI mass storage devices, it is no problem to use NetBSD etc.
+
+= X68000 Features =
+
+RaSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
+
+There are two special drivers for the X68000 that enable these features.
+* RASDRV.SYS -- Host Drive driver
+* RASETHER.SYS -- Ethernet driver
+
+They can either be build from C source code, found under src/x68k/, or in the RASDRIVER.XDF and RASDRIVER.HDS drive images that are found under bin/x68k/. For convenience, it is recommended to mount these image directly with RaSCSI to easily get the drivers as well as other support programs on to your X68000 system.
+
+== Ethernet driver ==
+Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
+
+It was developed while referencing Shi-MAD's ''ether_ne.sys ver0.03 +M01 +1 +L12'' driver which itself is a modified version of the ''ether_ne.sys'' driver for the ISA bus bridge Ethernet adapter Neptune-X. Its use shall therefore be governed by the terms & conditions of those drivers.
+
+It is also possible to use the original Neptune-X driver with RaSCSI.
+
+Source code available at [https://github.com/rdmark/RASCSI-X68k/tree/main/src/x68k/RASETHER]
+
+== Host File System driver ==
+Provides a similar functionality as WindrvXM, which has become the de-facto standard on X68000 emulators. This makes it possible to mount the Raspberry Pi file system as a remote drive by connecting the X68000 to the host using a Host Bridge device.
+
+You can attach the Host Bridge device to RaSCSI just like any other device, either by passing 'bridge' as the file parameter, or using the 'scbr' device type.
+
+```
+sudo ./rascsi -ID6 bridge
+```
+
+Source code available at [https://github.com/rdmark/RASCSI-X68k/tree/main/src/x68k/RASDRV]
+
 = Network Adapter =
 The Ethernet driver (RASETHER.SYS) attaches to the Host Bridge device to send and receive packets.
 
@@ -74,6 +107,28 @@ Create the TAP interface like this, for example:
 This enables a network connection between the Raspberry Pi on 192.168.68.1 and X68000 on 192.168.68.3.
 
 Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory.
+
+
+= Host Filesystem Integration =
+RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators XM6/XM6 Kai/TypeG. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
+
+Registering the device driver is simple. F.e. add this to latter part of CONFIG.SYS:
+
+```
+DEVICE    = \SYS\RASDRV.SYS
+```
+
+By default, the Raspberry Pi's root directory gets mounted. When the device driver gets loaded, it will indicate which drive is getting mounted. To mount other directories aside from root, specify the the file system path. For instance, to mount /home/pi and /home/pi/data :
+
+```
+DEVICE    = \SYS\RASDRV.SYS /home/pi/app /home/pi/data
+```
+
+By specifying multiple directories, each of them gets mounted as a separate drive.
+
+If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It has been reported that it does not get detected if loaded afterwards.
+
+For other options, refer to the documentation for WindrvXM.
 
 = Other Versions =
 [https://github.com/RaSCSI/RaSCSI RaSCSI] contains the original RaSCSI codebase by GIMONS. It maintains the original feature set geared towards X68000, such as the Net Device and Host Services. You may want to try this version of the software out instead if you're using your RaSCSI with a X68000. It's expected to be compatible with RaSCSI Reloaded hardware.
