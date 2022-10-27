@@ -110,10 +110,13 @@ Extended options for RASETHER
                       Default is 0 which uses MFP FPIP interrupt (V-DISP).
                       1 means Timer-A interrupt.
 ```
-REFER TO [https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link]
 
-***OUTDATED START*** 
 == Configure the Raspberry Pi ==
+FOR WIFI REFER TO [https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link]
+
+FOR LAN REFER TO ...
+
+-OUTDATED START- 
 We will be using a TAP interface, so we need to enable it. It may already be enabled on your system by default. Check for the existence of /dev/net/tun on your system.
 
 Create the TAP interface like this, for example:
@@ -125,7 +128,7 @@ Create the TAP interface like this, for example:
   ifconfig ras0 inet 192.168.68.1/8 up
   route add -net 192.168.68.0 netmask 255.255.255.0 dev ras0
 ```
-***OUTDATED END*** 
+-OUTDATED END-
 
 This enables a network connection between the Raspberry Pi on 10.10.20.2 and X68000 on 10.10.20.3.
 
