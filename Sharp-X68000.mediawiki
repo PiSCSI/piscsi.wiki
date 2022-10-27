@@ -1,4 +1,3 @@
-The RaSCSI Reloaded development team is not actively testing on the Sharp X68000, or other home computers unique to the Japanese market.
 
 = Network Connection =
 The Ethernet driver (RASETHER.SYS) attaches to the Bridge device to send and receive packets.
