@@ -50,22 +50,41 @@ Below are excerpts from actual CONFIG.SYS and AUTOEXEC.BAT files:
 
 ```
 [CONFIG.SYS excerpt]
-  PROCESS    = 3 10 10
-  DEVICE    = \NETWORK\RASETHER.SYS
+  PROCESS   = 3 10 10
+  DEVICE    = \SYS\RASETHER.SYS
 ```
 
 ```
 [AUTOEXEC.BAT excerpt]
-  SET SYSROOT=A:/NETWORK/
-  SET temp=A:\
-  SET tmp=A:\
-  SET HOME=A:/NETWORK/ETC/
+  ECHO OFF
+  PATH A:\;A:\SYS;A:\BIN;A:\NETWORK\BIN;
+  PROMPT $P$G
+  SET SYSROOT=A:\
+  SET TEMP=A:\
+  SET TMP=A:\
+  SET HOME=A:\NETWORK
   SET HOST=X68000
   XIP.X
   IFCONFIG.X lp0 up
-  IFCONFIG.X en0 192.168.68.3 netmask 255.255.255.0 up
-  INETDCONF.X +router 192.168.68.1 -rip
+  IFCONFIG.X en0 10.10.20.3 netmask 255.255.255.0 up
+  INETDCONF.X +router 10.10.20.2 -rip
   INETDCONF.X
+```
+
+```
+#
+# /etc/hosts
+#
+127.0.0.1	localhost		localhost
+10.10.20.3	x68k			x68k
+```
+
+```
+#
+# - /etc/networks
+#
+127		loopback
+10.10.20	private-net
 ```
 
 == Supported options ==
@@ -90,7 +109,9 @@ Extended options for RASETHER
                       Default is 0 which uses MFP FPIP interrupt (V-DISP).
                       1 means Timer-A interrupt.
 ```
+REFER TO https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link
 
+***OUTDATED START*** 
 == Configure the Raspberry Pi ==
 We will be using a TAP interface, so we need to enable it. It may already be enabled on your system by default. Check for the existence of /dev/net/tun on your system.
 
@@ -103,11 +124,11 @@ Create the TAP interface like this, for example:
   ifconfig ras0 inet 192.168.68.1/8 up
   route add -net 192.168.68.0 netmask 255.255.255.0 dev ras0
 ```
+***OUTDATED END*** 
 
-This enables a network connection between the Raspberry Pi on 192.168.68.1 and X68000 on 192.168.68.3.
+This enables a network connection between the Raspberry Pi on 10.10.20.2 and X68000 on 10.10.20.3.
 
-Additional configuration may be required depending on your environment. In the case of WiFi, a simple network bridge is not possible, so using packet forwarding and NAT becomes mandatory.
-
+Additional configuration may be required depending on your environment. For WiFi, please utilize RASCSI Reloaded to mount the RASCI BRIDGE using 10.10.20.1/24.
 
 = Host Filesystem Integration =
 RaSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators XM6/XM6 Kai/TypeG. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
