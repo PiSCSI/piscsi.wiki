@@ -33,7 +33,8 @@ Provides a similar functionality as WindrvXM, which has become the de-facto stan
 You can attach the Host Bridge device to RaSCSI just like any other device, either by passing 'bridge' as the file parameter, or using the 'scbr' device type.
 
 ```
-sudo ./rascsi -ID6 bridge
+/usr/local/bin/rascsi -ID6 bridge
+-or- /usr/local/bin/rasctl -i 6 -c attach -t bridge
 ```
 
 Source code available at [https://github.com/rdmark/RASCSI-X68k/tree/main/src/x68k/RASDRV]
@@ -41,7 +42,7 @@ Source code available at [https://github.com/rdmark/RASCSI-X68k/tree/main/src/x6
 = Network Adapter =
 The Ethernet driver (RASETHER.SYS) attaches to the Host Bridge device to send and receive packets.
 
-In the following example, the TAP interface on the Raspberry Pi is assigned IP address 192.168.68.1, while the X68000 is configured with 192.168.68.3.
+In the following example, the TAP interface on the Raspberry Pi is assigned IP address 10.10.20.2, while the X68000 is configured with 10.10.20.3.
 
 == Configure the X68000 ==
 RASETHER.SYS is simply a retooled version of the Neptune-X driver, so the usage is exactly the same. You need to configure the X68000 environment for network access, for which there are instructions elsewhere on the Web.
@@ -109,7 +110,7 @@ Extended options for RASETHER
                       Default is 0 which uses MFP FPIP interrupt (V-DISP).
                       1 means Timer-A interrupt.
 ```
-REFER TO https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link
+REFER TO [https://github.com/akuker/RASCSI/wiki/Dayna-Port-SCSI-Link]
 
 ***OUTDATED START*** 
 == Configure the Raspberry Pi ==
