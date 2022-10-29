@@ -6,6 +6,8 @@ If you have the full-sized version of the RaSCSI Reloaded board, see the assembl
 
 If you have not yet purchased one, you can pick up your very own RaSCSI Reloaded board on [https://www.tindie.com/products/landogriffin/ Tindie].
 
+If you have a Raspberry Pi Zero WH (With Headers already installed), see [https://github.com/akuker/RASCSI/wiki/RaSCSI-Zero-Assembly#Alternate_Assembly_for_Raspberry_Pi_WH This Note]
+
 __TOC__
 
 = Kit contents =
