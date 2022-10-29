@@ -109,14 +109,10 @@ Solder the top pins in place.
 == Alternate Assembly for Raspberry Pi WH ==
 {|
 |If you have a Raspberry Pi Zero WH (with headers), you will need to assemble your RaSCSI Zero differently. 
-
-The most critical thing to check during assembly is that the pins are not reversed. A good way to check this is to verify Pin 1 on the RaSCSI connects to Pin 1 on the Raspberry Pi. Pin 1 has a square pad instead of circular.
-| [[https://user-images.githubusercontent.com/34318535/198753746-c147d2fd-78ce-4f4f-b550-38e3744adbe9.png | width = 500px]]
-|}
-
-{|
-|[[https://user-images.githubusercontent.com/34318535/198754056-da6af5d0-5a57-439b-9411-59511e5ee6c3.png | width = 400px]]
-|[[https://user-images.githubusercontent.com/34318535/198754380-38f48c17-8770-498a-aba5-ee7c89d1ed97.png | width = 400px]]
+| [[https://user-images.githubusercontent.com/34318535/198754814-24c25dd9-74a0-4dec-9abf-4a727c898902.png | width = 200px]]
+|-
+|The most critical thing to check during assembly is that the pins are not reversed. A good way to check this is to verify Pin 1 on the RaSCSI connects to Pin 1 on the Raspberry Pi. Pin 1 has a square pad instead of circular.
+||[[https://user-images.githubusercontent.com/34318535/198754056-da6af5d0-5a57-439b-9411-59511e5ee6c3.png | width = 400px]] [[https://user-images.githubusercontent.com/34318535/198754380-38f48c17-8770-498a-aba5-ee7c89d1ed97.png | width = 400px]]
 |}
 
 == Install the Raspberry Pi Connector ==
