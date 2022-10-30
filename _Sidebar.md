@@ -19,6 +19,7 @@
   * [Benchmarks](./Benchmarks)
   * [Compatibility](./Compatibility)
   * [Hardware Samplers](./raSCSI-for-Hardware-Samplers)
+  * [Sharp X68000](./Sharp-X68000)
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
   * [Vintage Web Proxy](./Vintage-Web-Proxy)
@@ -36,6 +37,5 @@
     * [Radius Power View Commands](./Radius-PowerView-Commands)
   * [SCSI Printer](./SCSI-Printer)
   * [Iomega Floptical](./Iomega-Floptical)
-  * [Sharp X68000](./Sharp-X68000)
   * [Rules for adding new device types](./rules-for-adding-new-device-types)
   * [Supercapacitor UPS](./supercapacitor-ups)
