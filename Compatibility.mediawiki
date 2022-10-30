@@ -271,6 +271,11 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |✅
 |
 |-
+|PC, Pentium 4, Windows XP SP3 with Adaptec AHA-2940U2W Adapter
+|✅
+|❔
+|
+|-
 |Sun SPARCstation IPC & IPX
 |✅
 |✅ ([https://github.com/akuker/RASCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
