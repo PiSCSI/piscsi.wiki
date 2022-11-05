@@ -33,9 +33,9 @@ cd ~
 git clone https://github.com/akuker/RASCSI.git  
 ```
 
-'''4.''' Determine which board you have. The two options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards. You can also check the silkscreen on the RaSCSI board for the version number. Enter the following commands in your terminal/ssh session.
+'''4.''' Determine which board you have. The two common options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/akuker/RASCSI/wiki/Hardware-Versions Hardware Versions] page. If you purchased your RaSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards. You can also check the silkscreen on the RaSCSI board for the version number. Enter the following commands in your terminal/ssh session.
 
-'''Note:''' The ''AIBOM'' and ''GAMERNIUM'' board types are theoretically supported as well, but are not actively tested in this project.
+The ''AIBOM'' and ''GAMERNIUM'' board types are supported as well, but are not actively tested by the authors.
 
 '''Note:''' You can also use the easyinstall.sh script, that will automate all the steps described below for you. After cloning the repository on your Raspberry Pi, execute the following (defaults to FULLSPEC):
 ```
