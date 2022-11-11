@@ -220,7 +220,9 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 |}
 
 
+== SCSI cable issues ==
 
+SCSI is sensitive to cable length and cabling quality issues. If you are experiencing failures with certain operations in your sampler, try using a shorter cable! Note that failures may not necessarily show up as errors in the RaSCSI logs, since it might be sending messages perfectly fine that are being lost in transit.
 
 = Software =
 == SPDLOG compile error ==
@@ -263,3 +265,4 @@ If your RaSCSI setup is starting up but behaving erratically, it may not be gett
 One way to determine that the Raspberry Pi isn't getting enough power, is to observe the syslog and look for <code>Under-voltage detected!</code> messages.
 
 It is recommended to use a known good power supply rated for at least 5V / 2.5 amps -- maybe even higher for overclocked or more powerful future generations of Raspberry Pis.
+
