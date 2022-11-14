@@ -7,7 +7,7 @@
 
 == Where can I get one?? ==
 {|
-|[[images/320px-Flag_of_the_United_States.svg.png]]
+|[[images/320px-Flag_of_the_United_States.svg.png|160px]]
 |<dl>
 <dt>[https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]] akuker's Tindie Store] </dt>
 <dd>- Support the maintainer of the Github repository ;]</dd>
@@ -20,14 +20,14 @@
 <dd>- Wide Range of 8bit Computer Accessories and Parts</dd>
 </dl>
 |-
-|[[images/320px-Flag_of_Europe.svg.png]]
+|[[images/320px-Flag_of_Europe.svg.png|160px]]
 |<dl>
 <dt>[https://samplerspa.de/ SamplerSpa.de] </dt>
 <dd>- Pre-assembled versions available for sale in Germany.</dd>
 <dd>- Great assortment of vintage storage accessories</dd>
 </dl>
 |-
-|[[images/320px-Flag_of_the_United_Kingdom.svg.png]]
+|[[images/320px-Flag_of_the_United_Kingdom.svg.png|160px]]
 |<dl>
 <dt><a href="https://www.intriguingindustries.co.uk/product-category/rascsi/">intriguing industries</a></dt>
 <dd>- Complete virtually Plug&Play RaSCSI Reloaded in PotatoFi Cases and DIY Kits </dd>
