@@ -1,7 +1,10 @@
-= What is RaSCSI Reloaded =
+= What is Red SCSI (formerly RaSCSI Reloaded) =
 {|
-|RaSCSI Reloaded is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
+|RedSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RedSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RedSCSI interface board to your system, launch the RedSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 |[[images/rascsi_logo2_scaled.png]]
+|-
+|RedSCSI is a re-branding of the "RaSCSI Reloaded" project. There are a LOT of updates that need to be made to the documentation and this will take time. Please have patience as we work through the rebranding. There are a lot of new features as well as a new logo coming soon
+|<img width="692" alt="simple_red_scsi" src="https://user-images.githubusercontent.com/34318535/202761505-057c462b-6731-4f7b-868f-cb561572bc83.png">
 |}
 
 
