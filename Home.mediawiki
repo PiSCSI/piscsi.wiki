@@ -1,10 +1,13 @@
-= What is Red SCSI (formerly RaSCSI Reloaded) =
+= What is PiSCSI (formerly RaSCSI Reloaded) =
 {|
-|RedSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RedSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RedSCSI interface board to your system, launch the RedSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
+|PiSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. PiSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the PiSCSI interface board to your system, launch the PiSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 |[[images/rascsi_logo2_scaled.png]]
 |-
-|RedSCSI is a re-branding of the "RaSCSI Reloaded" project. There are a LOT of updates that need to be made to the documentation and this will take time. Please have patience as we work through the rebranding. There are a lot of new features as well as a new logo coming soon
-|<img width="692" alt="simple_red_scsi" src="https://user-images.githubusercontent.com/34318535/202761505-057c462b-6731-4f7b-868f-cb561572bc83.png">
+|PiSCSI is a re-branding of the "RaSCSI Reloaded" project. There are a LOT of updates that need to be made to the documentation and this will take time. Please have patience as we work through the rebranding. There are a lot of new features as well as a new logo coming soon
+
+![image]()
+
+|<img width="692" alt="simple_red_scsi" src="https://user-images.githubusercontent.com/34318535/203451450-441a6767-674b-428a-b5c6-61d4b09d0f90.png">
 |}
 
 
@@ -13,7 +16,7 @@
 |<dl>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]] akuker's Tindie Store] </dt>
 <dd>- Support the maintainer of the Github repository ;]</dd>
-<dd>- All RaSCSI Reloaded configurations, daisy chain daughter board plus others</dd>
+<dd>- All PiSCSI configurations, daisy chain daughter board plus others</dd>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
