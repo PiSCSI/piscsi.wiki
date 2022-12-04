@@ -67,18 +67,21 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 = Project Comparison =
 {|class="wikitable"
 !scope="col"| 
-!scope="col"| PiSCSI Reloaded
+!scope="col"| PiSCSI
+!scope="col"| RaSCSI
 !scope="col"| BlueSCSI
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
 |Links to more information
 |[https://github.com/piscsi/piscsi/wiki Wiki], [https://github.com/piscsi/piscsi GitHub]
+|[https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ Archived homepage]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
 |-
 |Cost
+|$$
 |$$
 |$
 |$$
@@ -86,11 +89,13 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 |-
 |Primary target systems
 |SCSI standards compliant
+|Sharp X68000
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |General SCSI
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |-
 |Run-time configurable
+|✅
 |✅
 |❌
 |❌
@@ -101,14 +106,17 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 |❌
 |❌
 |❌
+|❌
 |-
 |[https://play.google.com/store/apps/details?id=de.rascsi Android App]
 |✅
 |❌
 |❌
 |❌
+|❌
 |-
 |HD device
+|✅
 |✅
 |✅
 |✅
@@ -119,20 +127,24 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 |✅
 |✅
 |✅
+|✅
 |-
 |Floppy device
 |✅
+|❌
 |❌
 |✅
 |❌
 |-
 |Removable device
 |✅
+|✅
 |❌
 |✅
 |❌
 |-
 |MO device
+|✅
 |✅
 |❌
 |✅
@@ -144,9 +156,11 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 |❌
 |❌
 |❌
+|❌
 |-
 |Ethernet device<br>(DaynaPort SCSI/Link)
 |✅
+|❌
 |❌
 |❌
 |❌
@@ -155,7 +169,15 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 |❌
 |❌
 |❌
+|❌
 |✅
+|-
+|Sharp X68000 Host Adapter
+|❌
+|✅
+|❌
+|❌
+|❌
 |}
 
 = Raspberry Pi and System compatibility = 
