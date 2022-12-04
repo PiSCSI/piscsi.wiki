@@ -49,14 +49,14 @@
 __TOC__
 
 = Introduction and history =
-PiSCSI was originally developed by [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://en.wikipedia.org/wiki/X68000 Sharp X68000].
+PiSCSI is forked from RaSCSI which was originally developed by [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://github.com/PiSCSI/piscsi/wiki/Sharp-X68000 Sharp X68000].
 
-The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original PiSCSI project.
+The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original RaSCSI project.
 
 PiSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/piscsi/piscsi/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 == Select Tutorial Videos ==
-Warning: Older videos may contain outdated information, since PiSCSI Reloaded is a rapidly developing project.
+Warning: Older videos may contain outdated information, since PiSCSI is a rapidly developing project.
 
 * [https://www.youtube.com/watch?v=-qRG-0Pne-I The Macintosh Librarian tutorial and demonstration on a Color Classic] (Dec 30, 2021)
 * [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using PiSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
