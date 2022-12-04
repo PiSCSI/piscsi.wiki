@@ -1,15 +1,14 @@
 = Compatibility =
-RaSCSI was originally developed using the SCSI controller code of the X68000 emulator XM6 TypeG, and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It works also with Mach-2.
+The original RaSCSI project was developed using the SCSI controller code of the [https://en.wikipedia.org/wiki/X68000 X68000] emulator XM6 TypeG, and tested on a X68000 PRO with internal SASI and a genuine SCSI board, internal X68030 SCSI, and XVI Compact internal SCSI. It works also with Mach-2.
 
 Other users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform. The SCSI interface of a SUPER or later is recommended. Multiple SCSI interfaces in one system work well too.
 
-As of PiSCSI Reloaded v22.10.01, SASI support has been deprecated.
+PiSCSI has inherited the general feature set of RaSCSI. However, as of the Oct 2022 release, SASI hard disk support has been deprecated. In addition, the X68000 specific features described below may or may not work fully, since the development team does not have the environment nor the know-how to properly test it.
 
 == X68000 OS support ==
 Human68k 3.02 is recommended to use all functions, because the Ethernet function and the remote drive function are provided only by the Human68k device driver. If you are using only SCSI mass storage devices, it is no problem to use NetBSD etc.
 
 = X68000 Features =
-
 PiSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The Host Bridge together with the following X68000 specific drivers enables a range of features.
 
 There are two special drivers for the X68000 that enable these features.
@@ -119,27 +118,11 @@ Extended options for RASETHER
 ```
 
 == Configure the Raspberry Pi ==
-FOR WIFI REFER TO [https://github.com/piscsi/piscsi/wiki/Dayna-Port-SCSI-Link]
+The setup and configuration steps are equal to those for [https://github.com/piscsi/piscsi/wiki/Dayna-Port-SCSI-Link].
 
-FOR LAN REFER TO ...
+For instance, configure a network connection between the Raspberry Pi on 10.10.20.2 and X68000 on 10.10.20.3.
 
--OUTDATED START- 
-We will be using a TAP interface, so we need to enable it. It may already be enabled on your system by default. Check for the existence of /dev/net/tun on your system.
-
-Create the TAP interface like this, for example:
-
-```
-[Add to your startup script, such as /etc/rc.local]
-  ip tuntap add piscsi0 mode tap user root
-  ip link set piscsi0 up
-  ifconfig piscsi0 inet 192.168.68.1/8 up
-  route add -net 192.168.68.0 netmask 255.255.255.0 dev piscsi0
-```
--OUTDATED END-
-
-This enables a network connection between the Raspberry Pi on 10.10.20.2 and X68000 on 10.10.20.3.
-
-Additional configuration may be required depending on your environment. For WiFi, please utilize RASCSI Reloaded to mount the RASCI BRIDGE using 10.10.20.1/24.
+Additional configuration may be required depending on your environment. For WiFi, please attach the RASCI BRIDGE device using inet parameter 10.10.20.1/24.
 
 = Host Filesystem Integration =
 PiSCSI provides similar functionality to Windrv and WindrvXM that are commonly used with X68000 emulators XM6/XM6 Kai/TypeG. Using the RASDRV.SYS driver you can mount and access the Raspberry Pi file system from your X68000 and carry out any file operations.
@@ -163,4 +146,4 @@ If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It
 For other options, refer to the documentation for WindrvXM.
 
 = Other Versions =
-[https://github.com/rascsi/rascsi RaSCSI] contains the original RaSCSI codebase by GIMONS. It maintains the original feature set geared towards X68000, such as the Net Device and Host Services. You may want to try this version of the software out instead if you're using your RaSCSI with a X68000. It's expected to be compatible with PiSCSI and RaSCSI hardware.
+The [https://github.com/rascsi/rascsi RaSCSI] repo contains the original RaSCSI codebase by GIMONS. It maintains the original feature set geared towards X68000, such as the Net Device and Host Services. You may want to try this version of the software out instead if you're using your PiSCSI with an X68000. It's expected to be compatible with PiSCSI and RaSCSI hardware.
