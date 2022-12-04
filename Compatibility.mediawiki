@@ -1,11 +1,11 @@
-= RaSCSI Reloaded Compatibility details =
+= PiSCSI Reloaded Compatibility details =
 
-Below you will find information around the various compatibility aspects of the RaSCSI hardware and software. As the project is under active development, this page will get frequent updates. As much as the page lists systems that work with RaSCSI, configurations listed do not indicate an guarantee on the setup, just that someone just like you has tested and verified it works for them.
+Below you will find information around the various compatibility aspects of the PiSCSI hardware and software. As the project is under active development, this page will get frequent updates. As much as the page lists systems that work with PiSCSI, configurations listed do not indicate an guarantee on the setup, just that someone just like you has tested and verified it works for them.
 
 __TOC__
 
 = Raspberry Pi compatibility =
-RaSCSI has been tested with several Raspberry Pi models.
+PiSCSI has been tested with several Raspberry Pi models.
 
 {| class="wikitable"
 ! scope="col"| Raspberry Pi model
@@ -38,17 +38,17 @@ RaSCSI has been tested with several Raspberry Pi models.
 
 Any Raspberry Pi with a 40-pin connector should work fine. For the best performance, use a Raspberry Pi 4 with a fast SD card. Please be mindful of cooling your RPi, as the CPU clock may fluctuate due to the influence of heat, leading to unreliable operation. It is also recommended to run your RPi system without a desktop environment, e.g. the ''Lite'' version of Raspberry Pi OS.
 
-The RaSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but testing is performed against [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian).
+The PiSCSI software does not have any special software requirements beyond a Linux OS with root access. It should run on most standard Linux distributions, but testing is performed against [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian).
 
-'''Note:''' RaSCSI is primarily used on 32-bit operating systems, but it has been proven to work with 64-bit too.
+'''Note:''' PiSCSI is primarily used on 32-bit operating systems, but it has been proven to work with 64-bit too.
 
 = System compatibility =
-This table contains the various systems RaSCSI has been tested with, and the test results. It also includes if the system was bootable from the RaSCSI presented SCSI disk.
+This table contains the various systems PiSCSI has been tested with, and the test results. It also includes if the system was bootable from the PiSCSI presented SCSI disk.
 
 {| class="wikitable"
 ! scope="col"| System
 ! scope="col"| Tested and working?
-! scope="col"| Bootable from RaSCSI?
+! scope="col"| Bootable from PiSCSI?
 ! scope="col"| Software version
 |-
 |Acorn RISC PC w/ Eesox Fast SCSI II (RISC OS 3.70/4.39)
@@ -77,7 +77,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |22.05.01
 |-
 |Apple Macintosh Plus
-|✅ (Use [https://github.com/akuker/RASCSI/wiki/Drive-Setup#Initializing_a_new_disk_on_Classic_Mac_OS Silverlining drivers])
+|✅ (Use [https://github.com/piscsi/PiSCSI/wiki/Drive-Setup#Initializing_a_new_disk_on_Classic_Mac_OS Silverlining drivers])
 |✅
 |22.07.02
 |-
@@ -278,7 +278,7 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 |-
 |Sun SPARCstation IPC & IPX
 |✅
-|✅ ([https://github.com/akuker/RASCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
+|✅ ([https://github.com/piscsi/PiSCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
 |21.12.1
 |-
 |Sun SPARCStation 5/10
@@ -312,30 +312,30 @@ This table contains the various systems RaSCSI has been tested with, and the tes
 
 If you're looking to add a new system to the System compatibility list, please perform the following tests. The following items are considered the bare minimum of functionality, and should work on other systems with your same configuration.
 
-'''Note:''' If you are testing RaSCSI on a digital sampler, please update the [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]] section instead.
+'''Note:''' If you are testing PiSCSI on a digital sampler, please update the [[PiSCSI for Hardware Samplers#compatibility|Sampler Compatibility]] section instead.
 
 == Tested and Working ==
 To be considered '''Tested and working''', please test and confirm the following functions work, and are working consistently.
 
-The following steps require attaching a Hard Drive image with RaSCSI and presenting it on a SCSI ID.
+The following steps require attaching a Hard Drive image with PiSCSI and presenting it on a SCSI ID.
 
-'''1.''' With a Hard Drive image mounted in RaSCSI, can your system (computer, sampler, etc) see the SCSI ID presented from RaSCSI?
+'''1.''' With a Hard Drive image mounted in PiSCSI, can your system (computer, sampler, etc) see the SCSI ID presented from PiSCSI?
 
-'''2.''' Are you able to mount the RaSCSI presented SCSI disk in the operating system on your system?
+'''2.''' Are you able to mount the PiSCSI presented SCSI disk in the operating system on your system?
 
-'''3.''' Are you able to format the RaSCSI presented SCSI disk?
+'''3.''' Are you able to format the PiSCSI presented SCSI disk?
 
-'''4.''' Are you able to successfully read files from the RaSCSI presented SCSI disk?
+'''4.''' Are you able to successfully read files from the PiSCSI presented SCSI disk?
 
-'''5.''' Are you able to successfully write files from the RaSCSI presented SCSI disk?
+'''5.''' Are you able to successfully write files from the PiSCSI presented SCSI disk?
 
-== Bootable from RaSCSI ==
+== Bootable from PiSCSI ==
 
-To be considered '''Bootable from RaSCSI''', please test and confirm the following functions work, and are working consistently.
+To be considered '''Bootable from PiSCSI''', please test and confirm the following functions work, and are working consistently.
 
-'''1.''' If possible, confirm that your system will boot its main operating system from the RaSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
+'''1.''' If possible, confirm that your system will boot its main operating system from the PiSCSI. This may not be possible as not all configurations have the ability to boot from a SCSI device.
 
 = See Also =
 
-* [[RaSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
+* [[PiSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
 * [https://github.com/rdmark/RASCSI-X68k/wiki#Compatibility Japanese Home Computer Compatibility] (RaSCSI-X68k)

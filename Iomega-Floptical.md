@@ -6,12 +6,12 @@ Report taken on a Mac Classic II running OS 7.5.3, and v4.04 of the Iomega Flopt
 
 I don't have a report of what it looks like with a 21MB disk in the drive because I haven't got one yet.
 
-## Usage with RaSCSI
+## Usage with PiSCSI
 
-As of RaSCSI v21.11.01, an Iomega Floptical 1.44MB named drive profile comes standard with the package which can be used on the fly from the Web Interface. You can also use the -n option with rasctl on the command line to set up a simulated Floptical device with RaSCSI.
+As of PiSCSI v21.11.01, an Iomega Floptical 1.44MB named drive profile comes standard with the package which can be used on the fly from the Web Interface. You can also use the -n option with scsictl on the command line to set up a simulated Floptical device with PiSCSI.
 
 ```
-$ rasctl -i 6 -c attach -t scrm -n "IOMEGA:Io20S         *F:PP33" -f floppy_image.hdr
+$ scsictl -i 6 -c attach -t scrm -n "IOMEGA:Io20S         *F:PP33" -f floppy_image.hdr
 ```
 
 The Floptical driver seems to only recognize an image if it is 1474560 bytes long. An existing HFS formatted image can be adjusted to fit this size.
@@ -20,16 +20,16 @@ The Floptical driver seems to only recognize an image if it is 1474560 bytes lon
 $ sudo truncate --size 1474560 floppy_image.hdr
 ```
 
-For convenience, it is recommended to give the floppy image files the file ending 'hdr' in order for RaSCSI to auto-detect them as removable disk images.
+For convenience, it is recommended to give the floppy image files the file ending 'hdr' in order for PiSCSI to auto-detect them as removable disk images.
 
 What works:
 * Disk images can be read from and written to. 
 * Applications and be launched and used off the image. 
-* Disks ejected by dragging them to the trash can, and new ones inserted via RaSCSI.
+* Disks ejected by dragging them to the trash can, and new ones inserted via PiSCSI.
 
 Current known limitations:
 * The inability to format disk images. An error is thrown when attempting to initialize. As a workaround, use existing good HFS formatted images or a [blank 1.44MB image](files/Blank_Floppy_HFS_1_44MB.hdr).
-* Automatic ejections triggered by Mac OS (f.e. multi-disk installers) aren't recognized by RaSCSI. Manual ejection in RaSCSI are not recognized by Mac OS.
+* Automatic ejections triggered by Mac OS (f.e. multi-disk installers) aren't recognized by PiSCSI. Manual ejection in PiSCSI are not recognized by Mac OS.
 * Booting from a floppy disk. I have tried modifying existing boot disks and add the Floptical driver to them (e.g. Mac OS 8.1 Disk Tools) with a Power Mac 8600. The machine stalls for a minute on a grey screen attempting to boot off the Floptical device, but ultimately fails to recognize it.
 
 ## Report with no disk in drive

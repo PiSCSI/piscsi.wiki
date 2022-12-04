@@ -1,12 +1,12 @@
-A SCSI printer is implemented as ''SCLP'' device since RaSCSI release 22.05.
+A SCSI printer is implemented as ''SCLP'' device since PiSCSI release 22.05.
 
-Device drivers for [Atari ST/TT/Falcon and the Milan](https://github.com/akuker/RASCSI/wiki/RaSCSI-Client-Tools) are available. The device driver sources are [provided on GitHub](https://github.com/uweseimet/atari_public/tree/main/RASCSI).
+Device drivers for [Atari ST/TT/Falcon and the Milan](https://github.com/piscsi/piscsi/wiki/PiSCSI-Client-Tools) are available. The device driver sources are [provided on GitHub](https://github.com/uweseimet/atari_public/tree/main/RASCSI).
 
 # Development Resources
 
 ## Classic Macintosh
 
-Apple produced *two* SCSI printers which could be emulated. They made the low cost [LaserWriter SC], which uses bitmaps like the ImageWriter while the [LaserWriter IISC] is a higher cost PostScript printer. Emulating these devices in RaSCSI would be one way to support printing using Apple drivers.
+Apple produced *two* SCSI printers which could be emulated. They made the low cost [LaserWriter SC], which uses bitmaps like the ImageWriter while the [LaserWriter IISC] is a higher cost PostScript printer. Emulating these devices in PiSCSI would be one way to support printing using Apple drivers.
 
 [LaserWriter SC]: https://lowendmac.com/1990/personal-laserwriter-sc
 [LaserWriter IISC]: https://lowendmac.com/1988/laserwriter-iisc

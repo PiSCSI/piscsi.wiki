@@ -38,7 +38,7 @@
 |-
 | <dl>
 <dt>You are welcome to build your own!</dt>
-<dd>- The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
+<dd>- The [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
 <dd>- [https://www.jlcpcb.com JLCPCB] is commonly used, since they are able to pre-install the tiny resistors in the factory for a low fee.</dd>
 </dl>
 |}
@@ -53,16 +53,16 @@ PiSCSI was originally developed by [https://web.archive.org/web/20220520151335/h
 
 The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original PiSCSI project.
 
-PiSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/akuker/RASCSI/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
+PiSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/piscsi/piscsi/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 == Select Tutorial Videos ==
 Warning: Older videos may contain outdated information, since PiSCSI Reloaded is a rapidly developing project.
 
 * [https://www.youtube.com/watch?v=-qRG-0Pne-I The Macintosh Librarian tutorial and demonstration on a Color Classic] (Dec 30, 2021)
-* [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using RaSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
+* [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using PiSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
 * [https://www.youtube.com/watch?v=Pat42MNRhhA Mac84 tutorial and DaynaPORT Ethernet interface how-to] (Jul 31, 2021)
-* [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30] (Oct 11, 2020)
-* [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of RaSCSI assembly] (Oct 10, 2020)
+* [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of PiSCSI in use on a SE/30] (Oct 11, 2020)
+* [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of PiSCSI assembly] (Oct 10, 2020)
 
 = Project Comparison =
 {|class="wikitable"
@@ -73,7 +73,7 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 !scope="col"| MacSD
 |-
 |Links to more information
-|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
+|[https://github.com/piscsi/piscsi/wiki Wiki], [https://github.com/piscsi/piscsi GitHub]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
 |[http://macsd.com macsd.com]
@@ -160,10 +160,10 @@ Warning: Older videos may contain outdated information, since PiSCSI Reloaded is
 
 = Raspberry Pi and System compatibility = 
 
-With many people working on and testing PiSCSI on their own systems, you can find details on what Raspberry Pis and which computers work together. Check out the [https://github.com/akuker/RASCSI/wiki/Compatibility Compatibility] page.
+With many people working on and testing PiSCSI on their own systems, you can find details on what Raspberry Pis and which computers work together. Check out the [https://github.com/piscsi/piscsi/wiki/Compatibility Compatibility] page.
 
 = Benchmarks =
-Benchmark testing has been performed with the PiSCSI on a few different Raspberry Pi models. Please check the [https://github.com/akuker/RASCSI/wiki/Benchmarks benchmarks] page for additional details.
+Benchmark testing has been performed with the PiSCSI on a few different Raspberry Pi models. Please check the [https://github.com/piscsi/piscsi/wiki/Benchmarks benchmarks] page for additional details.
 
 -----
 
@@ -177,13 +177,13 @@ The hardware component of PiSCSI interfaces with GPIO pins on the Raspberry Pi t
 |}
 
 == Assembling your own ==
-For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[Full Size RaSCSI Assembly|full size]] or [[RaSCSI Zero Assembly|Zero]] assembly page for instructions on building your own PiSCSI board. 
+For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[Full Size PiSCSI Assembly|full size]] or [[PiSCSI Zero Assembly|Zero]] assembly page for instructions on building your own PiSCSI board. 
 
 == Alternate Connection Method ==
 Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
 
 == Expansion options ==
-The PiSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display]] or a [[RaSCSI-Control-Board|Control Board]] to the PiSCSI.
+The PiSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display]] or a [[PiSCSI-Control-Board|Control Board]] to the PiSCSI.
 
 -----
 
@@ -192,7 +192,7 @@ The PiSCSI board has had an additional header installed exposing the I2C bus. Wi
 Once you have PiSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the PiSCSI software can be found on the [[Setup Instructions]] page.
 
 == Connecting PiSCSI to your computer ==
-Now that you have the PiSCSI board connected to your Raspberry Pi, and have the software downloaded and installed, next is to connect the PiSCSI device to your computer. Details on SCSI devices, termination and cabling can be found on the [[Connecting the RaSCSI]] page.
+Now that you have the PiSCSI board connected to your Raspberry Pi, and have the software downloaded and installed, next is to connect the PiSCSI device to your computer. Details on SCSI devices, termination and cabling can be found on the [[Connecting the PiSCSI]] page.
 
 == I have the software and everything connected, what next? ==
 With the PiSCSI board attached to your computer, and PiSCSI downloaded and installed, instructions on creating and attaching disk images can be found on the [[Drive Setup]] page.
@@ -204,9 +204,9 @@ Additionally, a web interface can be used to attach and detach images, manage th
 = References =
 
 == PiSCSI manpages ==
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rascsi_man_page.txt rascsi manpage]
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rasctl_man_page.txt rasctl manpage]
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/scsimon_man_page.txt scsimon manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/rascsi_man_page.txt rascsi manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsictl_man_page.txt scsictl manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsimon_man_page.txt scsimon manpage]
 
 == Software ==
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
@@ -228,7 +228,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
 * [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
 * [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
-* [https://www.rascsi.de RaSCSI Control App for Android]
+* [https://www.rascsi.de PiSCSI Control App for Android]
 
 == Hardware ==
 * Microchip SCSI documentation
@@ -238,5 +238,5 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * [http://www.bitsavers.org/pdf/adaptec/ACB-4000/400003-00A_ACB-4000A_Users_Manual_Oct85.pdf Seagate HD Technical Information]
 
 == Others ==
-* [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ The original RaSCSI development thread on 68kmla]
-* [https://github.com/rdmark/RASCSI-X68k RASXSI-X68k], a fork of GIMONS' RaSCSI that retains support for the X68000
+* [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ The original PiSCSI development thread on 68kmla]
+* [https://github.com/rdmark/piscsi-X68k RASXSI-X68k], a fork of GIMONS' RaSCSI that retains support for the X68000

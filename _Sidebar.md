@@ -1,15 +1,15 @@
 <img src="images/rascsi_logo2_scaled.png" width="48">
 
-* [Home](/akuker/RASCSI/wiki)
+* [Home](/piscsi/PiSCSI/wiki)
   * [Roadmap](./Roadmap)
 * Initial Setup
-  * [Assembly - Full Size](./Full-Size-RaSCSI-Assembly)
-  * [Assembly - RaSCSI Zero](./RaSCSI-Zero-Assembly)
-  * [Connecting the RaSCSI](./Connecting-the-RaSCSI)
+  * [Assembly - Full Size](./Full-Size-PiSCSI-Assembly)
+  * [Assembly - PiSCSI Zero](./PiSCSI-Zero-Assembly)
+  * [Connecting the PiSCSI](./Connecting-the-PiSCSI)
   * [Setup Instructions](./Setup-Instructions)
   * [Drive Setup](./Drive-Setup)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
-  * [Control Board (Optional)](./RaSCSI-Control-Board)
+  * [Control Board (Optional)](./PiSCSI-Control-Board)
   * [Troubleshooting](./Troubleshooting)
 * Documentation
   * [Hardware Versions](./Hardware-Versions)
@@ -23,8 +23,8 @@
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
   * [Vintage Web Proxy](./Vintage-Web-Proxy)
-  * [RaSCSI Control Android App](./RaSCSI-Control-Android-App)
-  * [RaSCSI Client Tools for Atari Computers](./RaSCSI-Client-Tools)
+  * [PiSCSI Control Android App](./PiSCSI-Control-Android-App)
+  * [PiSCSI Client Tools for Atari Computers](./PiSCSI-Client-Tools)
 * Developer Notes
   * [Robot Framework Notes](./Robot-Framework-Notes)
   * [Transceiver Comparison](./Transceiver-Comparison)

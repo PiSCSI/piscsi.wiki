@@ -8,13 +8,13 @@
 * The web interface will NOT work with this feature branch (yet)
 * To use this branch, perform the following:
 ```
-cd ~/RASCSI
+cd ~/piscsi
 git checkout feature_powerview
 git pull
 ./easyinstall.sh
 # After easyinstall is completed...
-rasctl -c attach -i 4 -f powerview
-# Currently, there is a special case in RaSCSI where it keys off the filename "powerview"
+scsictl -c attach -i 4 -f powerview
+# Currently, there is a special case in PiSCSI where it keys off the filename "powerview"
 ```
 * I've never tried to emulate multiple PowerViews at the same time.
 

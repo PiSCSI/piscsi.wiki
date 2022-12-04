@@ -1,5 +1,5 @@
 # DaynaPort SCSI/Link Ethernet
-RaSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for a host to connect to a local area network through the Raspberry Pi's network connection (either wired or wireless)
+PiSCSI has the ability to emulate a DaynaPort SCSI/Link device. This allows for a host to connect to a local area network through the Raspberry Pi's network connection (either wired or wireless)
 <table>
 <tr>
 <td><a href="images/rascsi_daynaport_wired.png"><img src="images/rascsi_daynaport_wired.png" alt="DaynaPort wired diagram" width="200"></a>
@@ -14,7 +14,7 @@ Depending upon which use case matches your situation, the Raspberry Pi configura
 
 ## Automated Setup
 
-- Download and install latest version of RaSCSI by following the [[setup instructions]].
+- Download and install latest version of PiSCSI by following the [[setup instructions]].
 
 - Run the network bridge setup script for wired or wireless:
 
@@ -23,7 +23,7 @@ Depending upon which use case matches your situation, the Raspberry Pi configura
 ./easyinstall.sh # Select option 6 to configure wired, and 7 to configure wireless bridge
 ```
 
-- Let the Pi reboot, and attach a DaynaPORT adapter to your RaSCSI as instructed in the script
+- Let the Pi reboot, and attach a DaynaPORT adapter to your PiSCSI as instructed in the script
 
 ## Manual Setup
 If you're *not* using easyinstall.sh to configure the network bridge, you can follow the manual steps below.
@@ -40,7 +40,7 @@ In this section, we're going to reconfigure the network so that eth0 is just an 
 
   - Copy the bridge configuration to `/etc/network/interfaces.d/`
   
-  ```sudo cp ~/RASCSI/src/raspberrypi/os_integration/rascsi_bridge /etc/network/interfaces.d/```
+  ```sudo cp ~/PiSCSI/src/raspberrypi/os_integration/rascsi_bridge /etc/network/interfaces.d/```
 
   - Modify the `/etc/dhcpcd.conf` file to add the following line at the bottom
   
@@ -63,12 +63,12 @@ bridge name     bridge id          STP enabled   interfaces
 rascsi_bridge   8000.869bacd8de6f  no		         eth0
 ```
 
-- After you create/attach the daynaport in Rascsi, you should be able to see a "ras0" interface attached to the bridge. Run 'brctl show' on Linux to validate this. (Note the formatting may be garbled on your terminal)
+- After you create/attach the daynaport in Rascsi, you should be able to see a "piscsi0" interface attached to the bridge. Run 'brctl show' on Linux to validate this. (Note the formatting may be garbled on your terminal)
 ```
 pi@rascsi:~ $ brctl show 
 bridge name     bridge id          STP enabled   interfaces
 rascsi_bridge   8000.869bacd8de6f  no		         eth0
-                                                 ras0
+                                                 piscsi0
 ```
 
 
@@ -104,7 +104,7 @@ sudo apt-get install iptables-persistent
 
 Reboot the Pi
 
-Note that unlike the wired configuration above, RaSCSI will stand up the rascsi_bridge interface automatically when you attach the DaynaPORT device, so there is no need to copy over the interface config file to interfaces.d .
+Note that unlike the wired configuration above, PiSCSI will stand up the rascsi_bridge interface automatically when you attach the DaynaPORT device, so there is no need to copy over the interface config file to interfaces.d .
 
 On the Mac side, in the TCP/IP or MacTCP control panel choose Manual and input:
 * IP address 10.10.20.2
@@ -117,35 +117,35 @@ On the Mac side, in the TCP/IP or MacTCP control panel choose Manual and input:
 **Note:** AppleTalk/DDP won't work to communicate with other devices on the network with this configuration, but TCP will work fine.
 
 
-# Attach a DaynaPORT adapter to your RaSCSI configuration
+# Attach a DaynaPORT adapter to your PiSCSI configuration
 
 There are four ways to accomplish this:
 1. Launch 'rascsi' with parameters on the command line (when not running as a service)
 2. Edit the rascsi.service configuration to attach devices on launch (when running as a service)
-3. Use 'rasctl' to dynamically attach the device on a running rascsi instance
+3. Use 'scsictl' to dynamically attach the device on a running rascsi instance
 4. Use the [[web interface]] to attach the device
 
 Note that by default, the DaynaPORT device will launch with parameters 'eth0,wlan0' meaning it will attempt to use eth0 first, and if unavailable then wlan0.  Also, note that the default IP address / netmask is 10.10.20.1/24.  So for most usecases, if you follow the automated process and use the default values, you don't have to specify any parameters when attaching the DaynaPORT device and it should work out of the box.
 
-Ex. with rascsi / wired / DHCP, RaSCSI *not* running as a service
+Ex. with rascsi / wired / DHCP, PiSCSI *not* running as a service
 ```sudo rascsi -ID 6 -t scdp eth0```
 
-Ex. with rasctl / wired / DHCP, RaSCSI already running
-```rasctl -i 6 -c attach -t scdp -f eth0```
+Ex. with scsictl / wired / DHCP, PiSCSI already running
+```scsictl -i 6 -c attach -t scdp -f eth0```
 
-Ex. with rascsi / wireless / static IP, RaSCSI *not* running as a service
+Ex. with rascsi / wireless / static IP, PiSCSI *not* running as a service
 ```sudo rascsi -ID 6 -t scdp wlan0:10.10.20.1/24```
 
-Ex. with rasctl / wireless / static IP, RaSCSI already running
-```rasctl -i 6 -c attach -t scdp -f wlan0:10.10.20.1/24```
+Ex. with scsictl / wireless / static IP, PiSCSI already running
+```scsictl -i 6 -c attach -t scdp -f wlan0:10.10.20.1/24```
 
 
-## **(Optional)** Configure RaSCSI to start up with your DaynaPORT configuration
+## **(Optional)** Configure PiSCSI to start up with your DaynaPORT configuration
 
-Here you have two options.  Either have the RaSCSI Web UI read your *default* configuration file on startup, or hard code the launch parameters in the rascsi.service ExecStart argument.  The latter is more permanent, while the former can be managed more easily through the Web UI.  Also note that the Web UI configuration will override whatever is defined in rascsi.service.
+Here you have two options.  Either have the PiSCSI Web UI read your *default* configuration file on startup, or hard code the launch parameters in the rascsi.service ExecStart argument.  The latter is more permanent, while the former can be managed more easily through the Web UI.  Also note that the Web UI configuration will override whatever is defined in rascsi.service.
 
 - Web UI configuration option:
-Once you've attached your DaynaPORT device with just the right parameters, you can save that as a RaSCSI Web UI configuration file.  If you name it *default* (~/.config/rascsi/default.json) that configuration will be loaded when the Web UI starts up for ultimate convenience!
+Once you've attached your DaynaPORT device with just the right parameters, you can save that as a PiSCSI Web UI configuration file.  If you name it *default* (~/.config/rascsi/default.json) that configuration will be loaded when the Web UI starts up for ultimate convenience!
 
 - rascsi.service ExecStart option:
 Modify your service startup script to automatically add the DaynaPort at startup. To do this, open `/etc/systemd/system/rascsi.service` with a text editor. Modify the ExecStart line to add the ID and device. For example:
@@ -176,7 +176,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 - Download [MacTCP 2.0.6](https://macintoshgarden.org/apps/mactcp-206) and apply the unofficial 2.1 patch, then move it into the Extensions folder (SSW 7.0+) or in the root of the System Folder (SSW 6.0.x or earlier)
 - Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/daynaport-drivers)
 - Reboot your Macintosh
-- Open up the MacTCP control panel and configure it with a static IP address matching the rascsi_bridge configuration on your RaSCSI
+- Open up the MacTCP control panel and configure it with a static IP address matching the rascsi_bridge configuration on your PiSCSI
 -- Example below for when rascsi_bridge is set to 10.10.20.1, and using Google Public DNS servers
 - Reboot your Macintosh again
 - Test your network connection with [MacTCP Ping](https://macintoshgarden.org/apps/mactcp-ping) by f.e. pinging a DNS server (8.8.8.8)
@@ -223,7 +223,7 @@ After you click Continue, it may take a few seconds for the diagnostics to run. 
 
 Another excellent troubleshooting tool it Apple's [OTTool 1.2.1](https://macintoshgarden.org/sites/macintoshgarden.org/files/apps/OTTool_1.2.1.sit).  It requires Open Transport 1.3 to be installed, provides detailed information about the network interface, and has several built-in features for domain name resolution, ping, traceroute, etc.
 
-One way to know that your DaynaPort interface is set up correctly locally, is that OTTool shows that the interface has been assigned an IP address. That helps you eliminate other problems such as bridge or NAT configuration on the RaSCSI host.
+One way to know that your DaynaPort interface is set up correctly locally, is that OTTool shows that the interface has been assigned an IP address. That helps you eliminate other problems such as bridge or NAT configuration on the PiSCSI host.
 
 # <img src="images/atari.jpg" alt="Atari Logo" height="30"> Atari ST/TT/Falcon Setup Instructions
 

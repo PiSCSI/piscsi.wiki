@@ -1,6 +1,6 @@
-= What is RaSCSI =
+= What is PiSCSI =
 {|
-|RaSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. RaSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the RaSCSI interface board to your system, launch the RaSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
+|PiSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. PiSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the PiSCSI interface board to your system, launch the PiSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 |[[images/rascsi_logo2_scaled.png]]
 |}
 
@@ -11,7 +11,7 @@
 |<dl>
 <dt>[https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]] akuker's Tindie Store] </dt>
 <dd>- Support the maintainer of the Github repository ;]</dd>
-<dd>- All RaSCSI configurations, daisy chain daughter board plus others</dd>
+<dd>- All PiSCSI configurations, daisy chain daughter board plus others</dd>
 <dt>[https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
 <dt>[https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
@@ -30,7 +30,7 @@
 |[[images/320px-Flag_of_the_United_Kingdom.svg.png]]
 |<ul>
 <li><a href="https://www.intriguingindustries.co.uk/product-category/rascsi/">intriguing industries</a></li>
-<dd>- Complete virtually Plug&Play RaSCSI in PotatoFi Cases and DIY Kits </dd>
+<dd>- Complete virtually Plug&Play PiSCSI in PotatoFi Cases and DIY Kits </dd>
 <dd>- Comprehensive selection of accessories and other Mac Upgrades</dd>
 <ul>
 <li>[http://amigakit.amiga.store/rascsi-adapter-board-p-91280.html?aksid=bjnke5i310a60fqi2mq80ttda4&currency=GBP&aksid=bjnke5i310a60fqi2mq80ttda4 AmigaKit]</li>
@@ -38,12 +38,12 @@
 |-
 |[[images/320px-Flag_of_Japan.svg.png]]
 | <dl><dt>[https://gimons.booth.pm/ Gimons Developer Works]</dt>
-<dd> - Original creator of the RaSCSI</dd></dl>
+<dd> - Original creator of the PiSCSI</dd></dl>
 |-
 |[[images/do_it_yourself.png]]
 | <dl>
 <dt>You are welcome to build your own!</dt>
-<dd>- The [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
+<dd>- The [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
 <dd>- [https://www.jlcpcb.com JLCPCB] is commonly used, since they are able to pre-install the tiny resistors in the factory for a low fee.</dd>
 </dl>
 |}
@@ -60,28 +60,28 @@ RaSCSI was originally developed by [http://retropc.net/gimons/rascsi/ by GIMONS]
 
 The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond the original RaSCSI project.
 
-RaSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/akuker/RASCSI/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
+PiSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/piscsi/piscsi/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
 == Select Tutorial Videos ==
-Warning: Older videos may contain outdated information, since RaSCSI is a rapidly developing project.
+Warning: Older videos may contain outdated information, since PiSCSI is a rapidly developing project.
 
 * [https://www.youtube.com/watch?v=-qRG-0Pne-I The Macintosh Librarian tutorial and demonstration on a Color Classic] (Dec 30, 2021)
-* [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using RaSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
+* [https://www.youtube.com/watch?v=dMgAJnxiYGQ Introduction to using PiSCSI on DEC VAXstation / Alphaserver] (Nov 6, 2021)
 * [https://www.youtube.com/watch?v=Pat42MNRhhA Mac84 tutorial and DaynaPORT Ethernet interface how-to] (Jul 31, 2021)
-* [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of RaSCSI in use on a SE/30] (Oct 11, 2020)
-* [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of RaSCSI assembly] (Oct 10, 2020)
+* [https://www.youtube.com/watch?v=kLyDP9FLHlk Demonstration of PiSCSI in use on a SE/30] (Oct 11, 2020)
+* [https://www.youtube.com/watch?v=tUgxcchH2yg Livestream of PiSCSI assembly] (Oct 10, 2020)
 
 = Project Comparison =
 {|class="wikitable"
 !scope="col"| 
-!scope="col"| RaSCSI<BR>(68kmla edition)
+!scope="col"| PiSCSI<BR>(68kmla edition)
 !scope="col"| RaSCSI<BR>(GIMONS)
 !scope="col"| BlueSCSI
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
 |Links to more information
-|[https://github.com/akuker/RASCSI/wiki Wiki], [https://github.com/akuker/RASCSI GitHub]
+|[https://github.com/piscsi/piscsi/wiki Wiki], [https://github.com/piscsi/piscsi GitHub]
 |[http://retropc.net/gimons/rascsi/ Homepage]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
@@ -189,16 +189,16 @@ Warning: Older videos may contain outdated information, since RaSCSI is a rapidl
 
 = Raspberry Pi and System compatibility = 
 
-With many people working on and testing RaSCSI on their own systems, you can find details on what Raspberry Pis and which computers work together. Check out the [https://github.com/akuker/RASCSI/wiki/Compatibility Compatibility] page.
+With many people working on and testing PiSCSI on their own systems, you can find details on what Raspberry Pis and which computers work together. Check out the [https://github.com/piscsi/piscsi/wiki/Compatibility Compatibility] page.
 
 = Benchmarks =
-Benchmark testing has been performed with the RaSCSI on a few different Raspberry Pi models. Please check the [https://github.com/akuker/RASCSI/wiki/Benchmarks benchmarks] page for additional details.
+Benchmark testing has been performed with the PiSCSI on a few different Raspberry Pi models. Please check the [https://github.com/piscsi/piscsi/wiki/Benchmarks benchmarks] page for additional details.
 
 -----
 
 = Hardware Component =
 == Connection Method ==
-The hardware component of RaSCSI interfaces with GPIO pins on the Raspberry Pi to read/control the SCSI signals. As the Raspberry Pi GPIO pins operate at 3.3v and SCSI signalling is 5v, the RaSCSI interface uses bus transceivers allowing the Raspberry Pi to safely communicate on the SCSI bus. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As of Sept 2020, the suggested transceiver is the SN74LS641-1 from Texas Instruments. As development is still underway, a [[Transceiver-Comparison|comparison of different transceivers]] has been compiled.
+The hardware component of PiSCSI interfaces with GPIO pins on the Raspberry Pi to read/control the SCSI signals. As the Raspberry Pi GPIO pins operate at 3.3v and SCSI signalling is 5v, the PiSCSI interface uses bus transceivers allowing the Raspberry Pi to safely communicate on the SCSI bus. The SCSI I/O signal is used to control the direction of the Data signals, and a dedicated GPIO pin is used to control the direction of several control signals. As of Sept 2020, the suggested transceiver is the SN74LS641-1 from Texas Instruments. As development is still underway, a [[Transceiver-Comparison|comparison of different transceivers]] has been compiled.
 
 {|
 |[[images/rascsi.png | width = 275px]]
@@ -206,25 +206,25 @@ The hardware component of RaSCSI interfaces with GPIO pins on the Raspberry Pi t
 |}
 
 == Assembling your own ==
-For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[assembly]] page for instructions on building your own RaSCSI board. 
+For those who have purchased the DIY kit on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie], or have procured your own PCBs and components, check the [[assembly]] page for instructions on building your own PiSCSI board. 
 
 == Alternate Connection Method ==
 Some people have reported successfully connecting the Raspberry Pi GPIO pins directly to a SCSI interface. This may work, but runs the Raspberry Pi GPIO beyond the specifications, and ''is not recommended''.
 
 == Expansion options ==
-The RaSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display to the RaSCSI ]].
+The PiSCSI board has had an additional header installed exposing the I2C bus. With this you can install additional features like an OLED display. Read more on how to [[OLED Status Display (Optional)|connect an OLED display to the PiSCSI ]].
 
 -----
 
 = Software Component =
 == Downloading and installing the software ==
-Once you have an RaSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the RaSCSI software can be found on the [[Setup Instructions]] page.
+Once you have an PiSCSI board, instructions on how to setup your Raspberry Pi, and downloading and installing the PiSCSI software can be found on the [[Setup Instructions]] page.
 
-== Connecting RaSCSI to your computer ==
-Now that you have the RaSCSI board connected to your Raspberry Pi, and have the software downloaded and installed, next is to connect the RaSCSI device to your computer. Details on SCSI devices, termination and cabling can be found on the [[Connecting the RaSCSI]] page.
+== Connecting PiSCSI to your computer ==
+Now that you have the PiSCSI board connected to your Raspberry Pi, and have the software downloaded and installed, next is to connect the PiSCSI device to your computer. Details on SCSI devices, termination and cabling can be found on the [[Connecting the PiSCSI]] page.
 
 == I have the software and everything connected, what next? ==
-With the RaSCSI board attached to your computer, and RaSCSI downloaded and installed, instructions on creating and attaching disk images can be found on the [[Drive Setup]] page.
+With the PiSCSI board attached to your computer, and PiSCSI downloaded and installed, instructions on creating and attaching disk images can be found on the [[Drive Setup]] page.
 
 Additionally, a web interface can be used to attach and detach images, manage the images, and the Raspberry Pi itself. More details on the web interface and how to set it up can be found on the [[Web Interface]] page.
 
@@ -233,16 +233,16 @@ Additionally, a web interface can be used to attach and detach images, manage th
 = Additional Information =
 
 == What is 68kmla? ==
-[https://68kmla.org/forums/ 68kmla] is the “68k Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ part of a forum thread]. This RaSCSI project has grown far beyond the original 68k MLA community though.
+[https://68kmla.org/forums/ 68kmla] is the “68k Mac Liberation Army”. Its a group of vintage Mac (and Apple) enthusiasts who talk about nerdy stuff on the forum. This development started as [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ part of a forum thread]. This PiSCSI project has grown far beyond the original 68k MLA community though.
 
 ----
 
 = Reference =
 
-== RaSCSI manpages ==
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rascsi_man_page.txt rascsi manpage]
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/rasctl_man_page.txt rasctl manpage]
-* [https://raw.githubusercontent.com/akuker/RASCSI/master/doc/scsimon_man_page.txt scsimon manpage]
+== PiSCSI manpages ==
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/rascsi_man_page.txt rascsi manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsictl_man_page.txt scsictl manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsimon_man_page.txt scsimon manpage]
 
 == Software ==
 
@@ -265,7 +265,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/pdf/NSL_Mgr.pdf Network Services Location manager Developers Kit]
 * [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document]
 * [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
-* [https://www.rascsi.de RaSCSI Control App for Android]
+* [https://www.rascsi.de PiSCSI Control App for Android]
 
 == Hardware ==
 

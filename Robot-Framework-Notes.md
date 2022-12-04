@@ -18,8 +18,8 @@ sudo apt install genisoimage sshpass
 # Running tests
 To run the test suite, run the following commands:
 ```
-git clone https://github.com/akuker/RASCSI.git
-cd RASCSI/test/robot
+git clone https://github.com/piscsi/piscsi.git
+cd piscsi/test/robot
 robot ./
 ```
 If everything works, you should see something like this:

@@ -5,7 +5,7 @@
 The current version is made available under [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/legalcode). For additional information, see the end of this document.
 
 Some reference data captures are available here:
-https://github.com/akuker/RASCSI/tree/daynaport/doc/data_captures/daynaport
+https://github.com/piscsi/PiSCSI/tree/daynaport/doc/data_captures/daynaport
 
 # SCOPE
 This document applies to the following hardware devices:
@@ -287,4 +287,4 @@ The original revision history of this document follows:
 - Version 1.10 (22/April/2005) Added description of 'Set Interface Mode/Set MAC Address' command
 - Version 1.20 (16/July/2005) Corrected description of 'Set Interface Mode/Set MAC Address' command
 
-The current version history of this document is maintained in the RaSCSI Github Wiki at: https://github.com/akuker/RASCSI/wiki/Dayna-Port-Command-Set
+The current version history of this document is maintained in the PiSCSI Github Wiki at: https://github.com/piscsi/piscsi/wiki/Dayna-Port-Command-Set

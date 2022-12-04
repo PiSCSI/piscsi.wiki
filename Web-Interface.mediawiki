@@ -1,17 +1,17 @@
 = Security Notice! =
 
-By default, there is no user authentication for the RaSCSI Web Interface! If you intend to use it on a public network, it is strongly recommended that you [[Web Interface#Enable Authentication|enable authentication]].
+By default, there is no user authentication for the PiSCSI Web Interface! If you intend to use it on a public network, it is strongly recommended that you [[Web Interface#Enable Authentication|enable authentication]].
 
 Without authentication, anyone on your local network can do things to your Raspberry Pi like delete data, fill up your drive, reboot, etc.
 
 __TOC__
 
 
-= Setup RaSCSI Web Interface =
+= Setup PiSCSI Web Interface =
 
 These instructions assume you've worked through the [[Setup Instructions]] and [[Drive Setup]] articles. If you have not done so already, visit those pages first, as there are dependencies in this article that rely on those instructions being completed already.
 
-The RaSCSI web interface is written in Python and served up with NGINX Server.
+The PiSCSI web interface is written in Python and served up with NGINX Server.
 
 NOTE: This process is not required if you've ran `easyinstall.sh`
 
@@ -20,7 +20,7 @@ NOTE: This process is not required if you've ran `easyinstall.sh`
 sudo apt install genisoimage python3 python3-venv nginx unzip protobuf-compiler
 ```
 
-'''2.''' Gives nginx the needed permissions to manage the RaSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
+'''2.''' Gives nginx the needed permissions to manage the PiSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
 
 ```
 sudo visudo
@@ -40,19 +40,19 @@ Once done, save your changes and exit.
 
 '''4.''' Compile the Python protobuf library
 
-This expects that you have checked out the RaSCSI code to ~/RASCSI as the pi user.
+This expects that you have checked out the PiSCSI code to ~/piscsi as the pi user.
 
 ```
-protoc -I=/home/pi/RASCSI/src/raspberrypi --python_out=/home/pi/RASCSI/python/web/src rascsi_interface.proto
+protoc -I=/home/pi/piscsi/src/raspberrypi --python_out=/home/pi/piscsi/python/web/src rascsi_interface.proto
 ```
 
 '''5.''' Create the new service
 
 ```
-    sudo cp -f ~/RASCSI/python/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
-    sudo cp -f ~/RASCSI/python/web/service-infra/502.html /var/www/html/502.html
+    sudo cp -f ~/piscsi/python/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
+    sudo cp -f ~/piscsi/python/web/service-infra/502.html /var/www/html/502.html
 
-    sudo cp ~/RASCSI/src/web/service-infra/rascsi-web.service /etc/systemd/system/rascsi-web.service
+    sudo cp ~/piscsi/src/web/service-infra/rascsi-web.service /etc/systemd/system/rascsi-web.service
     sudo systemctl daemon-reload
     sudo systemctl enable rascsi-web
     sudo systemctl start rascsi-web
@@ -60,7 +60,7 @@ protoc -I=/home/pi/RASCSI/src/raspberrypi --python_out=/home/pi/RASCSI/python/we
 
 '''6.''' Adjust permissions on the Images Directory
 
-The RaSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [[Drive Setup]] document. If you haven't done so already, follow the instructions in the [[Drive Setup]] document before proceeding.
+The PiSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [[Drive Setup]] document. If you haven't done so already, follow the instructions in the [[Drive Setup]] document before proceeding.
 
 For NGINX to have permissions to read and write to /home/pi/images, we will adjust permissions on <code>/home/pi/images</code> and add the <code>www-data</code> account to the <code>pi</code> group. Run the following command to make these changes.
 
@@ -84,7 +84,7 @@ www-data : www-data pi
 
 '''7.''' Create the config dir
 
-The RaSCSI Web Interface stores configuration files in a directly, by default ~/.config/rascsi . You need to create and adjust the permissions on this directory.
+The PiSCSI Web Interface stores configuration files in a directly, by default ~/.config/rascsi . You need to create and adjust the permissions on this directory.
 
 ```
 mkdir -p ~/.config/rascsi
@@ -97,7 +97,7 @@ chmod -R 775 ~/.config/rascsi
 If you are not using the rascsi-web service, or have stopped the service, you can launch the Web Interface manually like this:
 
 ```
-cd ~/RASCSI/python/web
+cd ~/piscsi/python/web
 ./start.sh
 ```
 
@@ -143,7 +143,7 @@ In our example, the IPv4 IP address of the Pi is 10.0.0.185
 
 = Using the web interface directly from your Mac =
 
-If your Mac has a network connection, and can communicate with your Raspberry Pi, you can manage RaSCSI from that computer.
+If your Mac has a network connection, and can communicate with your Raspberry Pi, you can manage PiSCSI from that computer.
 
 The functionality of the web interface has been tested with the following "vintage" web browsers. The formatting doesn't look as good as a modern browser, but its still fully usable!
 * Netscape 3.x
@@ -154,9 +154,9 @@ The functionality of the web interface has been tested with the following "vinta
 
 = Enable Authentication =
 
-As of v21.11.01, RaSCSI has opt-in Web Interface user authentication. While the Web Interface still communicates over unencrypted http, this won't protect against sophisticated malicious users and network sniffing, it does protect against casual attacks and misuse.
+As of v21.11.01, PiSCSI has opt-in Web Interface user authentication. While the Web Interface still communicates over unencrypted http, this won't protect against sophisticated malicious users and network sniffing, it does protect against casual attacks and misuse.
 
-'''Note:''' The below process has been automated in the easyinstall.sh script. Launch the script and choose the ''enable authentication for the RaSCSI Web Interface'' option to enable authentication and grant access to the user who launched the script.
+'''Note:''' The below process has been automated in the easyinstall.sh script. Launch the script and choose the ''enable authentication for the PiSCSI Web Interface'' option to enable authentication and grant access to the user who launched the script.
 
 The Web Interface will enable authentication if the <code>rascsi</code> group exists on the system.
 
@@ -172,4 +172,4 @@ $ sudo usermod -a -G rascsi pi
 
 Now when you load the Web Interface, you should see a login form in the header of the page. The login session will be stored in a browser cookie and retained as long as the cookie is alive. Use the Log Out function in the header to terminate the session.
 
-When authentication is enabled, anonymous users will only be able to carry out certain basic actions such as viewing device info or accessing RaSCSI logs.
+When authentication is enabled, anonymous users will only be able to carry out certain basic actions such as viewing device info or accessing PiSCSI logs.

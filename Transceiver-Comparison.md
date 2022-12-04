@@ -1,9 +1,9 @@
-The original RaSCSI uses the [SN74LS641](https://www.ti.com/lit/ds/symlink/sn74ls641.pdf) bus transceiver. However, with each device needed 4 of these @ $3.30 each, the amounts to a significant percentage of the cost. The following contains some notes regarding what other SCSI emulators have used.
+The original PiSCSI uses the [SN74LS641](https://www.ti.com/lit/ds/symlink/sn74ls641.pdf) bus transceiver. However, with each device needed 4 of these @ $3.30 each, the amounts to a significant percentage of the cost. The following contains some notes regarding what other SCSI emulators have used.
 
 
-| Suitable for RaSCSI? | Product | Chip and Datasheet | Cost ($) | Qty needed | Notes |
+| Suitable for PiSCSI? | Product | Chip and Datasheet | Cost ($) | Qty needed | Notes |
 | - | - | - |  - |  - |  - | 
-| ✅ | RaSCSI Original Version | [SN74LS641-1](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D) | [$3.66 US](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D)|  4 |  VCC is 5v |
+| ✅ | PiSCSI Original Version | [SN74LS641-1](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D) | [$3.66 US](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74LS641-1DW?qs=SL3LIuy2dWxXHvPKLk%252BfLw%3D%3D)|  4 |  VCC is 5v |
 | ✅❓ | Potential Candidate | [SN74ALS245A-1](https://www.ti.com/lit/ds/symlink/sn74als245a.pdf) | [$1.42 US](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74ALS245A-1NSR?qs=zhgwDAIOVxtxt0cXsshpuw%3D%3D) | 4 | VCC 5v, -1 unit will sink 48mA |
 | ✅❓ | Potential Candidate | [SN74F245DW](https://www.ti.com/lit/ds/symlink/sn74f245.pdf?)| [$1.11 US](https://www.mouser.com/ProductDetail/Texas-Instruments/SN74F245DW?qs=rshUhwi3fbYzYsqSsk5U6A%3D%3D) | 4 | Low state current can sink 48mA|
 | ✅❓ | Potential Candidate | [SN74ABT245B](https://www.ti.com/lit/ds/symlink/sn74abt245b.pdf) | [$1.00 - $1.30 US](https://www.mouser.com/c/semiconductors/logic-ics/bus-transceivers/?m=Texas%20Instruments&series=SN74ABT245B) | 4 | |
@@ -16,7 +16,7 @@ The original RaSCSI uses the [SN74LS641](https://www.ti.com/lit/ds/symlink/sn74l
 | ❌ | Unsuitable| [SN7406DRG4](https://www.ti.com/lit/ds/symlink/sn7406.pdf?HQS=TI-null-null-digikeymode-df-pf-null-wwe&ts=1599282149626)| 1.34 | 4 | Can only sink 40mA. Will require new layout and increase in chip count as it has less i/o than above. |
 | ❌ | Unsuitable | [74HCT245D](https://assets.nexperia.com/documents/data-sheet/74HC_HCT245.pdf) | [$0.69 US](https://www.mouser.com/ProductDetail/Nexperia/74HCT245D653?qs=P62ublwmbi%2FKRO6CQW%252BPyg%3D%3D)  | 4 | VCC is 5v. Datasheet reads input clamping current -20mA  |
 
-Note: as of 2020-08-04 the **SN74LS641-1** is the transceiver suggested when building the RaSCSI.
+Note: as of 2020-08-04 the **SN74LS641-1** is the transceiver suggested when building the PiSCSI.
 
 
 Some additional parts
@@ -95,8 +95,8 @@ See [section 5.4 of the SCSI-2 standard](https://www.staff.uni-mainz.de/tacke/sc
     configurations, it is recommended that the nominal switching threshold be approximately 1.4 V. 
 
 
-### RaSCSI
-From [the v1.6 schematic](https://github.com/akuker/RASCSI/blob/master/hw/rascsi_1p6/rascsi_din.sch.pdf), the following signals need to be bidirectional:
+### PiSCSI
+From [the v1.6 schematic](https://github.com/piscsi/piscsi/blob/master/hw/rascsi_1p6/rascsi_din.sch.pdf), the following signals need to be bidirectional:
 
 > DP, D0, D1, D2, D3, D4, D5, D6, D7
 
@@ -120,7 +120,7 @@ They should probably be Schmitt-trigger inputs on the SCSI bus side. See the "Si
     0.5v SCSI Maximum Output Voltage for Asserted Signal
     0.2v Typical Driver-Asserted Signal
 
-From [the 2.x schematic](https://github.com/akuker/RASCSI/blob/master/hw/rascsi_2p1/rascsi_2p1_sch.pdf), all signals are bidirectional, switched on three different signals.
+From [the 2.x schematic](https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p1/rascsi_2p1_sch.pdf), all signals are bidirectional, switched on three different signals.
 
 Switched by `PI-DTD`:
 

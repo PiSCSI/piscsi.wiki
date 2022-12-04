@@ -1,18 +1,18 @@
 = Hardware troubleshooting =
 
 == Schematics ==
-Schematics for the RaSCSI Reloaded are available in pdf format. Choose the one that corresponds to the hardware revision of your particular board.
+Schematics for the PiSCSI Reloaded are available in pdf format. Choose the one that corresponds to the hardware revision of your particular board.
 
 === Full-size ===
-* [/akuker/RASCSI/wiki/sch/rascsi_1p5_sch.pdf 1p5]
-* [/akuker/RASCSI/wiki/sch/rascsi_1p6_sch.pdf 1p6]
-* [/akuker/RASCSI/wiki/sch/rascsi_2p2_sch.pdf 2p2]
-* [/akuker/RASCSI/wiki/sch/rascsi_2p3_sch.pdf 2p3]
-* [/akuker/RASCSI/wiki/sch/rascsi_2p4_sch.pdf 2p4]
-* [/akuker/RASCSI/wiki/sch/rascsi_2p5_sch.pdf 2p5]
+* [/piscsi/piscsi/wiki/sch/rascsi_1p5_sch.pdf 1p5]
+* [/piscsi/piscsi/wiki/sch/rascsi_1p6_sch.pdf 1p6]
+* [/piscsi/piscsi/wiki/sch/rascsi_2p2_sch.pdf 2p2]
+* [/piscsi/piscsi/wiki/sch/rascsi_2p3_sch.pdf 2p3]
+* [/piscsi/piscsi/wiki/sch/rascsi_2p4_sch.pdf 2p4]
+* [/piscsi/piscsi/wiki/sch/rascsi_2p5_sch.pdf 2p5]
 
 === Zero ===
-* [/akuker/RASCSI/wiki/sch/rascsi_zero_1p0_sch.pdf 1p0]
+* [/piscsi/piscsi/wiki/sch/rascsi_zero_1p0_sch.pdf 1p0]
 
 == Termination ==
 First step in troubleshooting is to check the termination. Seriously. Check this.
@@ -23,11 +23,11 @@ https://lowendmac.com/1998/termination-explained/
 Re-check it again.
 
 == Loopback Testing ==
-A way to check out the RaSCSI hardware is to create a loopback cable. This can be done using jumper wires or a specially-constructed DB25 male jack connector can be created to allow easy re-use.
+A way to check out the PiSCSI hardware is to create a loopback cable. This can be done using jumper wires or a specially-constructed DB25 male jack connector can be created to allow easy re-use.
 
 [[images/loopback_picture.jpg | height = 150px]][[images/loopback_option_2.jpg | height=200px]]
 
-The diagram for the loopback connections is shown here. Note that the RaSCSI connector is a FEMALE connector. If you are using a gender changer (as in the previous picture), you want to use the MALE connector pinout
+The diagram for the loopback connections is shown here. Note that the PiSCSI connector is a FEMALE connector. If you are using a gender changer (as in the previous picture), you want to use the MALE connector pinout
 
 {|
 | '''FEMALE connector pinout''' <a href="images/SCSI_Loopback_Female.png">[[images/SCSI_Loopback_Female.png]]</a>
@@ -35,13 +35,13 @@ The diagram for the loopback connections is shown here. Note that the RaSCSI con
 |}
 [https://drive.google.com/file/d/1LOT1FmA7XpJ3NWiGojUwsjnxTC_x_HD8/view?usp=sharing Link to original drawing]
 
-Once you have the loopback connections made, you can checkout the RaSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
+Once you have the loopback connections made, you can checkout the PiSCSI source code and run the loopback test python script. (Note: This requires python3 to run)
 	
 '''Before running this test:'''
 
 - '''Ensure that you have termination enabled before running this test!!'''
 
-- '''Ensure that the RaSCSI service is NOT running''' `sudo systemctl stop rascsi`
+- '''Ensure that the PiSCSI service is NOT running''' `sudo systemctl stop rascsi`
 
 - '''Double check your loopback that you do NOT have TERM POWER connected to Ground!!!'''
 
@@ -49,16 +49,16 @@ Once you have the loopback connections made, you can checkout the RaSCSI source 
 
 ```
 cd ~
-git clone https://github.com/akuker/RASCSI.git
-cd ~/RASCSI
+git clone https://github.com/piscsi/piscsi.git
+cd ~/piscsi
 # FOR NOW, the code is only available on the 'develop' branch
 git checkout develop
-cd ~/RASCSI/src/loopback_test/
+cd ~/piscsi/src/loopback_test/
 pip install RPi.GPIO
 ./test.py
 ```
 
-The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/akuker/RASCSI/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
+The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
 
 Note: this concept was original created by Saybur for the Scuznet board: https://github.com/saybur/scuznet/tree/master/testing
 
@@ -75,12 +75,12 @@ You can test each individual SCSI signal using a multimeter. This procedure is l
 
 Turn on the termination DIP switches
 
-Pull out your trusty multimeter. With the RaSCSI software running, disconnect all SCSI devices and check the voltages:
+Pull out your trusty multimeter. With the PiSCSI software running, disconnect all SCSI devices and check the voltages:
 * TPWR should be 5v
 * D0-D7 should be around 3.08v
 * Control signals should be around 3.08v
 
-STOP the RaSCSI service `sudo systemctl stop rascsi`. 
+STOP the PiSCSI service `sudo systemctl stop rascsi`. 
 
 * Check the LEDS
  raspi-gpio set 4 op dh #  ACT LED should be ON
@@ -222,7 +222,7 @@ STOP the RaSCSI service `sudo systemctl stop rascsi`.
 
 == SCSI cable issues ==
 
-SCSI is sensitive to cable length and cabling quality issues. If you are experiencing failures with certain operations in your sampler, try using a shorter cable! Note that failures may not necessarily show up as errors in the RaSCSI logs, since it might be sending messages perfectly fine that are being lost in transit.
+SCSI is sensitive to cable length and cabling quality issues. If you are experiencing failures with certain operations in your sampler, try using a shorter cable! Note that failures may not necessarily show up as errors in the PiSCSI logs, since it might be sending messages perfectly fine that are being lost in transit.
 
 = Software =
 == SPDLOG compile error ==
@@ -258,9 +258,9 @@ dtoverlay=disable-bt
 dtoverlay=disable-wifi
 ```
 
-== The RaSCSI is behaving erratically ==
+== The PiSCSI is behaving erratically ==
 
-If your RaSCSI setup is starting up but behaving erratically, it may not be getting enough power from the power supply or SCSI bus. Symptoms include the network interface going down randomly, or the SCSI host not recognizing attached devices due to lack of termination power.
+If your PiSCSI setup is starting up but behaving erratically, it may not be getting enough power from the power supply or SCSI bus. Symptoms include the network interface going down randomly, or the SCSI host not recognizing attached devices due to lack of termination power.
 
 One way to determine that the Raspberry Pi isn't getting enough power, is to observe the syslog and look for <code>Under-voltage detected!</code> messages.
 

@@ -1,12 +1,12 @@
 = Congratulations on your purchase! =
 
-If you are reading this page, it is most likely because you have purchased the PiSCSI kit (full sized version). Alternatively, you've ordered the PCBs and procured the parts to build the RaSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new RaSCSI Reloaded board.
+If you are reading this page, it is most likely because you have purchased the PiSCSI kit (full sized version). Alternatively, you've ordered the PCBs and procured the parts to build the PiSCSI pHAT for your Raspberry Pi. Either way, the following instructions are provided on how to assemble your new PiSCSI Reloaded board.
 
-Note that PiSCSI was originally called "RaSCSI Reloaded". There are no differences in the hardware between "RaSCSI Reloaded" and PiSCSI!. 
+Note that PiSCSI was originally called "RaSCSI Reloaded". There are no differences in the hardware between "PiSCSI Reloaded" and PiSCSI!. 
 
-If you have the RaSCSI Zero version, see the assembly instructions [https://github.com/akuker/RASCSI/wiki/RaSCSI-Zero-Assembly here]
+If you have the PiSCSI Zero version, see the assembly instructions [https://github.com/piscsi/PiSCSI/wiki/PiSCSI-Zero-Assembly here]
 
-If you have not yet purchased one, you can pick up your very own RaSCSI Reloaded board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
+If you have not yet purchased one, you can pick up your very own PiSCSI Reloaded board on [https://www.tindie.com/products/landogriffin/rascsi-macintosh-version/ Tindie].
 
 __TOC__
 
@@ -98,7 +98,7 @@ extra long pins
 Mounting holes have been placed in the PiSCSI board to attach it securely to any of the supported Raspberry Pi models.  M2.5 standoffs can be purchased to affix your PiSCSI to the Raspberry Pi from [https://www.amazon.com/HVAZI-320pcs-Standoffs-assortment-Male-Female/dp/B06XKWDSPT/ Amazon]
 
 === OLED Screen ===
-A header is included for mounting an optional OLED screen to the PiSCSI board. The recommended OLED screen is [https://github.com/akuker/RASCSI/wiki/OLED-Status-Display-(Optional)#Overview MakerFocus SSD1306]. Other models may be compatible, but this version has been tested with the python script included in the [https://github.com/akuker/RASCSI/tree/master/src/oled_monitor RaSCSI github repo].
+A header is included for mounting an optional OLED screen to the PiSCSI board. The recommended OLED screen is [https://github.com/piscsi/piscsi/wiki/OLED-Status-Display-(Optional)#Overview MakerFocus SSD1306]. Other models may be compatible, but this version has been tested with the python script included in the [https://github.com/piscsi/piscsi/tree/master/src/oled_monitor PiSCSI github repo].
 
 = Orientation options =
 
@@ -138,7 +138,7 @@ board. This image shows some important connection points
 on the PiSCSI board.
 
 </PRE>
-|[[images/assembly/RaSCSI_Options.png]]
+|[[images/assembly/PiSCSI_Options.png]]
 |}
 
 
@@ -245,7 +245,7 @@ to remove the extra solder.
 |-
 |}
 
-With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/akuker/RASCSI/wiki/Assembly#Install_Transceivers top of this section]. 
+With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/piscsi/piscsi/wiki/Assembly#Install_Transceivers top of this section]. 
 
 == Install Terminator Power Switch ==
 
@@ -275,9 +275,9 @@ The board should look similar to this.
 
 == Correction for issue # 672 ==
 
-There is a potential issue with the PiSCSI (aka RaSCSI reloaded) board versions 2.4 and 2.5 when it is assembled with the DB-25 connector. If you are installing the DB-25 connector on your board, it is highly recommended that you make a small "cut" on your board. Over time, it appears that the DB-25 shield will wear through the solder mask and may come into contact with the 5v signal right below it. This essentially shorts 5v to Ground. Making this small cut will prevent this from happening.
+There is a potential issue with the PiSCSI (aka PiSCSI reloaded) board versions 2.4 and 2.5 when it is assembled with the DB-25 connector. If you are installing the DB-25 connector on your board, it is highly recommended that you make a small "cut" on your board. Over time, it appears that the DB-25 shield will wear through the solder mask and may come into contact with the 5v signal right below it. This essentially shorts 5v to Ground. Making this small cut will prevent this from happening.
 
-https://github.com/akuker/RASCSI/issues/672
+https://github.com/piscsi/piscsi/issues/672
 
 
 {|

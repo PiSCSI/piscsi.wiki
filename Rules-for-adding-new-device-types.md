@@ -6,7 +6,7 @@ Steps for adding a new device type:
 2. Add code for creating the device type to the DeviceFactory class in `devices/device_factory.cpp`.
 3. Add the device type specific implementation in new .cpp/.h files located in the devices folder.
 4. Ensure to initialize the device type with its device type properties and supported SCSI commands in the Init() method.
-5. Verify that _rasctl -s_ reports the correct device type properties.
+5. Verify that _scsictl -s_ reports the correct device type properties.
 6. Update the manpages.
 
 Devices have to be subclasses of PrimaryDevice or ModeSenseDevice. Only devices backed by image files may be subclasses of the StorageDevice class. See the implementations of the Host Services (SCHS) and the SCSI Printer (SCLP) for device implementations with low complexity.

@@ -1,20 +1,20 @@
 # Overview
-This page summarizes the emulated device supported by RaSCSI, with notes on compatibility and device drivers for various platforms.
+This page summarizes the emulated device supported by PiSCSI, with notes on compatibility and device drivers for various platforms.
 
 # Device Types
 Device|Key|Supported Platforms|Notes
 ---|---|---|---
 Hard Disk Drive|SCHD|all|
-CD/DVD Drive|SCCD|all|The [Apple CD-ROM drivers](https://github.com/akuker/RASCSI/wiki/Drive-Setup#Mounting_CD_ISO_or_MO_images) in combination with RaSCSI is known to lead to incompatibility with particular ISO images
+CD/DVD Drive|SCCD|all|The [Apple CD-ROM drivers](https://github.com/piscsi/piscsi/wiki/Drive-Setup#Mounting_CD_ISO_or_MO_images) in combination with PiSCSI is known to lead to incompatibility with particular ISO images
 Removable Disk Drive|SCRM|all*|*Functionality may depend on INQUIRY masquerading and proprietary device drivers, f.e. [Iomega Floptical](Iomega-Floptical)
 Magneto-Optical Drive|SCMO|NeXT, X68000, etc.|
 DaynaPORT SCSI/Link|SCDP|Macintosh, Atari ST|Requires [device drivers](Dayna-Port-SCSI-Link)
 Host Bridge|SCBR|X68000|Enables ethernet networking and mounting a remote file system. Requires [device drivers](https://github.com/rdmark/RASCSI-X68k/wiki)
-Host Services|SCHS|Atari ST|Enables remote control of the RaSCSI. Requires [device drivers](RaSCSI-Client-Tools)
-Printer|SCLP|Atari ST|Requires [device drivers](RaSCSI-Client-Tools)
+Host Services|SCHS|Atari ST|Enables remote control of the PiSCSI. Requires [device drivers](PiSCSI-Client-Tools)
+Printer|SCLP|Atari ST|Requires [device drivers](PiSCSI-Client-Tools)
 
 # Image Types
-This describes the file endings that RaSCSI will recognize automatically, with usage notes. For non-recognized image types, you will have to specify the device type to use it as when attaching.
+This describes the file endings that PiSCSI will recognize automatically, with usage notes. For non-recognized image types, you will have to specify the device type to use it as when attaching.
 
 Image Type|File ending|Usage notes
 ---|---|---

@@ -1,12 +1,12 @@
 = Creating and attaching disk images =
 
-This section digs into creating hard drive images, checking SCSI IDs, and presenting images with RaSCSI. This document assumes you have completed the [[Full Size RaSCSI Assembly|full size]] or [[RaSCSI Zero Assembly|Zero]] assembly of your RaSCSI (if needed), have the software covered in the [[Setup Instructions]] page and connected your RaSCSI as described in the [[Connecting the RaSCSI]] instructions.  If you're starting here, consider checking those documents before proceeding.
+This section digs into creating hard drive images, checking SCSI IDs, and presenting images with PiSCSI. This document assumes you have completed the [[Full Size PiSCSI Assembly|full size]] or [[PiSCSI Zero Assembly|Zero]] assembly of your PiSCSI (if needed), have the software covered in the [[Setup Instructions]] page and connected your PiSCSI as described in the [[Connecting the PiSCSI]] instructions.  If you're starting here, consider checking those documents before proceeding.
 
 __TOC__
 
 = Creating and attaching an empty SCSI hard drive image =
 
-Boiled down, RaSCSI simply presents one or more files on the Raspberry PI file system as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use rasctl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with RaSCSI on the SCSI Bus, and how to use them on your target computer.
+Boiled down, PiSCSI simply presents one or more files on the Raspberry PI file system as SCSI Disks. So you will create or already have a file somewhere on your Raspberry Pi, use scsictl to presents it as a disk on the SCSI Bus, then your computer treats it like a hard drive, MO disk, CD Rom, etc.  This document talks about creating images, presenting them with PiSCSI on the SCSI Bus, and how to use them on your target computer.
 
 == Initial setup ==
 
@@ -61,37 +61,37 @@ The image size is specified in bytes.
 
 == Check existing SCSI IDs ==
 
-Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use <code>rasctl -l</code> to list the current SCSI IDs being used by RaSCSI.
+Once you have the image created, we need to find an unused SCSI ID to attach the image to. Use <code>scsictl -l</code> to list the current SCSI IDs being used by PiSCSI.
 
 ```
-rasctl -l
+scsictl -l
 ```
 
 For a new installation, you should see an output similar to the following.
 
 ```
-pi@raspberrypi:~ $ rasctl -l
+pi@raspberrypi:~ $ scsictl -l
 No images currently attached.
 ```
 
-From the output above, we see RaSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
+From the output above, we see PiSCSI is using no SCSI IDs. We will use ID 1 to attach our newly created 400MB image. 
 
-'''Note:''' <code>rasctl -l</code> only shows SCSI IDs presented via RaSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 the onboard SCSI controller.
+'''Note:''' <code>scsictl -l</code> only shows SCSI IDs presented via PiSCSI. It does not report other devices on the SCSI bus. You will want to use a utility or tool on your target computer to find what SCSI IDs are available to use. For example, Macintosh computers reserve SCSI ID 7 the onboard SCSI controller.
 
 == Attach new image to an unused SCSI ID ==
 
 The next two commands will attach the new_drive.hda to SCSI ID 1, then show a list of the currently attached images.
 
 ```
-rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
-rasctl -l
+scsictl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
+scsictl -l
 ```
 
 And once done, you should see something similar to ...
 
 ```
-pi@raspberrypi:~ $ rasctl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
-pi@raspberrypi:~ $ rasctl -l
+pi@raspberrypi:~ $ scsictl -i 1 -c attach -t hd -f /home/pi/images/new_drive.hda
+pi@raspberrypi:~ $ scsictl -l
 
 +----+-----+------+-------------------------------------
 | ID | LUN | TYPE | IMAGE FILE
@@ -100,9 +100,9 @@ pi@raspberrypi:~ $ rasctl -l
 +----+-----+------+-------------------------------------
 ```
 
-From the <code>rasctl</code> output above, we see <code>new_drive.hda</code> image is now attached to SCSI ID 1. 
+From the <code>scsictl</code> output above, we see <code>new_drive.hda</code> image is now attached to SCSI ID 1. 
 
-With that complete, you can boot up the target computer that has the RaSCSI attached, and initialize or format the new disk. 
+With that complete, you can boot up the target computer that has the PiSCSI attached, and initialize or format the new disk. 
 
 == Initializing a new disk on Classic Mac OS ==
 
@@ -114,7 +114,7 @@ The following images show this process on a Macintosh running Mac OS 8 (I think)
 
 * '''Note 1:''' Apple HD SC Setup and earlier versions of Drive Setup has fine grained whitelisting controlling what drives it will initialize, and how large partitions it will create on those drives. You can spoof the INQUIRY data to pretend to be a particular old drive, but that may give you a very small partition (e.g. 20MB).
 * '''Note 2:''' If you have issues initializing the drive, you may try a [https://lowendmac.com/2007/format-any-hard-drive-for-older-macs-with-patched-apple-tools/ patched Apple Drive Setup] or [https://macintoshgarden.org/apps/apple-hd-sc-setup-753-patch HD SC Setup] to bypass hard coded limitations. Or, you may also consider trying a 3rd party tool such as [https://macintoshgarden.org/apps/lido-756 Lido], [https://macintoshgarden.org/apps/scsiprobe SCSI Probe] or [https://macintoshgarden.org/apps/lacie-silverlining-531-more Silverlining].  They can be more forgiving than Apple's Drive Setup.
-* '''Note 3:''' At the time of writing, only ''Silverlining'' drivers are confirmed working with the ''Macintosh Plus''. Lido drivers and Apple drivers are known to not be compatible with a RaSCSI emulated drive on the Plus. See [https://github.com/akuker/RASCSI/issues/656 issue#656] for more information.
+* '''Note 3:''' At the time of writing, only ''Silverlining'' drivers are confirmed working with the ''Macintosh Plus''. Lido drivers and Apple drivers are known to not be compatible with a PiSCSI emulated drive on the Plus. See [https://github.com/piscsi/PiSCSI/issues/656 issue#656] for more information.
 
 |-
 |[[images/initialize_drive2.png]]
@@ -127,19 +127,19 @@ The following images show this process on a Macintosh running Mac OS 8 (I think)
 '''Note:''' This area is for Mac OS disk setup application notes. 
 
 
-= Understanding and doing more things with RaSCSI =
+= Understanding and doing more things with PiSCSI =
 
-The instructions up to this point are great for new users of the RaSCSI software. The following sections dig deeper into things you can do with RaSCSI.
+The instructions up to this point are great for new users of the PiSCSI software. The following sections dig deeper into things you can do with PiSCSI.
 
 == Mounting CD / DVD ISO or MO images ==
 
-RaSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD or DVD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. In most cases, drivers work out of the box with RaSCSI. You may have to use INQUIRY masquerading to get certain drivers to recognize the emulated optical drive.
+PiSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD or DVD ISO] images and MO [https://en.wikipedia.org/wiki/Magneto-optical_drive (Magneto Optical)] images. In most cases, drivers work out of the box with PiSCSI. You may have to use INQUIRY masquerading to get certain drivers to recognize the emulated optical drive.
 
 === Mac OS Drivers ===
 
-'''Note:''' As of RaSCSI v22.10.01, any Apple CD-ROM and DVD driver for classic Mac OS should work as-is. In previous versions of RaSCSI, they did NOT work with RaSCSI out of the box, which is why patched versions of the Apple drivers are provided below.
+'''Note:''' As of PiSCSI v22.10.01, any Apple CD-ROM and DVD driver for classic Mac OS should work as-is. In previous versions of PiSCSI, they did NOT work with PiSCSI out of the box, which is why patched versions of the Apple drivers are provided below.
 
-Macintosh CD-ROM drivers that have been verified working with RaSCSI:
+Macintosh CD-ROM drivers that have been verified working with PiSCSI:
 
 * [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD/DVD Driver 1.2.2] patched (recommended for Mac OS 8.6)
 * [https://macintoshgarden.org/apps/apple-cd-rom-extension-patched Apple CD-ROM 5.4.2] patched
@@ -148,17 +148,17 @@ Macintosh CD-ROM drivers that have been verified working with RaSCSI:
 * [https://macintoshgarden.org/apps/cd-sunrise-v22b CD-Sunrise 2.2c]
 * [https://macintoshgarden.org/apps/rapidcd RapidCD 1.0.4] (recommended for the highest CD-ROM image compatibility, but consumes a lot of memory)
 
-== What else can RaSCSI do? ==
+== What else can PiSCSI do? ==
 
 Seriously, who named this section ?  :)
 
-As the RaSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help. The list of supported image types is at the bottom.
+As the PiSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help. The list of supported image types is at the bottom.
 
 ```
 $ rascsi --help
-SCSI Target Emulator RaSCSI Reloaded version 22.11 --DEVELOPMENT BUILD--  (Oct 23 2022 21:39:11)
+SCSI Target Emulator PiSCSI Reloaded version 22.11 --DEVELOPMENT BUILD--  (Oct 23 2022 21:39:11)
 Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
-Copyright (C) 2020-2022 Contributors to the RaSCSI Reloaded project
+Copyright (C) 2020-2022 Contributors to the PiSCSI Reloaded project
 Connect type: FULLSPEC
 
 Usage: rascsi [-idn[:m] FILE] ...
@@ -179,14 +179,14 @@ Usage: rascsi [-idn[:m] FILE] ...
   iso : SCSI CD image (ISO 9660 image)
 ```
 
-== How to detach an image with rasctl ==
+== How to detach an image with scsictl ==
 
-In this section we will review the images currently attached to RaSCSI, and detach one or two.
+In this section we will review the images currently attached to PiSCSI, and detach one or two.
 
-'''1.''' use <code>rasctl -l</code> to get a listing of currently attached images.
+'''1.''' use <code>scsictl -l</code> to get a listing of currently attached images.
 
 ```
-pi@raspberrypi:~ $ rasctl -l
+pi@raspberrypi:~ $ scsictl -l
 
 +----+-----+------+-------------------------------------
 | ID | LUN | TYPE | DEVICE STATUS
@@ -200,18 +200,18 @@ pi@raspberrypi:~ $ rasctl -l
 +----+-----+------+-------------------------------------
 ```
 
-'''2.''' We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>rasctl -l</code> again to show the still mounted images.
+'''2.''' We want to detach <code>/home/pi/images/small_drive.hda</code>, which is on SCSI ID6. Use the following commands will detach new_drive.hda, then run <code>scsictl -l</code> again to show the still mounted images.
 
 ```
-rasctl -i 6 -c detach
-rasctl -l
+scsictl -i 6 -c detach
+scsictl -l
 ```
 
 And the output should look like this..
 
 ```
-pi@raspberrypi:~ $ rasctl -i 6 -c detach
-pi@raspberrypi:~ $ rasctl -l
+pi@raspberrypi:~ $ scsictl -i 6 -c detach
+pi@raspberrypi:~ $ scsictl -l
 
 +----+----+------+-------------------------------------
 | ID | UN | TYPE | DEVICE STATUS
@@ -224,15 +224,15 @@ pi@raspberrypi:~ $ rasctl -l
 +----+----+------+-------------------------------------
 ```
 
-== Presenting SCSI disks when the RaSCSI service starts ==
+== Presenting SCSI disks when the PiSCSI service starts ==
 
-At this point we can start the RaSCSI service and attach images to it. There are two methods to have RaSCSI automatically present disks on the SCSI bus when the service starts up.
+At this point we can start the PiSCSI service and attach images to it. There are two methods to have PiSCSI automatically present disks on the SCSI bus when the service starts up.
 
 === Web Interface method ===
-The first approach requires the RaSCSI [[Web Interface]] to be installed. Launch the Web Interface and attach the devices that you want as your default configuration. Then click the 'Save' button under the ''Current RaSCSI Configuration'' heading. This will save a configuration file called '''default.json''' into the RaSCSI config directory (~/.config/rascsi). The next time the Web Interface starts up, it will read this configuration file and attach the devices.
+The first approach requires the PiSCSI [[Web Interface]] to be installed. Launch the Web Interface and attach the devices that you want as your default configuration. Then click the 'Save' button under the ''Current PiSCSI Configuration'' heading. This will save a configuration file called '''default.json''' into the PiSCSI config directory (~/.config/rascsi). The next time the Web Interface starts up, it will read this configuration file and attach the devices.
 
-=== RaSCSI Service method ===
-The second approach involves modifying the RaSCSI service configuration, and is recommended only for advanced users, or those who prefer to not run the Web Interface.
+=== PiSCSI Service method ===
+The second approach involves modifying the PiSCSI service configuration, and is recommended only for advanced users, or those who prefer to not run the Web Interface.
 
 The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
 
@@ -272,7 +272,7 @@ sudo vi /etc/systemd/system/rascsi.service
 ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 /home/pi/images/this-house-is-a-prison.hda -ID5 /home/pi/images/simcity.iso
 ```
 
-'''Note:''' There is a current bug when providing multiple IDs - see this issue for more info https://github.com/akuker/RASCSI/issues/101
+'''Note:''' There is a current bug when providing multiple IDs - see this issue for more info https://github.com/piscsi/PiSCSI/issues/101
 
 
 '''5.''' Save the file and exit the editor.
@@ -285,7 +285,7 @@ ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 
 ```
 sudo systemctl daemon-reload
 sudo systemctl restart rascsi.service
-rasctl -l
+scsictl -l
 ```
 
 If everything worked, you should see the following
@@ -293,7 +293,7 @@ If everything worked, you should see the following
 ```
 pi@raspberrypi:~ $ sudo systemctl daemon-reload
 pi@raspberrypi:~ $ sudo systemctl restart rascsi.service
-pi@raspberrypi:~ $ rasctl -l
+pi@raspberrypi:~ $ scsictl -l
 
 +----+----+------+-------------------------------------
 | ID | UN | TYPE | DEVICE STATUS
@@ -306,13 +306,13 @@ pi@raspberrypi:~ $ rasctl -l
 
 = I have the hardware and software, what next? =
 
-If you've made it this far, you're awesome!!  The next part is how to make mounting/unmounting images easier. A web interface for RaSCSI has been developed to help in this area. Proceed to the [[Web Interface]] page. There we will learn about setting up the RaSCSI management web page, and how to use it.
+If you've made it this far, you're awesome!!  The next part is how to make mounting/unmounting images easier. A web interface for PiSCSI has been developed to help in this area. Proceed to the [[Web Interface]] page. There we will learn about setting up the PiSCSI management web page, and how to use it.
 
 = Mounting images on your Raspberry Pi locally (advanced) =
 
 In the following steps, we will take a hard drive image that has already been formatted by a Macintosh computer, and mount it on your Raspberry Pi. The example assumes the disk was formatted with the HFS file system on Mac OS 7 or similar.
 
-'''Note!''' Make sure the image you're about to mount is NOT attached with RaSCSI. You may be able to mount a currently attached disk image, but chances are high the file system will be damaged, leading to data loss. Use the <code>rasctl</code> commands covered earlier to confirm the image is not attached.
+'''Note!''' Make sure the image you're about to mount is NOT attached with PiSCSI. You may be able to mount a currently attached disk image, but chances are high the file system will be damaged, leading to data loss. Use the <code>scsictl</code> commands covered earlier to confirm the image is not attached.
 
 '''1.''' Install the <code>hfsprogs</code> package on your Raspberry Pi. This package contains the modules required to mount HFS formatted disks (and images). Run the following command to install the <code>hfsprogs</code> package.
 
@@ -367,10 +367,10 @@ pi@raspberrypi:~ $ lsmod | grep hfs
 hfs                    65536  0
 ```
 
-'''3.''' Create a directory to mount the hard disk image to. This can be any directory. We are using /mnt/RaSCSI in this example.
+'''3.''' Create a directory to mount the hard disk image to. This can be any directory. We are using /mnt/PiSCSI in this example.
 
 ```
-sudo mkdir /mnt/RaSCSI
+sudo mkdir /mnt/PiSCSI
 ```
 
 '''Note:''' sudo is being used with the above command as <code>/mnt</code> is not writeable by the pi user. You are welcome to create a target directory somewhere the Pi user already has permissions, and would not need to prepend sudo to mkdir
@@ -396,18 +396,18 @@ drwxr-xr-x 7 pi pi      4096 Sep 11 00:45 ..
 '''5.''' Mount the image. The following command will use a loop device to mount the image. Using a loop device allows the kernel to treat the image like a typical block device (hard drive, usb storage, optical drive, etc). You can find more information on loop devices at [https://en.wikipedia.org/wiki/Loop_device this Wikipedia article]. 
 
 ```
-sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
-mount | grep RaSCSI
-ls -la /mnt/RaSCSI
+sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/PiSCSI
+mount | grep PiSCSI
+ls -la /mnt/PiSCSI
 ```
 
 If the mount was successful, you will see the mount information, and get a directory listing of the contents from your hard disk image.
 
 ```
-pi@raspberrypi:~ $ sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/RaSCSI
-pi@raspberrypi:~ $ mount | grep RaSCSI
-/home/pi/images/small_drive.hda on /mnt/RaSCSI type hfs (rw,relatime,uid=0,gid=0)
-pi@raspberrypi:~ $ ls -la /mnt/RaSCSI
+pi@raspberrypi:~ $ sudo mount -o loop /home/pi/images/small_drive.hda  /mnt/PiSCSI
+pi@raspberrypi:~ $ mount | grep PiSCSI
+/home/pi/images/small_drive.hda on /mnt/PiSCSI type hfs (rw,relatime,uid=0,gid=0)
+pi@raspberrypi:~ $ ls -la /mnt/PiSCSI
 total 130
 drwxr-xr-x 1 root root     10 Sep 10 23:43  .
 drwxr-xr-x 3 root root   4096 Sep 11 01:00  ..
@@ -426,15 +426,15 @@ drwxr-xr-x 1 root root      5 Jul 18  2010 'StuffIt Expander'$'\252'' 4.0.2'
 '''7.''' Once you are done working on the mounted image, use the following command to unmount the hard disk image.
 
 ```
-sudo umount /mnt/RaSCSI
-mount | grep RaSCSI
+sudo umount /mnt/PiSCSI
+mount | grep PiSCSI
 ```
 
 The above will umount the HFS disk image, and show the output from <code>mount</code>, confirming the image is no longer mounted.
 
 ```
-pi@raspberrypi:~ $ sudo umount /mnt/RaSCSI
-pi@raspberrypi:~ $ mount | grep RaSCSI
+pi@raspberrypi:~ $ sudo umount /mnt/PiSCSI
+pi@raspberrypi:~ $ mount | grep PiSCSI
 ```
 
-'''8.''' From here you could use rasctl to re-attach the image and present it on the SCSI bus.
+'''8.''' From here you could use scsictl to re-attach the image and present it on the SCSI bus.

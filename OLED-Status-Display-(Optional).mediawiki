@@ -1,5 +1,5 @@
 = Overview =
-You can optionally attach an OLED display to monitor the status of RaSCSI. This can be especially useful when running "headless" (without a monitor). The RaSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
+You can optionally attach an OLED display to monitor the status of PiSCSI. This can be especially useful when running "headless" (without a monitor). The PiSCSI board (akuker version) has the I2C bus available on a header, as well as 3.3v power and ground. 
 
 [[images/OLED_on_RaSCSI.jpg | 10x]]
 
@@ -10,17 +10,17 @@ Currently the following OLEDs are known to work:
 
 If you're using a different OLED, '''make sure that it will run at 3.3v'''. Some only work with 5v controllers (such as the Arduino)
 
-For example, here is the display when RaSCSI is configured with two devices on SCSI ID 1 and 6. This shows when there is no CD-ROM in the virtual drive.
+For example, here is the display when PiSCSI is configured with two devices on SCSI ID 1 and 6. This shows when there is no CD-ROM in the virtual drive.
 
 [[images/OLED_no_media.jpg]]
 
 By executing the following command, the ISO image will on the display...
-  rasctl -i 6 -c insert -f /home/pi/marathon.iso
+  scsictl -i 6 -c insert -f /home/pi/marathon.iso
 [[images/OLED_with_media.jpg]]
 
 = How to install =
 == Hardware install ==
-Ensure that your display matches the pinout on the RaSCSI board:
+Ensure that your display matches the pinout on the PiSCSI board:
 
 {|
 |Pin
@@ -45,9 +45,9 @@ Ensure that your display matches the pinout on the RaSCSI board:
 
 '''''Important:''''' ''The Raspberry Pi I2C bus is designed to operate at 3.3v levels. Do not use a 5v OLED and expect it to work!''
 
-You will need to solder a pin header on your OLED board (if it didn't come with one). Then, plug it into J4 on the RaSCSI board.
+You will need to solder a pin header on your OLED board (if it didn't come with one). Then, plug it into J4 on the PiSCSI board.
 
-''If you're really brave, you could solder the OLED board directly to the RaSCSI board.''
+''If you're really brave, you could solder the OLED board directly to the PiSCSI board.''
 
 == Software Install ==
 
@@ -74,16 +74,16 @@ Below follows the manual steps to install it.
   50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
   60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
   70: -- -- -- -- -- -- -- -- 
-* Clone the RaSCSI git repository and install RaSCSI (if you haven't already, follow the [[setup instructions]])
+* Clone the PiSCSI git repository and install PiSCSI (if you haven't already, follow the [[setup instructions]])
 * Install python libraries
-  cd ~/RASCSI/python/oled
+  cd ~/piscsi/python/oled
 * Make a virtual environment called venv
   python3 -m venv venv
 * Activate the newly created environment
   source venv/bin/activate
 * Install the dependencies
   sudo pip3 install -r requirements.txt
-* Try running it to verify it works. (You will need the OLED connected and RaSCSI running for this to work)
+* Try running it to verify it works. (You will need the OLED connected and PiSCSI running for this to work)
   PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py
 * Or, so start with the display rotated 0 degrees and 64px vertical resolution:
   PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py --rotation 0 --height 64
@@ -93,7 +93,7 @@ Below follows the manual steps to install it.
 === Create a systemd service to automatically run ===
 
 Copy the systemd service description file using the following command:
- sudo cp ~/RASCSI/python/oled/service-infra/rascsi-oled.service /etc/systemd/system/
+ sudo cp ~/piscsi/python/oled/service-infra/rascsi-oled.service /etc/systemd/system/
 
 After you've installed the monitor_rascsi.service file, you'll need to enable it with the following command:
  sudo systemctl enable rascsi-oled.service
@@ -103,19 +103,19 @@ After you've installed the monitor_rascsi.service file, you'll need to enable it
 You can start the service (without rebooting) using the following command:
  sudo systemctl rascsi-oled.service
 
-When you run 'systemctl status rascsi-oled.service', it should be reported that the RaSCSI Monitor is Loaded and Active:
+When you run 'systemctl status rascsi-oled.service', it should be reported that the PiSCSI Monitor is Loaded and Active:
 ```
-pi@rascsi:~/RASCSI/python/oled $ sudo systemctl status rascsi-oled.service
-● rascsi-oled.service - RaSCSI-OLED service
+pi@rascsi:~/piscsi/python/oled $ sudo systemctl status rascsi-oled.service
+● rascsi-oled.service - PiSCSI-OLED service
    Loaded: loaded (/etc/systemd/system/rascsi-oled.service; disabled; vendor preset: enabled)
    Active: active (running) since Wed 2022-02-09 15:29:00 CET; 49s ago
  Main PID: 13827 (bash)
     Tasks: 2 (limit: 877)
    CGroup: /system.slice/rascsi-oled.service
-           ├─13827 bash /home/pi/RASCSI/python/oled/start.sh
+           ├─13827 bash /home/pi/piscsi/python/oled/start.sh
            └─13845 python3 src/rascsi_oled_monitor.py
 
-feb 09 15:29:00 rascsi systemd[1]: Started RaSCSI-OLED service.
+feb 09 15:29:00 rascsi systemd[1]: Started PiSCSI-OLED service.
 feb 09 15:29:22 rascsi RASCSIMON[13827]: Starting OLED Screen...
 feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen rotation parameter given; falling back to the default.
 feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen height parameter given; falling back to the default.
@@ -123,6 +123,6 @@ feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen height parameter given; falli
 = Additional Details =
 * Adafruit introduction to SSD1306 OLED displays: [https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black]
 * Adafruit library used for this python script: [https://github.com/adafruit/Adafruit_Python_SSD1306]
-* OLED Schematic: [http://github.com/akuker/RASCSI/wiki/images/OLED_Schematic.jpg]
+* OLED Schematic: [http://github.com/piscsi/piscsi/wiki/images/OLED_Schematic.jpg]
 * OLED Users Manual: [https://drive.google.com/open?id=14A_luFwqvZaKu-PKTfJdWmUZ4T4Wk65]
 
