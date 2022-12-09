@@ -51,7 +51,7 @@ __TOC__
 = Introduction and history =
 PiSCSI is forked from RaSCSI, which was originally developed by [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ by GIMONS] for use with the [https://github.com/PiSCSI/piscsi/wiki/Sharp-X68000 Sharp X68000].
 
-The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. Over time, this project has had significant updates and architectural changes, providing unique capabilities beyond RaSCSI's original feature set.
+The purpose of this repository is to take the awesome work by GIMONS and build upon it, using the open source community. This project was forked from version 1.47 of GIMONS' RaSCSI project. At first it was named ''RaSCSI 68kmla Edition'', then renamed to ''RaSCSI Reloaded'', and finally ''PiSCSI''. Over time, PiSCSI has had significant updates and architectural changes, providing unique capabilities beyond RaSCSI's original feature set.
 
 PiSCSI has been demonstrated on dozens of retro computing platforms and digital samplers. A [https://github.com/piscsi/piscsi/wiki/Compatibility compatibility list] is available showing which platforms have been tested. Additional testing is appreciated, along with updating the system comparability table with your findings.
 
