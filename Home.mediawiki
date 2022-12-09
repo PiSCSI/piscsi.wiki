@@ -233,9 +233,13 @@ Additionally, a web interface can be used to attach and detach images, manage th
 = References =
 
 == PiSCSI manpages ==
-* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/rascsi_man_page.txt rascsi manpage]
+* [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/piscsi_man_page.txt piscsi manpage]
 * [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsictl_man_page.txt scsictl manpage]
 * [https://raw.githubusercontent.com/piscsi/piscsi/master/doc/scsimon_man_page.txt scsimon manpage]
+* [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ RaSCSI 68kmla Edition development thread]
+* [https://www.piscsi.de PiSCSI Control App for Android]
+* The original GIMONS [https://github.com/RaSCSI/RaSCSI RaSCSI] codebase
+* GIMONS's [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ RaSCSI website] (archive.org)
 
 == SCSI ==
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
@@ -266,7 +270,3 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * [http://www.bitsavers.org/pdf/adaptec/ACB-4000/400003-00A_ACB-4000A_Users_Manual_Oct85.pdf Seagate HD Technical Information]
 
 == PiSCSI / RaSCSI Development ==
-* [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ RaSCSI 68kmla Edition development thread]
-* [https://www.piscsi.de PiSCSI Control App for Android]
-* The original GIMONS [https://github.com/RaSCSI/RaSCSI RaSCSI] codebase
-* GIMONS's [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ RaSCSI website] (archive.org)
