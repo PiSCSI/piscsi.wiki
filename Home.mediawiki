@@ -241,7 +241,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * The original GIMONS [https://github.com/RaSCSI/RaSCSI RaSCSI] code
 * GIMONS's [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ RaSCSI website] (archive.org)
 
-== SCSI ==
+== SCSI Drivers ==
 * [http://mirror.informatimago.com/next/developer.apple.com/documentation/macos8/mac8.html Mirror of Mac OS 8 Documentation]
 * [https://wiki.osdev.org/ATAPI ATAPI list of SCSI commands]
 * [http://www.epicycle.org.uk/pioneercd/SCSI-2%20Command%20Set.pdf Pioneer CD-ROM SCSI command set]
@@ -262,7 +262,7 @@ Additionally, a web interface can be used to attach and detach images, manage th
 * [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html Very detailed, thorough document on SCSI2]
 * [https://www.t10.org/drafts.htm T10 Working Drafts for the SCSI standard]
 
-== Hardware ==
+== SCSI Hardware ==
 * Microchip SCSI documentation
 ** [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_event_codes.htm SCSI Sense Codes Described]
 ** [https://storage.microsemi.com/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm?nc=/en-us/support/scsi/2930/aha-2930cu/use_prod/scsi_terms.htm SCSI terms defined]
