@@ -267,6 +267,6 @@ Additionally, a web interface can be used to attach and detach images, manage th
 
 == PiSCSI / RaSCSI Development ==
 * [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ RaSCSI 68kmla Edition development thread]
-* [https://www.rascsi.de PiSCSI Control App for Android]
+* [https://www.piscsi.de PiSCSI Control App for Android]
 * The original GIMONS [https://github.com/RaSCSI/RaSCSI RaSCSI] codebase
 * GIMONS's [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ RaSCSI website] (archive.org)
