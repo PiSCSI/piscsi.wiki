@@ -12,37 +12,45 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 ! scope="col"| Gerbers
 ! scope="col"| Comments
 |-
-|[https://github.com/piscsi/piscsi/tree/master/hw/rascsi_2p1 akuker 2.2]
+|[https://github.com/piscsi/piscsi-hw/tree/master/hw/rascsi_2p1 akuker 2.2]
 |FULLSPEC<br>(Initiator or Target)
 |YES
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p2_sch.pdf PDF]<br>
-[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p2/rascsi_2p2.sch KiCad]
-|[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
+[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p2/rascsi_2p2.sch KiCad]
+|[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
 |No major issues<br>5v/3v silkscreen captions swapped
 |-
-|[https://github.com/piscsi/piscsi/tree/master/hw/rascsi_2p3 akuker 2.3]
+|[https://github.com/piscsi/piscsi-hw/tree/master/hw/rascsi_2p3 akuker 2.3]
 |FULLSPEC<br>(Initiator or Target)
 |Yes
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p3_sch.pdf PDF]<br>
-[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p3/rascsi_2p3.sch KiCad]
-|[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerbers]
+[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p3/rascsi_2p3.sch KiCad]
+|[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p3/gerbers/gerbers.zip Gerbers]
 |No known issues
 |-
-|[https://github.com/piscsi/piscsi/tree/master/hw/rascsi_2p4 akuker 2.4]
+|[https://github.com/piscsi/piscsi-hw/tree/master/hw/rascsi_2p4 akuker 2.4]
 |FULLSPEC<br>(Initiator or Target)
 |Yes
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p4_sch.pdf PDF]<br>
-[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]
-|[https://github.com/piscsi/piscsi/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]
+[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p4/rascsi_2p4.sch KiCad]
+|[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p4/gerbers/gerbers.zip Gerbers]
 |Added optional high-density connector for PowerBooks and [https://en.wikipedia.org/wiki/Berg_connector Berg] power connector.
 |-
-|[https://github.com/piscsi/piscsi/tree/master/hw/rascsi_2p5 akuker 2.5]
+|[https://github.com/PiSCSI/piscsi-hw/tree/master/hw/rascsi_2p5 akuker 2.5]
 |FULLSPEC<br>(Initiator or Target)
 |Yes
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p5_sch.pdf PDF]<br>
-[https://github.com/piscsi/piscsi/blob/develop/hw/rascsi_2p5/rascsi_2p5.kicad_sch KiCad]
-|[https://github.com/piscsi/piscsi/blob/develop/hw/rascsi_2p5/gerbers/rascsi_2p5b_gerbers.zip Gerbers]
+[https://github.com/piscsi/piscsi-hw/blob/develop/hw/rascsi_2p5/rascsi_2p5.kicad_sch KiCad]
+|[https://github.com/piscsi/piscsi-hw/blob/develop/hw/rascsi_2p5/gerbers/rascsi_2p5b_gerbers.zip Gerbers]
 |Updated to make external activity LED brighter (bypassed the extra 2k resistor)
+|-
+|[https://github.com/PiSCSI/piscsi-hw/tree/main/rascsi_2p6 akuker 2.6d]
+|FULLSPEC<br>(Initiator or Target)
+|Yes
+|[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p6_sch.pdf PDF]<br>
+[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p5.kicad_sch KiCad]
+|[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p6d.zip Gerbers]
+|Removed J7 and added GPIO9 to JP4. Changed term resistors to 0805.
 |}
 
 = PiSCSI Target Board =
