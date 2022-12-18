@@ -55,7 +55,7 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 
 = PiSCSI Target Board =
 The PiSCSI Target Board is a minimal spec , low component count DIY version intended for enclosed applications ( external scsi housings etc. )<br><br>
-[[https://levosretrocomputerprojects.co.uk/images/PiSCSI/20220219_144152.jpg | width=300px]]
+[[https://levosretrocomputerprojects.co.uk/images/RaSCSI/20220219_144152.jpg | width=300px]]
 * Low component count
 * 50 pin ribbon connector only
 * No Parity
