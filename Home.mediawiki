@@ -16,10 +16,6 @@
 <dd>- All PiSCSI configurations, daisy chain daughter board plus others</dd>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
-<dt>[[images/32px-Flag_of_the_United_States.png]] [https://www.vintagecomputercenter.com/product/rascsi Vintage Computer Center]</dt>
-<dd>- Configured and ready to go, out of the box</dd>
-<dd>- Kits and Fully Assembled versions</dd>
-<dd>- Wide Range of 8bit Computer Accessories and Parts</dd>
 </dl>
 |-
 |<dl>
