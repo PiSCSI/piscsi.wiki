@@ -137,7 +137,9 @@ PiSCSI can mount [https://en.wikipedia.org/wiki/ISO_image CD or DVD ISO] images 
 
 === Mac OS Drivers ===
 
-'''Note:''' As of PiSCSI v22.10.01, any Apple CD-ROM and DVD driver for classic Mac OS should work as-is. In previous versions of PiSCSI, they did NOT work with PiSCSI out of the box, which is why patched versions of the Apple drivers are provided below.
+'''Note 1:''' As of PiSCSI v22.10.01, any Apple CD-ROM and DVD driver for classic Mac OS should work as-is. If you are using an older RaSCSI release, you have to use patched or 3rd party drivers.
+
+'''Note 2:''' Apple CD-ROM drivers are known to be picky with which ISO images it will recognize as a Mac volume when mounted via PiSCSI. If you're running into compatibility issues, please try a 3rd party driver such the ones listed below.
 
 Macintosh CD-ROM drivers that have been verified working with PiSCSI:
 
