@@ -88,7 +88,7 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 = PiSCSI 'Drive' =
 The PiSCSI 'Drive' is designed to directly replace a 3.5inch half height hard drive .
 [[https://levosretrocomputerprojects.co.uk/images/PiSCSI/Drive-front.jpg | width=300px]]
-The drive power connector powers the Raspberry Pi and the interface.
+* The drive power connector powers the Raspberry Pi and the interface.
 * Low component count
 * 50 pin ribbon connector only
 * No Parity
