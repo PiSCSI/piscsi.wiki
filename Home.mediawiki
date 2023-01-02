@@ -36,7 +36,7 @@
 <dt>You are welcome to build your own!</dt>
 <dd>- The [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p4/gerbers/gerbers_rascsi_2p4a.zip Gerber files] are available in the Github repo. You can order these from any PCB manufacturer.</dd>
 <dd>- [https://www.jlcpcb.com JLCPCB] is commonly used, since they are able to pre-install the tiny resistors in the factory for a low fee.</dd>
-<dd>- Or checkout the [https://github.com/PiSCSI/piscsi/wiki/Hardware-Versions Hardware Versions Page] for other variants.</dd>
+<dd>- Or checkout the [https://github.com/PiSCSI/piscsi/wiki/Hardware-Versions Hardware Versions] page for other variants.</dd>
 </dl>
 |}
 
