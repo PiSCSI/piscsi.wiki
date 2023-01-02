@@ -85,6 +85,40 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 |
 |}
 
+= PiSCSI 'Drive' =
+The PiSCSI 'Drive' is designed to directly replace a 3.5inch half height hard drive .
+[[https://levosretrocomputerprojects.co.uk/images/PiSCSI/Drive-front.jpg | width=300px]]
+The drive power connector powers the Raspberry Pi and the interface.
+* Low component count
+* 50 pin ribbon connector only
+* No Parity
+* Intended for DIY
+
+{| class="wikitable"
+! scope="col"| PiSCSI Hw Version
+! scope="col"| Connection Type
+! scope="col"| Tested and working?
+! scope="col"| Schematic
+! scope="col"| PCB
+! scope="col"| Comments
+|-
+|[https://www.levosretrocomputerprojects.co.uk/index.php/piscsi/piscs-drive Alan Leverett v1.2]
+|STANDARD spec<br> ( Target only )
+|YES
+|[https://levosretrocomputerprojects.co.uk/images/RaSCSI/min-spec.png PNG]
+|[https://www.pcbway.com/project/shareproject/PiSCSI_Drive_e00bfc9b.html PCBWay]
+|No major issues.
+|-
+|
+|
+|
+|
+|
+|
+|}
+
+
+
 = PiSCSI Zero =
 The PiSCSI Zero is a compact version of the PiSCSI board that is intended for use with the Raspberry Pi Zero family. Differences from the Full Sized PiSCSI include:
 * Only has DB-25 connector. No ribbon cable connector.
