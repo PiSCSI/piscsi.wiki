@@ -95,6 +95,8 @@ The PiSCSI 'Drive' is designed to directly replace a 3.5inch half height hard dr
 * 50 pin ribbon connector only
 * No Parity
 * Intended for DIY
+* OLED connector
+* Control Board connector
 
 {| class="wikitable"
 ! scope="col"| PiSCSI Hw Version
