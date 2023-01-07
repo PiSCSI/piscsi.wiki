@@ -391,7 +391,7 @@ CMI|ver|-|-|Not tested
 ### Kurzweil
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
-K2000|ver|-|-|Not tested
+K2000(R)|3.18J|Internal|2.000MiB|Working
 K2500|ver|-|-|Not tested
 K2600/K2661|ver|-|-|Not tested
 
