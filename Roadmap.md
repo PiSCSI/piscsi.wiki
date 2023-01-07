@@ -11,5 +11,5 @@ Fast Booting "Embedded" Image | Create customized Linux distro with a boot time 
 # Past
 Project|Details|Status
 ---|---|---
-New Web UI | Modern and flexible Web UI that can be easily customized for particular use cases. This is not meant to replace the old Web UI, but rather builds upon the same endpoints. The old Web UI is still valuable as the "vintage" version that works on really old browsers. | [branch](https://github.com/piscsi/piscsi/tree/eric/newweb) | Done - Dec 2022
-Banana Pi Support | The ability to use PiSCSI with Pi-like single-board computers | [branch](https://github.com/piscsi/piscsi/tree/develop) | Done - Dec 2022
+New Web UI | Modern and flexible Web UI that can be easily customized for particular use cases. This is not meant to replace the old Web UI, but rather builds upon the same endpoints. The old Web UI is still valuable as the "vintage" version that works on really old browsers. | Done - Dec 2022
+Banana Pi Support | The ability to use PiSCSI with Pi-like single-board computers | Done - Dec 2022
