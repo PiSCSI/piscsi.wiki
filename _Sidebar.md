@@ -18,7 +18,7 @@
   * [DaynaPort Ethernet Adapter](./Dayna-Port-SCSI-Link)
   * [Benchmarks](./Benchmarks)
   * [Compatibility](./Compatibility)
-  * [Hardware Samplers](./raSCSI-for-Hardware-Samplers)
+  * [Hardware Samplers](./PiSCSI-for-Hardware-Samplers)
   * [Sharp X68000](./Sharp-X68000)
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
