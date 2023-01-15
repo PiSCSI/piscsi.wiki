@@ -20,47 +20,29 @@ NOTE: This process is not required if you've ran `easyinstall.sh`
 sudo apt install genisoimage python3 python3-venv nginx unzip protobuf-compiler
 ```
 
-'''2.''' Gives nginx the needed permissions to manage the PiSCSI service and reboot the Raspberry Pi. Enter the following command to edit your sudoers file
-
-```
-sudo visudo
-```
-
-'''3.''' Add the following lines to the bottom of the sudoers file
-
-```
-# Allow the web server to restart the rascsi service
-www-data ALL=NOPASSWD: /bin/systemctl restart rascsi.service
-www-data ALL=NOPASSWD: /bin/systemctl stop rascsi.service
-# Allow the web server to reboot the raspberry pi
-www-data ALL=NOPASSWD: /sbin/shutdown, /sbin/reboot
-```
-
-Once done, save your changes and exit.
-
-'''4.''' Compile the Python protobuf library
+'''2.''' Compile the Python protobuf library
 
 This expects that you have checked out the PiSCSI code to ~/piscsi as the pi user.
 
 ```
-protoc -I=/home/pi/piscsi/src/raspberrypi --python_out=/home/pi/piscsi/python/web/src rascsi_interface.proto
+protoc -I=/home/pi/piscsi/cpp --python_out=/home/pi/piscsi/python/common/src piscsi_interface.proto
 ```
 
-'''5.''' Create the new service
+'''3.''' Create the new service
 
 ```
     sudo cp -f ~/piscsi/python/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
     sudo cp -f ~/piscsi/python/web/service-infra/502.html /var/www/html/502.html
 
-    sudo cp ~/piscsi/src/web/service-infra/rascsi-web.service /etc/systemd/system/rascsi-web.service
+    sudo cp ~/piscsi/src/web/service-infra/piscsi-web.service /etc/systemd/system/piscsi-web.service
     sudo systemctl daemon-reload
-    sudo systemctl enable rascsi-web
-    sudo systemctl start rascsi-web
+    sudo systemctl enable piscsi-web
+    sudo systemctl start piscsi-web
 ```
 
-'''6.''' Adjust permissions on the Images Directory
+'''4.''' Adjust permissions on the Images Directory
 
-The PiSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code>. That directory should already exist, as it is covered in the [[Drive Setup]] document. If you haven't done so already, follow the instructions in the [[Drive Setup]] document before proceeding.
+The PiSCSI web interface expects the disk images to be stored in <code>/home/pi/images</code> (or the equivalent home dir of the user that owns the PiSCSI on the system.) That directory should already exist, as it is covered in the [[Drive Setup]] document. If you haven't done so already, follow the instructions in the [[Drive Setup]] document before proceeding.
 
 For NGINX to have permissions to read and write to /home/pi/images, we will adjust permissions on <code>/home/pi/images</code> and add the <code>www-data</code> account to the <code>pi</code> group. Run the following command to make these changes.
 
@@ -82,23 +64,23 @@ pi@raspberrypi:~ $ groups www-data
 www-data : www-data pi
 ```
 
-'''7.''' Create the config dir
+'''5.''' Create the config dir
 
-The PiSCSI Web Interface stores configuration files in a directly, by default ~/.config/rascsi . You need to create and adjust the permissions on this directory.
+The PiSCSI Web Interface stores configuration files in a directly, by default ~/.config/piscsi . You need to create and adjust the permissions on this directory.
 
 ```
-mkdir -p ~/.config/rascsi
-chmod -R 775 ~/.config/rascsi
+mkdir -p ~/.config/piscsi
+chmod -R 775 ~/.config/piscsi
 ```
 
 
-'''8.''' The web interface is now ready to use.
+'''6.''' The web interface is now ready to use.
 
-If you are not using the rascsi-web service, or have stopped the service, you can launch the Web Interface manually like this:
+If you are not using the piscsi-web service, or have stopped the service, you can launch the Web Interface manually like this:
 
 ```
 cd ~/piscsi/python/web
-./start.sh
+sudo ./start.sh
 ```
 
 = Using the Web Control Interface =
@@ -108,7 +90,7 @@ Using the web interface is pretty straight forward. The next steps help you find
 '''1.''' First we to determine the IP address of the Raspberry Pi using <code>ip addr show</code>. The output of <code>ip addr show</code> will look different depending on your Raspberry Pi model, and if you're using a wired or wireless network connection. In this example we are using a Raspberry Pi Zero W, with a wireless interface but no wired interface. The name of the wireless interface is wlan0, and you are looking for the <code>inet</code> value.
 
 ```
-pi@rascsi:~ $ ip addr show
+pi@piscsi:~ $ ip addr show
 1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
     link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
     inet 127.0.0.1/8 scope host lo
@@ -158,16 +140,16 @@ As of v21.11.01, PiSCSI has opt-in Web Interface user authentication. While the 
 
 '''Note:''' The below process has been automated in the easyinstall.sh script. Launch the script and choose the ''enable authentication for the PiSCSI Web Interface'' option to enable authentication and grant access to the user who launched the script.
 
-The Web Interface will enable authentication if the <code>rascsi</code> group exists on the system.
+The Web Interface will enable authentication if the <code>piscsi</code> group exists on the system.
 
 ```
-$ sudo groupadd rascsi
+$ sudo groupadd piscsi
 ```
 
 Only users who are members of this group will be allowed to authenticate in the Web Interface. This is an example for the ''pi'' user:
 
 ```
-$ sudo usermod -a -G rascsi pi
+$ sudo usermod -a -G piscsi pi
 ```
 
 Now when you load the Web Interface, you should see a login form in the header of the page. The login session will be stored in a browser cookie and retained as long as the cookie is alive. Use the Log Out function in the header to terminate the session.
