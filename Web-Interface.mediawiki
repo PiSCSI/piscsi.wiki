@@ -34,7 +34,7 @@ protoc -I=/home/pi/piscsi/cpp --python_out=/home/pi/piscsi/python/common/src pis
     sudo cp -f ~/piscsi/python/web/service-infra/nginx-default.conf /etc/nginx/sites-available/default
     sudo cp -f ~/piscsi/python/web/service-infra/502.html /var/www/html/502.html
 
-    sudo cp ~/piscsi/src/web/service-infra/piscsi-web.service /etc/systemd/system/piscsi-web.service
+    sudo cp ~/piscsi/python/web/service-infra/piscsi-web.service /etc/systemd/system/piscsi-web.service
     sudo systemctl daemon-reload
     sudo systemctl enable piscsi-web
     sudo systemctl start piscsi-web
