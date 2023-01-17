@@ -61,7 +61,7 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |✅
 |21.11.01 
 |-
-|Altos 386 Series 100
+|Altos 386 Series 1000
 |✅
 |✅
 |22.12.01
