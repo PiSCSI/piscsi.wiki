@@ -61,6 +61,11 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |✅
 |21.11.01 
 |-
+|Altos 386 Series 100
+|✅
+|✅
+|22.12.01
+|-
 |Apple IIe w/ SCSI Sandwich II card
 |✅
 |❔
