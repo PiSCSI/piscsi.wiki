@@ -1,4 +1,4 @@
-<img src="images/rascsi_logo2_scaled.png" width="48">
+![PiSCSI Logo](images/redpanda-32x32.png)
 
 * [Home](/piscsi/PiSCSI/wiki)
   * [Roadmap](./Roadmap)
