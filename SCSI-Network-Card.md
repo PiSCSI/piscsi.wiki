@@ -35,7 +35,7 @@ sudo apt-get install iputils-arping tcpdump
 # Debugging
 ## check the logs
 ```
-tail -f /var/log/rascsi.log
+tail -f /var/log/piscsi.log
 ```
 
 ## Tools
