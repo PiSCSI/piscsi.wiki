@@ -1,5 +1,5 @@
 = Full Sized Versions =
-The table below shows the known versions of the PiSCSI hardware, and whether it has been tested with the Reloaded version of the PiSCSI software.
+The table below shows the known versions of the PiSCSI hardware, and whether it has been tested with the PiSCSI software.
 
 [[images/assembly/IMG_9516.jpg | width=200px]]
 
@@ -14,7 +14,7 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 |-
 |[https://github.com/piscsi/piscsi-hw/tree/master/hw/rascsi_2p1 akuker 2.2]
 |FULLSPEC<br>(Initiator or Target)
-|YES
+|Yes
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p2_sch.pdf PDF]<br>
 [https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p2/rascsi_2p2.sch KiCad]
 |[https://github.com/piscsi/piscsi-hw/blob/master/hw/rascsi_2p2/gerbers/rascsi_2p2.zip Gerbers]
@@ -53,8 +53,8 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 |Removed J7 and added GPIO9 to JP4. Changed term resistors to 0805.
 |}
 
-= RaSCSI Target Board =
-The RaSCSI Target Board is a minimal spec , low component count DIY version intended for enclosed applications ( external scsi housings etc. )<br><br>
+= PiSCSI Target Board =
+The PiSCSI Target Board is a minimal spec, low component count DIY version intended for enclosed applications (external SCSI housings etc.)<br><br>
 [[https://levosretrocomputerprojects.co.uk/images/RaSCSI/20220219_144152.jpg | width=300px]]
 * Low component count
 * 50 pin ribbon connector only
@@ -72,7 +72,7 @@ The RaSCSI Target Board is a minimal spec , low component count DIY version inte
 |-
 |[https://www.levosretrocomputerprojects.co.uk/index.php/rascsi/rascsi-target-board Alan Leverett v1.0]
 |STANDARD spec<br> ( Target only )
-|YES
+|Yes
 |[https://levosretrocomputerprojects.co.uk/images/RaSCSI/min-spec.png PNG]
 |[https://www.pcbway.com/project/shareproject/RaSCSI_Target_Board_e1f340ee.html PCBWay]
 |No major issues.
