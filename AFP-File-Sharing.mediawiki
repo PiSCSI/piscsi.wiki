@@ -2,7 +2,7 @@
 
 AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk Filing Protocol. This is what classic Mac OS as well as earlier versions of Mac OS X (until 10.8) uses for file sharing. On this page, we will be using an open source implementation of an AFP server called [http://netatalk.sourceforge.net/ Netatalk] to set up a file sharing server running in parallel with PiSCSI on a Raspberry Pi.
 
-As of RaSCSI 21.11.1, the RaSCSI Web Interface has integration with Netatalk built into the UI, allowing you to easily see the status of the AFP service running on your Pi, as well as downloading files directly onto the shared directory to make them instantly accessible to Macs that have mounted the AppleShare file system.
+The PiSCSI Web Interface has integration with Netatalk built into the UI, allowing you to easily see the status of the AFP service running on your Pi, as well as downloading files directly onto the shared directory to make them instantly accessible to Macs that have mounted the AppleShare file system.
 
 [[images/rascsi-appleshare.png|thumb|150px]]
 
@@ -106,10 +106,10 @@ If you are running into issues connecting to your File Server, you may need to d
 eth0 -phase 2 -net 0-65534 -addr 65280.163
 ```
 
-If you are also running the DaynaPORT Ethernet adapter emulation in parallel with Netatalk, you may have to configure ''atalkd.conf'' to use the ''rascsi_bridge'' network interface for Netatalk.  This is mandatory if you're using NAT over the wlan interface.
+If you are also running the DaynaPORT Ethernet adapter emulation in parallel with Netatalk, you may have to configure ''atalkd.conf'' to use the ''piscsi_bridge'' network interface for Netatalk.  This is mandatory if you're using NAT over the wlan interface.
 
 ```
-rascsi_bridge
+piscsi_bridge
 ```
 
 == AppleTalk Support in Kernel ==
@@ -241,12 +241,12 @@ $ nbplkup
 The output should look something like this:
 
 ```
-                       rascsi3b:ProDOS16 Image                     65280.205:3
+                       piscsi:ProDOS16 Image                       65280.205:3
                HP Tango 333AB4 :LaserWriter                        65280.205:130
-                       rascsi3b:Apple //e Boot                     65280.205:3
-                       rascsi3b:AFPServer                          65280.205:131
-                       rascsi3b:TimeLord                           65280.205:129
-                       rascsi3b:Apple //gs                         65280.205:3
+                       piscsi:Apple //e Boot                       65280.205:3
+                       piscsi:AFPServer                            65280.205:131
+                       piscsi:TimeLord                             65280.205:129
+                       piscsi:Apple //gs                           65280.205:3
 
 ```
 
