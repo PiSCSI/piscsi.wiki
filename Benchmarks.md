@@ -30,21 +30,21 @@ Macintosh Quadra 840av
 * 4GB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* PiSCSI - piscsi version 1.5 - [[https://github.com/akuker/RASCSI-68kmlaver/tree/dual_connector]]
+* PiSCSI - piscsi version 1.5
 
 ## PiSCSI - Raspbery Pi 2
 * 900MHz ARM Cortex 7 - Quad core
 * 1GB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* PiSCSI - piscsi version 1.5 - [[https://github.com/piscsi/RASCSI-68kmlaver/tree/dual_connector]]
+* PiSCSI - piscsi version 1.5
 
 ## PiSCSI - Raspberry Pi Zero
 * 1GHz ARM11 - Single core
 * 512MB RAM
 * Samsung 32GB EVO Plus SD Card
 * Raspberry Pi OS - 2020-05-27-raspios-buster-full-armhf
-* PiSCSI - piscsi version 1.5 - [[https://github.com/piscsi/RASCSI-68kmlaver/tree/dual_connector]]
+* PiSCSI - piscsi version 1.5
 
 ## SCSI2SD
 * Version v5.0a - [[http://inertial.biz/index.php?title=SCSI2SD]]
