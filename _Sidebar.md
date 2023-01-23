@@ -1,5 +1,3 @@
-![PiSCSI Logo](images/redpanda-32x32.png)
-
 * [Home](/piscsi/PiSCSI/wiki)
   * [Roadmap](./Roadmap)
 * Initial Setup
