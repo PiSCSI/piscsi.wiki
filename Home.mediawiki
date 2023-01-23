@@ -1,9 +1,8 @@
 = What is PiSCSI? (formerly RaSCSI Reloaded) =
+[[images/redpanda-192x192.png|thumb|250px]]
 {|
 |PiSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. PiSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the PiSCSI interface board to your system, launch the PiSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
-|[[images/redpanda-192x192.png]]
 |}
-
 
 == Where can I get one?? ==
 {|
