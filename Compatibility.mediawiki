@@ -281,6 +281,11 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |❔
 |22.10.1
 |-
+|Sharp X68000 CZ-600CE
+|✅
+|✅
+|22.12.1
+|-
 |Sun SPARCstation IPC & IPX
 |✅
 |✅ ([https://github.com/piscsi/PiSCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
