@@ -139,7 +139,7 @@ The PiSCSI Zero is a compact version of the PiSCSI board that is intended for us
 ! scope="col"| Gerbers
 ! scope="col"| Comments
 |-
-|[https://github.com/piscsi/piscsi/tree/master/hw/rascsi_zero_1p0 akuker PiSCSI Zero 1.0]
+|[https://github.com/piscsi/piscsi-hw/tree/main/rascsi_zero_1p0 akuker PiSCSI Zero 1.0]
 |FULLSPEC<br>(Initiator or Target)
 |YES
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_zero_1p0_sch.pdf PDF]<br>
