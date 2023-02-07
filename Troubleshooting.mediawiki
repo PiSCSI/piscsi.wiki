@@ -47,6 +47,27 @@ Once you have the loopback connections made, you can checkout the PiSCSI source 
 
 [[images/mackey.jpg | height = 250px]]
 
+Starting with PiSCSI version 22.12, the loopback test application was re-written in C++. Either version will work, but the Python version may be deleted in the future.
+
+{|
+| "New" C++ Version (PiSCSI Version 22.12 and later)
+| "Old" Python Version
+|-
+| The C++ version (called scsiloop) should already be installed. To run it, use the following command:
+```sudo scsiloop```
+| If you don't already have PiSCSI checked out:
+```
+cd ~
+git clone https://github.com/piscsi/piscsi.git
+```
+Execute the following commands to run the loopback test:
+```
+cd ~/piscsi/src/loopback_test/
+pip install RPi.GPIO
+./test.py
+```
+|}
+
 ```
 cd ~
 git clone https://github.com/piscsi/piscsi.git
