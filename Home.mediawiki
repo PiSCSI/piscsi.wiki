@@ -62,7 +62,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 !scope="col"| 
 !scope="col"| PiSCSI
 !scope="col"| RaSCSI
-!scope="col"| BlueSCSI
+!scope="col"| BlueSCSI v2
 !scope="col"| SCSI2SD
 !scope="col"| MacSD
 |-
@@ -83,14 +83,14 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |Primary target systems
 |SCSI standards compliant
 |Sharp X68000
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
+|General SCSI
 |General SCSI
 |[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
 |-
 |Run-time configurable
 |✅
 |✅
-|❌
+|✅
 |❌
 |❌
 |-
@@ -125,21 +125,21 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |Floppy device
 |✅
 |❌
-|❌
+|✅
 |✅
 |❌
 |-
 |Removable device
 |✅
 |✅
-|❌
+|✅
 |✅
 |❌
 |-
 |MO device
 |✅
 |✅
-|❌
+|✅
 |✅
 |❌
 |-
