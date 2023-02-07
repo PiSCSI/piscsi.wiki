@@ -51,9 +51,11 @@ Starting with PiSCSI version 22.12, the loopback test application was re-written
 
 {|
 | "New" C++ Version (PiSCSI Version 22.12 and later)
+|
 | "Old" Python Version
 |-
 | The C++ version (called scsiloop) should already be installed. To run it, use the following command: `sudo scsiloop`
+|
 | If you don't already have PiSCSI checked out:
 ```
 cd ~
@@ -65,30 +67,23 @@ cd ~/piscsi/src/loopback_test/
 pip install RPi.GPIO
 ./test.py
 ```
-|}
-
-```
-cd ~
-git clone https://github.com/piscsi/piscsi.git
-cd ~/piscsi
-# FOR NOW, the code is only available on the 'develop' branch
-git checkout develop
-cd ~/piscsi/src/loopback_test/
-pip install RPi.GPIO
-./test.py
-```
-
-The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
-
-Note: this concept was original created by Saybur for the Scuznet board: https://github.com/saybur/scuznet/tree/master/testing
-
-=== Example Successful Test Run ===
+|-
+| The utility will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
+|
+| The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
+|-
+| TODO: Add screenshots for scsiloop
+|
+| === Example Successful Test Run ===
 [[images/loopback_test_success.png]]
 
 === Example Test Run With Failures ===
 [[images/loopback_test_failed.png]]
-
+<p>
 In this case, there is something wrong with either the "C/D" SCSI signal or the "D4" SCSI data line or both.
+|}
+
+Note: this concept was original created by Saybur for the Scuznet board: https://github.com/saybur/scuznet/tree/master/testing
 
 == Multimeter Testing ==
 You can test each individual SCSI signal using a multimeter. This procedure is listed here.
