@@ -53,8 +53,7 @@ Starting with PiSCSI version 22.12, the loopback test application was re-written
 | "New" C++ Version (PiSCSI Version 22.12 and later)
 | "Old" Python Version
 |-
-| The C++ version (called scsiloop) should already be installed. To run it, use the following command:
-```sudo scsiloop```
+| The C++ version (called scsiloop) should already be installed. To run it, use the following command: `sudo scsiloop`
 | If you don't already have PiSCSI checked out:
 ```
 cd ~
