@@ -14,8 +14,11 @@ PiSCSI has been tested with several Raspberry Pi models.
 |A or B
 |Not supported.<BR>Only has 26 pin GPIO header.
 |-
-|A+ or B+
+|A+
 |Yes
+|-
+|B+
+|Unknown
 |-
 |2 B
 |Yes
