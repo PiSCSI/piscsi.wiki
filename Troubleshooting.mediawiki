@@ -72,7 +72,9 @@ pip install RPi.GPIO
 |
 | The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
 |-
-| TODO: Add screenshots for scsiloop https://github.com/PiSCSI/piscsi/issues/1094
+| TODO: Add screenshots for scsiloop https://github.com/PiSCSI/piscsi/issues/1094 
+![image](https://user-images.githubusercontent.com/34318535/218277771-4ab743e9-d588-4547-b74d-1718a9649546.png) 
+![image](https://user-images.githubusercontent.com/34318535/218277844-1607f3a1-6b7b-41c4-af29-60e330891746.png)
 |
 | === Example Successful Test Run ===
 [[images/loopback_test_success.png]]
