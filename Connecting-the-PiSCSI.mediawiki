@@ -63,6 +63,11 @@ Some additional options that have been tested are:
 == Internal SCSI Cables ==
 The internal ribbon cables required for connecting your PiSCSI to the internal connector are typically included in any Macintosh that supports this option. However, if not included you need cables [https://www.amazon.com/PC-Accessories-Connectors-Inches-Internal/dp/B01EHB2YVK/ such as these].
 
+== Powering the PiSCSI Externally ==
+Use a high quality power supply that meets the requirements of the Raspberry Pi that you are using. If the RPi gets too few amps it may start behaving erratically while throwing undervoltage warnings in syslog.
+
+It is recommended to connect the power supply to the micro USB port on the PiSCSI board itself, but it works equally well to power the board through the RPi as well.
+
 == Powering the PiSCSI Internally ==
 If you decide to mount your PiSCSI inside your Macintosh, you will need a way to power it. Luckily, Molex to USB cables exist and will do the trick. The cable tested for this wiki article is [https://www.amazon.com/CRJ-4-Pin-Female-Sleeved-Adapter/dp/B07FK7TJG1/ available here]. The Macintosh's power supply has enough juice to power both the Raspberry Pi and PiSCSI with just one cable.
 
