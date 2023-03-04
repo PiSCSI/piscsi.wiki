@@ -145,11 +145,13 @@ Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
 At this point, you should be able to run the Netatalk daemons on your Pi.
 
 ```
-$ sudo systemctl start atalkd.service afpd.service
+$ sudo systemctl enable atalkd.service afpd.service cnid.service
+$ sudo systemctl start atalkd.service afpd.service cnid.service
 ```
 
 Optional:
 ```
+$ sudo systemctl enable papd.service timelord.service a2boot.service
 $ sudo systemctl start papd.service timelord.service a2boot.service
 ```
 
