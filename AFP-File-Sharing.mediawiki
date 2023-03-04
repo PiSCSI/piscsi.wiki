@@ -1,6 +1,6 @@
 = Overview =
 
-AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk Filing Protocol. This is what classic Mac OS as well as earlier versions of Mac OS X (until 10.8) uses for file sharing. On this page, we will be using an open source implementation of an AFP server called [http://netatalk.sourceforge.net/ Netatalk] to set up a file sharing server running in parallel with PiSCSI on a Raspberry Pi.
+AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk Filing Protocol. This is what classic Mac OS as well as earlier versions of Mac OS X (until 10.8) uses for file sharing. On this page, we will be using an open source implementation of an AFP server called [https://github.com/Netatalk/netatalk Netatalk] to set up a file sharing server running in parallel with PiSCSI on a Raspberry Pi.
 
 The PiSCSI Web Interface has integration with Netatalk built into the UI, allowing you to easily see the status of the AFP service running on your Pi, as well as downloading files directly onto the shared directory to make them instantly accessible to Macs that have mounted the AppleShare file system.
 
@@ -15,7 +15,7 @@ The PiSCSI Web Interface has integration with Netatalk built into the UI, allowi
 This section assumes that you have already installed PiSCSI and therefore have the dependent libraries on your Pi.  We will need a few more libraries installed.
 
 ```
-$ sudo apt install libssl-dev libdb-dev libcups2-dev libavahi-client-dev libgcrypt20-dev autotools-dev automake libtool
+$ sudo apt install libssl-dev libdb-dev libcups2-dev libavahi-client-dev libgcrypt20-dev
 ```
 
 * libcups2-dev is required for CUPS support. If you don't need an AppleTalk printer server, you can omit this.
@@ -24,16 +24,15 @@ $ sudo apt install libssl-dev libdb-dev libcups2-dev libavahi-client-dev libgcry
 
 We will use a release from the Netatalk 2.2 codebase in this guide, since AFP support was deprecated in Netatalk 3.x in favor of Apple's more recent file sharing standards. Netatalk supports both AFP over DDP (AppleTalk) as well as AFP over TCP for later versions of classic Mac OS that has a TCP/IP stack.
 
-Since the latest stable version of Netatalk 2, Netatalk 2.2.6, does not work on recent Linux distros and has several outstanding bugs, we will be using a fork called [https://github.com/rdmark/Netatalk-2.x Netatalk 2.x] in this guide.
-
 ```
-$ git clone https://github.com/rdmark/Netatalk-2.x.git
+$ wget https://github.com/Netatalk/netatalk/releases/download/netatalk-2-2-8/netatalk-2.2.8.tar.gz
+$ tar xzf netatalk-2.2.8.tar.gz
+$ cd netatalk-2.2.8
 ```
 
 Run the configure script with the following parameters, then compile and install the software:
 
 ```
-$ ./bootstrap
 $ ./configure --enable-systemd --sysconfdir=/etc --with-uams-path=/usr/lib/netatalk
 $ make all
 $ sudo make install
@@ -73,14 +72,12 @@ $ sudo pico /etc/netatalk/afpd.conf
 Add this to the bottom of the file:
 
 ```
-- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx2.so -nosavepassword -noicon
+- -transall -uamlist uams_guest.so,uams_clrtxt.so,uams_dhx2.so -nosavepassword
 ```
 
 You may customize the ''-uamlist'' option to disable and enable various authentication methods. For instance, remove uams_guest.so if you want to disallow guest access.
 
 Note that the ''-nosavepassword'' is for additional security, and you may opt omit this if you're on a private network.
-
-The ''-noicon'' option is for letting the client use its built-in AppleShare icon, rather than one that Netatalk provides (which is monochrome only).
 
 If your Mac OS system is using a codepage different from MAC_ROMAN, e.g. MAC_CYRILLIC, you can specify this in ''-maccodepage''. See the afpd.conf documentation for more info. Similarly, if your host system uses a different codepage than UTF-8, you can specify that with ''-unixcodepage''.
 
