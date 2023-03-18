@@ -1,6 +1,6 @@
 = Raspberry Pi operating system installation =
 
-'''Important:''' We distribute pre-configured Raspberry Pi OS images with PiSCSI ready to be used out of the box. Please find links on the [https://tracker.iplocation.net/jtdd/ Releases] page.
+'''Important:''' We distribute pre-configured Raspberry Pi OS images with PiSCSI ready to be used out of the box. Please find links on the [https://github.com/PiSCSI/piscsi/releases/ Releases] page.
 
 The PiSCSI software some basic software requirements, and should work on any reasonably modern version of Linux. However, development and testing for this project is done on the two last stable versions of [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian), so full functionality is guaranteed presently on Raspberry Pi OS 10 (Buster) and 11 (Bullseye).
 
