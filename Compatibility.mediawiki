@@ -144,6 +144,11 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |✅
 |
 |-
+|Apple Macintosh PowerBook 520
+|✅
+|✅
+|
+|-
 |Apple Macintosh PowerBook 540c
 |✅
 |✅
