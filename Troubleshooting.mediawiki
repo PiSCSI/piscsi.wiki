@@ -285,12 +285,12 @@ It is recommended to use a known good power supply rated for at least 5V / 2.5 a
 
 = Web Interface =
 
-The vast majority of Web Interface issues stem from missing Python libraries, or a corrupted Python virtual environment (venv). In the logs, you will see messages complaining about missing libraries such as `bjoern`. Here are a few tips for resolving Python runtime issues.
+The vast majority of Web Interface issues stem from missing Python libraries, or a corrupted Python virtual environment (venv). In the logs, you will see messages complaining about missing libraries such as "bjoern". Here are a few tips for resolving Python runtime issues.
 
 - Make sure you have at least Python 3.7 installed on your system. Older versions aren't supported.
 - Make sure the RPi has internet connectivity while installing piscsi software. The script will download libraries from remote repositories.
 - Re-run the "Web Interface stand-alone" installation option in easyinstall.sh. This will attempt to cache Python libraries again.
-- Remove the `venv` dir for the piscsi-web app and restart it:
+- Remove the "venv" dir for the piscsi-web app and restart it:
 ```
 $ sudo systemctl stop piscsi-web
 $ cd ~/piscsi/python/web
