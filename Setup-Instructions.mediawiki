@@ -179,7 +179,20 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
 
 Most of the PiSCSI code does not require the PiSCSI hardware and can be compiled, run and tested on a regular Linux PC. All unit tests pass on x86/x86_64 platforms because they do not depend on the Pi/PiSCSI hardware. In addition, `scsictl` runs on a Linux PC without restrictions, and when being launched with the -h option can manage PiSCSI on the Pi remotely.
 
-Using the Eclipse IDE for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud, even though in contrast to the SonarCloud web UI it reports some false positives.
+Using the Eclipse IDE for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud, even though in contrast to the SonarCloud web UI it 
+reports some false positives.
+
+
+= Using an alternative linker =
+
+The Makefile of upcoming releases provides for using alternative (faster) linkers or adding linker options. Linkers like "mold", "gold" or "lld" are faster than the regular "bfd" linker.
+You can select the linker with the LDFLAGS, e.g.
+
+```
+export LDFLAGS="-fuse-ld=lld"
+```
+
+The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld".
 
 
 <!-- 
