@@ -192,7 +192,7 @@ You can select the linker with the LDFLAGS, e.g.
 export LDFLAGS="-fuse-ld=lld"
 ```
 
-The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld".
+The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld". On a Pi Zero alternative linkers save several minutes of build time.
 
 
 <!-- 
