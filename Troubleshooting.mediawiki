@@ -50,12 +50,10 @@ Once you have the loopback connections made, you can checkout the PiSCSI source 
 Starting with PiSCSI version 22.12, the loopback test application was re-written in C++. Either version will work, but the Python version may be deleted in the future.
 
 {|
-| "New" C++ Version (PiSCSI Version 22.12 and later)
-|
-| "Old" Python Version
+! "New" C++ Version (PiSCSI Version 22.12 and later)
+! "Old" Python Version
 |-
 | The C++ version (called scsiloop) should already be installed. To run it, use the following command: `sudo scsiloop`
-|
 | If you don't already have PiSCSI checked out:
 ```
 cd ~
@@ -68,20 +66,17 @@ pip install RPi.GPIO
 ./test.py
 ```
 |-
-| The utility will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
-|
-| The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/piscsi/piscsi/raw/master/hw/rascsi_2p3/rascsi_2p3_sch.pdf schematic]to debug if there are any broken traces, lifted pads or bad solder joints.
+| The utility will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/PiSCSI/piscsi-hw schematic] to debug if there are any broken traces, lifted pads or bad solder joints.
+| The Python test script will list all of the SCSI signals that are not working properly. You can the use the [https://github.com/PiSCSI/piscsi-hw schematic] to debug if there are any broken traces, lifted pads or bad solder joints.
 |-
-| TODO: Add screenshots for scsiloop https://github.com/PiSCSI/piscsi/issues/1094 
-![image](https://user-images.githubusercontent.com/34318535/218277771-4ab743e9-d588-4547-b74d-1718a9649546.png) 
-![image](https://user-images.githubusercontent.com/34318535/218277844-1607f3a1-6b7b-41c4-af29-60e330891746.png)
-|
-| === Example Successful Test Run ===
+| [[https://user-images.githubusercontent.com/34318535/218277771-4ab743e9-d588-4547-b74d-1718a9649546.png]]
+[[https://user-images.githubusercontent.com/34318535/218277844-1607f3a1-6b7b-41c4-af29-60e330891746.png]]
+| Example Successful Test Run
 [[images/loopback_test_success.png]]
 
-=== Example Test Run With Failures ===
+Example Test Run With Failures
 [[images/loopback_test_failed.png]]
-<p>
+
 In this case, there is something wrong with either the "C/D" SCSI signal or the "D4" SCSI data line or both.
 |}
 
