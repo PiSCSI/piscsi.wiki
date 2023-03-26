@@ -236,6 +236,16 @@ STOP the PiSCSI service `sudo systemctl stop rascsi`.
 
 SCSI is sensitive to cable length and cabling quality issues. If you are experiencing failures with certain operations in your sampler, try using a shorter cable! Note that failures may not necessarily show up as errors in the PiSCSI logs, since it might be sending messages perfectly fine that are being lost in transit.
 
+== SCSI ID issues ==
+
+Each SCSI device has an ID assigned, and that ID needs to be unique. If an ID is shared, the host system may behave erratically, and often only see one of the devices that share an ID.
+
+Make sure that the SCSI devices that you attach with PiSCSI do not have conflicting IDs with any other SCSI device on the chain (if any.) For instance, the internal SCSI hard drive on Macs usually has ID0 assigned, so avoid this in case your Mac has an internal hard drive.
+
+The SCSI host often has a dedicated ID for itself that you should never use with attached devices. On Macs, that is ID7. Other platforms may use a different one.
+
+If your host system supports LUNs (Logical Unit Numbers) then multiple devices can share the same ID as long as they have different LUNs. This is a rare occurrence in consumer computers.
+
 = Software =
 == SPDLOG compile error ==
 If you see an error like the following, your Raspberry Pi OS may be too old.
