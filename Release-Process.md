@@ -93,6 +93,12 @@ Have the development team review the release notes as appropriate.
 
 Copy the first few sections of the previous release notes and update as appropriate. Re-generate the translation statistics, etc.
 
+## To re-generate the translation statistics
+```
+cd ~/piscsi/python/web
+./translation_updates.sh
+```
+
 # Create the RPi Image
 ```
 cd ~
