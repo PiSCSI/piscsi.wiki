@@ -36,3 +36,4 @@
   * [Iomega Floptical](./Iomega-Floptical)
   * [Rules for adding new device types](./rules-for-adding-new-device-types)
   * [Supercapacitor UPS](./supercapacitor-ups)
+  * [Release Process](./Release-Process)
