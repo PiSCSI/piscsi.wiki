@@ -30,10 +30,10 @@ sudo apt-get update && sudo apt-get install --yes git libspdlog-dev protobuf-com
 '''3.''' The next step is to clone the PiSCSI Git repository, build the software, and install it on your Raspberry Pi. Enter the following commands in your terminal/ssh session.
 ```
 cd ~  
-git clone https://github.com/piscsi/piscsi.git  
+git clone https://github.com/PiSCSI/piscsi.git  
 ```
 
-'''4.''' Determine which board you have. The two common options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/piscsi/piscsi/wiki/Hardware-Versions Hardware Versions] page. If you purchased your PiSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards. You can also check the silkscreen on the PiSCSI board for the version number. Enter the following commands in your terminal/ssh session.
+'''4.''' Determine which board you have. The two common options are "STANDARD" or "FULLSPEC". Information on which model you have can be found at the [https://github.com/PiSCSI/piscsi/wiki/Hardware-Versions Hardware Versions] page. If you purchased your PiSCSI from Tindie, you will have version 2.2 or newer, which are all "FULLSPEC" boards. You can also check the silkscreen on the PiSCSI board for the version number. Enter the following commands in your terminal/ssh session.
 
 The ''AIBOM'' and ''GAMERNIUM'' board types are supported as well, but are not actively tested by the authors.
 
@@ -53,7 +53,7 @@ cd ~/piscsi
 If you ''don't'' use the script, here follows the manual steps to compile and install PiSCSI. If you have the '''FULLSPEC''' board (version 2.1 or newer) use this...
 
 ```
-cd ~/piscsi/src/raspberrypi 
+cd ~/piscsi/cpp 
 make all CONNECT_TYPE=FULLSPEC 
 sudo make install CONNECT_TYPE=FULLSPEC
 ```
@@ -62,8 +62,8 @@ If you have the '''STANDARD''' board (version 1.6 or older) use this...
 
 ```
 cd ~  
-git clone https://github.com/piscsi/piscsi.git  
-cd ~/piscsi/src/raspberrypi 
+git clone https://github.com/PiSCSI/piscsi.git  
+cd ~/piscsi/cpp 
 make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
 ```
@@ -106,7 +106,7 @@ cd ~/piscsi
 sudo systemctl stop piscsi
 sudo apt-get update && sudo apt-get install git libspdlog-dev libpcap-dev genisoimage python3 python3-venv nginx libpcap-dev protobuf-compiler bridge-utils python3-dev libev-dev libevdev2 -y
 git pull
-cd ~/piscsi/src/raspberrypi 
+cd ~/piscsi/cpp 
 make clean
 make all CONNECT_TYPE=FULLSPEC
 sudo make install CONNECT_TYPE=FULLSPEC
@@ -121,7 +121,7 @@ cd ~/piscsi
 sudo systemctl stop piscsi
 sudo apt-get update && sudo apt-get install git libspdlog-dev libpcap-dev genisoimage python3 python3-venv nginx libpcap-dev protobuf-compiler bridge-utils python3-dev libev-dev libevdev2 -y
 git pull
-cd ~/piscsi/src/raspberrypi 
+cd ~/piscsi/cpp 
 make clean
 make all CONNECT_TYPE=STANDARD
 sudo make install CONNECT_TYPE=STANDARD
@@ -136,7 +136,7 @@ Logging for the PiSCSI daemon can be found in /var/log/piscsi.log
 Once you've completed the steps above, you can confirm the daemon is running by checking /var/log/piscsi.log
 
 ```
-pi@raspberrypi:~/piscsi/src/raspberrypi $ cat /var/log/piscsi.log
+pi@raspberrypi:~/piscsi/cpp $ cat /var/log/piscsi.log
 Nov  5 08:52:40 rasp32 piscsi[32588]: SCSI Target Emulator PiSCSI version 22.12
 Nov  5 08:52:40 rasp32 piscsi[32588]: Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
 Nov  5 08:52:40 rasp32 piscsi[32588]: Copyright (C) 2020-2022 Contributors to the PiSCSI Reloaded project
