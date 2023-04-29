@@ -85,7 +85,7 @@ Below follows the manual steps to install it.
   pip3 install wheel
   pip3 install -r requirements.txt
 
-Note: Certain versions of gcc may require you to pass the environment variable `CFLAGS="-fcommon"` to pip3 here.
+''Note:'' Certain versions of gcc may require you to pass the environment variable <code>CFLAGS="-fcommon"</code> to pip3 here.
 * Try running it to verify it works. (You will need the OLED connected and PiSCSI running for this to work)
   PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/piscsi_oled_monitor.py
 * Or, so start with the display rotated 0 degrees and 64px vertical resolution:
