@@ -87,41 +87,41 @@ Below follows the manual steps to install it.
 
 Note: Certain versions of gcc may require you to pass the environment variable `CFLAGS="-fcommon"` to pip3 here.
 * Try running it to verify it works. (You will need the OLED connected and PiSCSI running for this to work)
-  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py
+  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/piscsi_oled_monitor.py
 * Or, so start with the display rotated 0 degrees and 64px vertical resolution:
-  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/rascsi_oled_monitor.py --rotation 0 --height 64
+  PYTHONPATH=$PWD/src:$(dirname $PWD)/common/src python3 src/piscsi_oled_monitor.py --rotation 0 --height 64
 
 '''Note:''' The script takes exactly two positional parameters: Rotation and vertical resolution. Rotation can be one of 0 or 180 degrees. Vertical resolution can be one of 32 or 64 pixels. You have to pass both to take effect. Without parameters, the script will default to 180 degrees rotation and 32px vertical resolution.
 
 === Create a systemd service to automatically run ===
 
 Copy the systemd service description file using the following command:
- sudo cp ~/piscsi/python/oled/service-infra/rascsi-oled.service /etc/systemd/system/
+ sudo cp ~/piscsi/python/oled/service-infra/piscsi-oled.service /etc/systemd/system/
 
-After you've installed the monitor_rascsi.service file, you'll need to enable it with the following command:
- sudo systemctl enable rascsi-oled.service
+After you've installed the piscsi-oled.service file, you'll need to enable it with the following command:
+ sudo systemctl enable piscsi-oled.service
 
-''Note: If you modify the monitor_rascsi.service file later, you will need to run "sudo systemctl daemon-reload"''
+''Note: If you modify the piscsi-oled.service file later, you will need to run "sudo systemctl daemon-reload"''
 
 You can start the service (without rebooting) using the following command:
- sudo systemctl rascsi-oled.service
+ sudo systemctl piscsi-oled.service
 
-When you run 'systemctl status rascsi-oled.service', it should be reported that the PiSCSI Monitor is Loaded and Active:
+When you run 'systemctl status piscsi-oled.service', it should be reported that the PiSCSI Monitor is Loaded and Active:
 ```
-pi@rascsi:~/piscsi/python/oled $ sudo systemctl status rascsi-oled.service
-● rascsi-oled.service - PiSCSI-OLED service
-   Loaded: loaded (/etc/systemd/system/rascsi-oled.service; disabled; vendor preset: enabled)
+pi@piscsi:~/piscsi/python/oled $ sudo systemctl status piscsi-oled.service
+● piscsi-oled.service - PiSCSI-OLED service
+   Loaded: loaded (/etc/systemd/system/piscsi-oled.service; disabled; vendor preset: enabled)
    Active: active (running) since Wed 2022-02-09 15:29:00 CET; 49s ago
  Main PID: 13827 (bash)
     Tasks: 2 (limit: 877)
-   CGroup: /system.slice/rascsi-oled.service
+   CGroup: /system.slice/piscsi-oled.service
            ├─13827 bash /home/pi/piscsi/python/oled/start.sh
-           └─13845 python3 src/rascsi_oled_monitor.py
+           └─13845 python3 src/piscsi_oled_monitor.py
 
-feb 09 15:29:00 rascsi systemd[1]: Started PiSCSI-OLED service.
-feb 09 15:29:22 rascsi RASCSIMON[13827]: Starting OLED Screen...
-feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen rotation parameter given; falling back to the default.
-feb 09 15:29:22 rascsi RASCSIMON[13827]: No screen height parameter given; falling back to the default.
+feb 09 15:29:00 piscsi systemd[1]: Started PiSCSI-OLED service.
+feb 09 15:29:22 piscsi PISCSIMON[13827]: Starting OLED Screen...
+feb 09 15:29:22 piscsi PISCSIMON[13827]: No screen rotation parameter given; falling back to the default.
+feb 09 15:29:22 piscsi PISCSIMON[13827]: No screen height parameter given; falling back to the default.
 ```
 = Additional Details =
 * Adafruit introduction to SSD1306 OLED displays: [https://learn.adafruit.com/ssd1306-oled-displays-with-raspberry-pi-and-beaglebone-black]
