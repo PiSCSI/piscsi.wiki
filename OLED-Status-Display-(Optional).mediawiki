@@ -104,7 +104,7 @@ After you've installed the piscsi-oled.service file, you'll need to enable it wi
 ''Note: If you modify the piscsi-oled.service file later, you will need to run "sudo systemctl daemon-reload"''
 
 You can start the service (without rebooting) using the following command:
- sudo systemctl piscsi-oled.service
+ sudo systemctl start piscsi-oled.service
 
 When you run 'systemctl status piscsi-oled.service', it should be reported that the PiSCSI Monitor is Loaded and Active:
 ```
