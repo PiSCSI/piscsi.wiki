@@ -58,7 +58,7 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 |[https://github.com/piscsi/piscsi/wiki/sch/piscsi_2p7_sch.pdf PDF]<br>
 [https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_2p7/piscsi.kicad_sch KiCad]
 |[https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_2p7/jlcpcb/production_files/GERBER-piscsi.zip Gerbers]
-|Thermal improvements - VCC of transceivers changed to 3.3v instead of 5v.
+|Thermal improvements - Transceiver Vcc changed from 5v to 3.3v.
 |}
 
 = RaSCSI Target Board =
