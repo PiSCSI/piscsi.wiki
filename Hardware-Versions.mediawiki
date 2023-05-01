@@ -48,7 +48,7 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 |FULLSPEC<br>(Initiator or Target)
 |Yes
 |[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p6_sch.pdf PDF]<br>
-[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p5.kicad_sch KiCad]
+[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p6.kicad_sch KiCad]
 |[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p6d.zip Gerbers]
 |Removed J7 and added GPIO9 to JP4. Changed term resistors to 0805.
 |-
