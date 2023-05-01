@@ -51,6 +51,14 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 [https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p5.kicad_sch KiCad]
 |[https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p6d.zip Gerbers]
 |Removed J7 and added GPIO9 to JP4. Changed term resistors to 0805.
+|-
+|[https://github.com/PiSCSI/piscsi-hw/tree/main/piscsi_2p7 akuker 2.7]
+|FULLSPEC<br>(Initiator or Target)
+|Yes
+|[https://github.com/piscsi/piscsi/wiki/sch/rascsi_2p6_sch.pdf PDF]<br>
+[https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_2p7/piscsi.kicad_sch KiCad]
+|[https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_2p7/jlcpcb/production_files/GERBER-piscsi.zip Gerbers]
+|Thermal improvements - VCC of transceivers changed to 3.3v instead of 5v.
 |}
 
 = RaSCSI Target Board =
