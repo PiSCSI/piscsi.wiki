@@ -161,7 +161,7 @@ The PiSCSI Zero is a compact version of the PiSCSI board that is intended for us
 |[https://github.com/piscsi/piscsi/wiki/sch/piscsi_zero_1p1_sch.pdf PDF]<br>
 [https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_zero_1p1/rascsi_zero.kicad_sch KiCad]
 |[https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_zero_1p1/jlcpcb/production_files/GERBER-rascsi_zero.zip Gerbers]
-|No major issues.
+|Silkscreen updates & re-label as PiSCSI
 |}
 
 = Obsolete / Deprecated Versions =
