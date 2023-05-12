@@ -85,7 +85,7 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |22.05.01
 |-
 |Apple Macintosh Plus
-|✅ (Use [https://github.com/piscsi/PiSCSI/wiki/Drive-Setup#Initializing_a_new_disk_on_Classic_Mac_OS Silverlining drivers])
+|✅ (Known quirks https://github.com/PiSCSI/piscsi/issues/656)
 |✅
 |22.07.02
 |-
