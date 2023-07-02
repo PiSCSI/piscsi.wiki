@@ -20,7 +20,7 @@ Depending upon which use case matches your situation, the Raspberry Pi configura
 
 ```
 # Scripted network configuration:
-./easyinstall.sh # Select option 6 to configure wired, and 7 to configure wireless bridge
+./easyinstall.sh # Select option 5 to configure wired, and 6 to configure wireless bridge
 ```
 
 - Let the Pi reboot, and attach a DaynaPORT adapter to your PiSCSI as instructed in the script
