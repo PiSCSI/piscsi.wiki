@@ -160,8 +160,8 @@ Modify your service startup script to automatically add the DaynaPort at startup
 The ***ultimate*** classic Mac networking guide is available on [AppleFool.com](http://www.applefool.com/se30/)
 
 There are two primary methods to configure TCP/IP on vintage Macs:
-- "Classic Networking" (MacTCP)
-- Open Transport
+- "Classic Networking" (MacTCP) (68020 or older)
+- Open Transport (68030 or newer)
 
 Open transport is recommended if you're not sure which one you want to use.
 
