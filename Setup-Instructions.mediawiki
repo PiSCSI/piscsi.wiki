@@ -202,7 +202,7 @@ export LDFLAGS="-fuse-ld=lld"
 The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld". On a Pi Zero alternative linkers save several minutes of build time.
 
 <!-- 
-= In development..... use the PiSCSI disk image =
+In development..... use the PiSCSI disk image
 <s>
 DRAFT****
 - Download the PiSCSI image
