@@ -1,17 +1,14 @@
+__TOC__
 = Raspberry Pi operating system installation =
 
 '''Important:''' We distribute pre-configured Raspberry Pi OS images with PiSCSI ready to be used out of the box. Please find links on the [https://github.com/PiSCSI/piscsi/releases/ Releases] page.
 
-The PiSCSI software some basic software requirements, and should work on any reasonably modern version of Linux. However, development and testing for this project is done on the two last stable versions of [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian), so full functionality is guaranteed presently on Raspberry Pi OS 10 (Buster) and 11 (Bullseye).
+If you have a WiFi-only Zero W / Zero 2, or want to avoid connecting an Ethernet cable to your Raspberry Pi, follow [https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2 these steps] to configure WiFi ''after'' flashing but ''before'' booting the OS for the first time.
 
-To get going, if you haven't already, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. 
+The PiSCSI software has basic software requirements, and should work on any reasonably modern version of Linux that supports ARM and Raspberry Pi GPIO. However, development and testing for this project is done on the two last stable versions of [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian), so full functionality is guaranteed presently on Raspberry Pi OS 10 (Buster) and 11 (Bullseye).
 
-'''Note:''' Installing the desktop environment on your Raspberry Pi is not required to run PiSCSI. Consider installing Raspberry Pi OS (32-bit) Lite to save on disk space.
+If you want to install the OS from scratch, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. Installing the desktop environment on your Raspberry Pi is not required to run PiSCSI, so it's recommended to choose '''Raspberry Pi OS Lite''' to save on disk space, memory, and CPU cycles.
 
-In the spirit of not running unnecessary cables, if you need to setup a WiFi connection on your Raspberry Pi, follow [https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md these steps]
-
-
-__TOC__
 
 = Clone & build the PiSCSI software =
 The next step is to download the PiSCSI software from GitHub and build it.
