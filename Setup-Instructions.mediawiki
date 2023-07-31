@@ -180,6 +180,16 @@ Using the Eclipse IDE for development helps with browsing, refactoring and unit-
 reports some false positives.
 
 
+= Using an alternative compiler =
+
+The Makefile provides a default compiler, presently g++ from the gcc package. However alternative compilers can be used, in fact, at the time of writing clang++ v11 and later has been fully tested and proven more memory efficient and faster on certain hardware.
+The compiler can be set with the CXX environment variable, e.g.
+
+```
+export CXX="clang++"
+```
+
+
 = Using an alternative linker =
 
 The Makefile of upcoming releases provides for using alternative (faster) linkers or adding linker options. Linkers like "mold", "gold" or "lld" are faster than the regular "bfd" linker.
@@ -190,7 +200,6 @@ export LDFLAGS="-fuse-ld=lld"
 ```
 
 The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld". On a Pi Zero alternative linkers save several minutes of build time.
-
 
 <!-- 
 = In development..... use the PiSCSI disk image =
