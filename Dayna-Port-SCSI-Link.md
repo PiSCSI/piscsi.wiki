@@ -177,9 +177,9 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 - Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/daynaport-drivers)
 - Reboot your Macintosh
 - Open up the MacTCP control panel and configure it with a static IP address matching the piscsi_bridge configuration on your PiSCSI
--- Example below for when piscsi_bridge is set to 10.10.20.1, and using Google Public DNS servers
+  - Example below for the when the NATed piscsi_bridge uses 10.10.20.1, with Google Public DNS servers
 - Reboot your Macintosh again
-- Test your network connection with [MacTCP Ping](https://macintoshgarden.org/apps/mactcp-ping) by f.e. pinging a DNS server (8.8.8.8)
+- Test your network connection with [MacTCP Ping](https://macintoshgarden.org/apps/mactcp-ping) by f.e. pinging a Google DNS server (8.8.8.8)
 
 ![MacTCP Config1](https://user-images.githubusercontent.com/7600467/131217565-49523965-ef07-4158-9d8b-7fed940d89c4.png)
 ![MacTCP Config2](https://user-images.githubusercontent.com/7600467/131217568-9a7dd85d-f997-4f06-b5f4-3bb49e370d22.png)
