@@ -30,7 +30,7 @@
 |-
 | <dl>
 <dt>You are welcome to build your own!</dt>
-<dd>- The [https://github.com/PiSCSI/piscsi-hw/blob/main/rascsi_2p6/gerbers/rascsi_2p6d.zip latest Gerber files] are available in the [https://github.com/PiSCSI/piscsi-hw/tree/main piscsi-hw] Github repo. You can order these from any PCB manufacturer.</dd>
+<dd>- The [https://github.com/PiSCSI/piscsi-hw/blob/main/piscsi_2p7/jlcpcb/production_files/GERBER-piscsi.zip latest Gerber files (2.7)] are available in the [https://github.com/PiSCSI/piscsi-hw/tree/main piscsi-hw] Github repo. You can order these from any PCB manufacturer.</dd>
 <dd>- [https://www.jlcpcb.com JLCPCB] is commonly used, since they are able to pre-install the tiny resistors in the factory for a low fee.</dd>
 <dd>- Or checkout the [https://github.com/PiSCSI/piscsi/wiki/Hardware-Versions Hardware Versions] page for other variants.</dd>
 </dl>
