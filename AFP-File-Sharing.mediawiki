@@ -110,35 +110,15 @@ piscsi_bridge
 ```
 
 == AppleTalk Support in Kernel ==
-In order to use AppleShare / AFP over AppleTalk (DDP) the Linux kernel on the Pi needs to have support for AppleTalk, either compiled into it or loaded as a module. Without this kernel module, you will only be able to use Netatalk with TCP.
+In order to use AppleShare / AFP over AppleTalk (DDP) the Linux system must have an AppleTalk networking stack. Luckily, the Linux kernel comes with a module called "appletalk", which provides this functionality. Without an AppleTalk networking stack, you will only be able to use Netatalk with TCP.
 
-To check if your kernel has AppleTalk support, first start the atalkd daemon, then issue this command and inspect the output:
+To check if your kernel has AppleTalk support, issue this command and inspect the output:
 
 ```
 $ lsmod | grep appletalk
 ```
 
-If no appletalk module is detected, you may have to compile support into the kernel. This section describes the modular approach, but it should also be possible to compile the AppleTalk module directly into the kernel for a slight performance boost.
-
-This section will not describe the entire process, but rather follow the steps in the [https://www.raspberrypi.com/documentation/computers/linux_kernel.html Raspberry Pi documentation]. Do the steps in the documentation in this order:
-
-* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel-locally Building the Kernel Locally]
-* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#default_configuration Apply the Default Configuration]
-* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#preparing-to-configure Preparing to Configure]
-* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#using-menuconfig Using menuconfig]
-* Networking support ---> Networking options ---> Appletalk protocol support
-** Press M to select this
-** Select ''Appletalk interfaces support'' and press M again
-** Save and exit menuconfig
-* [https://www.raspberrypi.com/documentation/computers/linux_kernel.html#building-the-kernel Building the Kernel]
-* Reboot the Pi
-
-Note: Compiling the Linux kernel directly on the Pi will take an hour or longer.
-
-* Check that the ''appletalk'' kernel module has been loaded
-** lsmod |grep appletalk
-* If the module isn't automatically loaded, add a line to /etc/modules
-** appletalk
+If the module isn't detected, try launching '''atalkd''' first and try again. If '''atalkd''' errors out complaining about "Address family not supported by protocol", you may have to try another version of Linux, or compile the Linux kernel yourself. There are guides elsewhere on this topic that you can follow.
 
 = Using Netatalk =
 
