@@ -245,7 +245,7 @@ to remove the extra solder.
 |-
 |}
 
-With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/piscsi/piscsi/wiki/Assembly#Install_Transceivers top of this section]. 
+With the first transceiver attached, do it three more times.  But please ''please'' '''''please''''' heed the notice at the [https://github.com/PiSCSI/piscsi/wiki/Full-Size-PiSCSI-Assembly#Install_Transceivers top of this section]. 
 
 == Install Terminator Power Switch ==
 
