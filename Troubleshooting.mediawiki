@@ -41,7 +41,7 @@ Once you have the loopback connections made, you can checkout the PiSCSI source 
 
 - '''Ensure that you have termination enabled before running this test!!'''
 
-- '''Ensure that the PiSCSI service is NOT running''' `sudo systemctl stop rascsi`
+- '''Ensure that the PiSCSI service is NOT running''' `sudo systemctl stop piscsi`
 
 - '''Double check your loopback that you do NOT have TERM POWER connected to Ground!!!'''
 
@@ -95,7 +95,7 @@ Pull out your trusty multimeter. With the PiSCSI software running, disconnect al
 * D0-D7 should be around 3.08v
 * Control signals should be around 3.08v
 
-STOP the PiSCSI service `sudo systemctl stop rascsi`. 
+STOP the PiSCSI service `sudo systemctl stop piscsi`. 
 
 * Check the LEDS
  raspi-gpio set 4 op dh #  ACT LED should be ON
