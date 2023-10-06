@@ -2,9 +2,7 @@
 
 AFP is Apple's legacy file sharing protocol, originally standing for AppleTalk Filing Protocol. This is what classic Mac OS as well as earlier versions of Mac OS X (until 10.8) uses for file sharing. The PiSCSI Project distributes an open source implementation of an AFP server called [https://github.com/Netatalk/netatalk Netatalk] to set up a file sharing server running in parallel with PiSCSI on a Raspberry Pi.
 
-The PiSCSI Web Interface has integration with Netatalk built into the UI, allowing you to easily see the status of the AFP service running on your Pi, as well as downloading files directly onto the shared directory to make them instantly accessible to Macs that have mounted the AppleShare file system.
-
-[[images/rascsi-appleshare.png|thumb|150px]]
+The PiSCSI Web Interface has integration with Netatalk built into the UI, allowing you to easily see the status of the AFP service running on your Pi, as well as downloading files directly onto the shared directory to make them instantly accessible to Macs that have mounted the AppleShare file system. (We have options for SMB and FTP as well.)
 
 '''Note:''' The AppleTalk/DDP protocol is known to work poorly over a wifi AP, unless you're using an Apple branded wifi router or one that explicitly supports it.
 
