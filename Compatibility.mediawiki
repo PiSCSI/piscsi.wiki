@@ -187,17 +187,17 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |Atari ST/STE ACSI, HDDRIVER 11 and newer
 |✅
 |✅
-|21.10.01, ICD compatible since 22.02.01
+|21.10.01 and newer, ICD compatible since 22.02.01
 |-
 |Atari Falcon SCSI, HDDRIVER 11 and newer
 |✅
 |✅
-|21.10.01
+|21.10.01 and newer
 |-
 |Atari TT SCSI and ACSI, HDDRIVER 11 and newer
 |✅
 |✅
-|21.10.01
+|21.10.01 and newer
 |-
 |Atari TT System V Release 4.0 1.1-06
 |✅
