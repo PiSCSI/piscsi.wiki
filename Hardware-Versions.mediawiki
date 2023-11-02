@@ -78,7 +78,7 @@ The RaSCSI Target Board is a minimal spec, low component count DIY version inten
 ! scope="col"| PCB
 ! scope="col"| Comments
 |-
-|[https://www.levosretrocomputerprojects.co.uk/index.php/rascsi/rascsi-target-board Alan Leverett v1.0]
+|[https://levosretrocomputerprojects.co.uk/rascsi-target-board Alan Leverett v1.0]
 |STANDARD spec<br> ( Target only )
 |Yes
 |[https://levosretrocomputerprojects.co.uk/images/RaSCSI/min-spec.png PNG]
@@ -114,7 +114,7 @@ The PiSCSI 'Drive' is designed to directly replace a 3.5inch half height hard dr
 ! scope="col"| PCB
 ! scope="col"| Comments
 |-
-|[https://www.levosretrocomputerprojects.co.uk/index.php/piscsi/piscs-drive Alan Leverett v1.2]
+|[https://levosretrocomputerprojects.co.uk/piscsi-drive Alan Leverett v1.2]
 |STANDARD spec<br> ( Target only )
 |YES
 |[https://levosretrocomputerprojects.co.uk/images/PiSCSI/Drive-schematic.png PNG]
