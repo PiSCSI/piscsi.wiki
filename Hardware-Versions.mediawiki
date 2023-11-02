@@ -63,7 +63,7 @@ The table below shows the known versions of the PiSCSI hardware, and whether it 
 
 = RaSCSI Target Board =
 The RaSCSI Target Board is a minimal spec, low component count DIY version intended for enclosed applications (external SCSI housings etc.)<br><br>
-[[https://levosretrocomputerprojects.co.uk/images/RaSCSI/20220219_144152.jpg | width=300px]]
+[[images/Target_Board-2048x1265.jpg | width=300px]]
 * Low component count
 * 50 pin ribbon connector only
 * No Parity
@@ -93,11 +93,11 @@ The RaSCSI Target Board is a minimal spec, low component count DIY version inten
 |
 |}
 
-= PiSCSI 'Drive' =
+= PiSCSI Drive Board =
 The PiSCSI 'Drive' is designed to directly replace a 3.5inch half height hard drive .
 
 
-[[https://levosretrocomputerprojects.co.uk/images/PiSCSI/Drive-front.jpg | width=300px]]
+[[images/Drive-zero-1024x830.jpg | width=300px]]
 * The drive power connector powers the Raspberry Pi and the interface.
 * Low component count
 * 50 pin ribbon connector only
