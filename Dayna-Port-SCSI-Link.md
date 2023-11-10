@@ -97,7 +97,7 @@ sudo iptables -P FORWARD ACCEPT
 sudo iptables -t nat -A POSTROUTING -o wlan0 -s 10.10.20.0/24 -j MASQUERADE
 ```
 
-- Make iptables rules permanent (answer yes to the first question; second question doesn’t matter)
+- Make iptables rules permanent (answer yes to the first question; second and (when IPV6 is enabled) thired question doesn’t matter)
 ```
 sudo apt-get install iptables-persistent
 ```
