@@ -40,7 +40,7 @@ In this section, we're going to reconfigure the network so that eth0 is just an 
 
   - Copy the bridge configuration to `/etc/network/interfaces.d/`
   
-  ```sudo cp ~/PiSCSI/src/raspberrypi/os_integration/piscsi_bridge /etc/network/interfaces.d/```
+  ```sudo cp ~/PiSCSI/os_integration/piscsi_bridge /etc/network/interfaces.d/```
 
   - Modify the `/etc/dhcpcd.conf` file to add the following line at the bottom
   
