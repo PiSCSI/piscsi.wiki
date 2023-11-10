@@ -128,13 +128,13 @@ There are four ways to accomplish this:
 Note that by default, the DaynaPORT device will launch with parameters 'eth0,wlan0' meaning it will attempt to use eth0 first, and if unavailable then wlan0.  Also, note that the default IP address / netmask is 10.10.20.1/24.  So for most usecases, if you follow the automated process and use the default values, you don't have to specify any parameters when attaching the DaynaPORT device and it should work out of the box.
 
 Ex. with piscsi / wired / DHCP, PiSCSI *not* running as a service
-```sudo piscsi -ID 6 -t scdp eth0```
+```sudo piscsi -ID 6 -t scdp interfac=eth0```
 
 Ex. with scsictl / wired / DHCP, PiSCSI already running
-```scsictl -i 6 -c attach -t scdp -f eth0```
+```scsictl -i 6 -c attach -t scdp interface=eth0```
 
 Ex. with piscsi / wireless / static IP, PiSCSI *not* running as a service
-```sudo piscsi -ID 6 -t scdp wlan0:10.10.20.1/24```
+```sudo piscsi -ID 6 -t scdp interface=wlan0:inet=10.10.20.1/24```
 
 Ex. with scsictl / wireless / static IP, PiSCSI already running
 ```scsictl -i 6 -c attach -t scdp -f wlan0:10.10.20.1/24```
@@ -150,7 +150,7 @@ Once you've attached your DaynaPORT device with just the right parameters, you c
 - piscsi.service ExecStart option:
 Modify your service startup script to automatically add the DaynaPort at startup. To do this, open `/etc/systemd/system/piscsi.service` with a text editor. Modify the ExecStart line to add the ID and device. For example:
 
-```ExecStart=/usr/local/bin/piscsi -ID 6 -t scdp eth0```
+```ExecStart=/usr/local/bin/piscsi -ID 6 -t scdp interface=eth0```
 
 - If you modified the piscsi.service file, you will need to run `sudo systemctl daemon-reload` and `sudo service piscsi restart`
 
@@ -225,11 +225,32 @@ Another excellent troubleshooting tool it Apple's [OTTool 1.2.1](https://macinto
 
 One way to know that your DaynaPort interface is set up correctly locally, is that OTTool shows that the interface has been assigned an IP address. That helps you eliminate other problems such as bridge or NAT configuration on the PiSCSI host.
 
-# <img src="images/atari.jpg" alt="Atari Logo" height="30"> Atari ST/TT/Falcon Setup Instructions
+# Atari ST/TT/Falcon Setup Instructions
 
 The DaynaPort SCSI/Link emulation works with the MiNT drivers for the Atari ST. Some instructions for setting this up are available on the archived [Anodyne Software web page](https://web.archive.org/web/20180915114613/http://www.anodynesoftware.com/ethernet/main.htm).
 
 See also [this thread on Atari-Forums](https://www.atari-forum.com/viewtopic.php?p=425264&sid=d98c89b8f40e228621e617964177ce27#p425264) with steps to a successful setup on an Atari TT system.
+
+For using the emulation with TOS and STiNG this configuration in STING.PRT can be used:
+```
+# Pi, eth0, 192.168.0.110
+#Port : Ethernet0
+# ACTIVE=1 IP=c0a8006e SUBMASK=ffffff00 MTU=1500 TYPE=1 MAC=00:80:19:10:98:e3
+
+# Pi, wlan0, 10.10.20.2
+Port : Ethernet0
+ ACTIVE=1 IP=0a0a1402 SUBMASK=ffffff00 MTU=1500 TYPE=1 MAC=00:80:19:10:98:e3
+```
+This is a matching ROUTE.TAB:
+```
+# Pi, eth0
+#192.168.0.0    255.255.255.0   Ethernet0       0.0.0.0
+#0.0.0.0                0.0.0.0         Ethernet0               192.168.0.1
+
+# Pi, wlan0
+10.10.20.0      255.255.255.0   Ethernet0       0.0.0.0
+0.0.0.0         0.0.0.0         Ethernet0               10.10.20.1
+```
 
 # Troubleshooting and limitations
 - If the DaynaPort installer complains about a Network file in control panels you will need to use [ResEdit ](https://macintoshgarden.org/apps/resedit)to make that file visible, then move it out of the Control Panels folder and try the install again.
