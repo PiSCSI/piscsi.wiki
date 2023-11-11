@@ -180,10 +180,10 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |-
 |SCSI Initiator Mode
-|❌
 |✅
 |❌
 |✅
+|❌
 |❌
 |}
 
