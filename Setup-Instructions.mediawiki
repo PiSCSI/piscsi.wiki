@@ -235,4 +235,4 @@ Now you should be able to build everything except piscsi with
 ```
 >gmake -i CXX=clang++ DEBUG=1 LDFLAGS=-L/usr/local/lib
 ```
-Just ignore any compiler warnings or switch them off in the Makefile.
+Just ignore any compiler warnings and errors or switch the warnings off in the Makefile.
