@@ -209,7 +209,7 @@ export EXTRA_FLAGS="-flto"
 Note that when using this setting the amount of memory and the time needed for compiling and linking increase. This is why enabling link time optimization on Pis with only 512 MB of main memory does not work.
 
 
-= Compiling, running and testing on x86/x86_64 FreeBSD PCs =
+= Compiling and running scsictl on x86/x86_64 FreeBSD PCs =
 
 With some tweaking the v23.11.01 release can partially be compiled on FreeBSD after installing some additional packages:
 ```
