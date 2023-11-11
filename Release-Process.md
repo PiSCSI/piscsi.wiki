@@ -4,7 +4,7 @@ These operations are performed on an Ubuntu 22.04 x86_64 PC. You'll need sudo ac
 ```
 # To see the current configuration
 git config --global user.name
-git config --global user. Email
+git config --global user.email
 ```
 If you need to change the configuration, use the followingz;
 ```
