@@ -132,7 +132,7 @@ Once you've completed the steps above, you can confirm the daemon is running by 
 
 ```
 pi@raspberrypi:~/piscsi/cpp $ cat /var/log/piscsi.log
-Nov  5 08:52:40 rasp32 piscsi[32588]: SCSI Target Emulator PiSCSI version 22.12
+Nov  5 08:52:40 rasp32 piscsi[32588]: SCSI Target Emulator PiSCSI version 23.11.01
 Nov  5 08:52:40 rasp32 piscsi[32588]: Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
 Nov  5 08:52:40 rasp32 piscsi[32588]: Copyright (C) 2020-2022 Contributors to the PiSCSI Reloaded project
 Nov  5 08:52:40 rasp32 piscsi[32588]: Connect type: FULLSPEC
@@ -170,9 +170,9 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
   make ARCH=arm CROSS_COMPILE=arm-linux-gnueabihf-
 ```
 
-= Compiling, running and testing on x86/x86_64 Linux PCs =
+= Compiling, running and testing on non-Pi Linux machines =
 
-Most of the PiSCSI code does not require the PiSCSI hardware and can be compiled, run and tested on a regular Linux PC. All unit tests pass on x86/x86_64 platforms because they do not depend on the Pi/PiSCSI hardware. In addition, `scsictl` runs on a Linux PC without restrictions, and when being launched with the -h option can manage PiSCSI on the Pi remotely.
+Most of the PiSCSI code does not require the PiSCSI hardware and can be compiled, run and tested on a regular Linux PC. All unit tests do not depend on the Pi/PiSCSI hardware. In addition, `scsictl` runs on a Linux PC without restrictions, and when being launched with the -h option can manage PiSCSI on the Pi remotely.
 
 Using the Eclipse IDE (CDT) for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud, even though in contrast to the SonarCloud web UI it reports some false positives.
 
@@ -209,13 +209,13 @@ export EXTRA_FLAGS="-flto"
 Note that when using this setting the amount of memory and the time needed for compiling and linking increase. This is why enabling link time optimization on Pis with only 512 MB of main memory does not work.
 
 
-= Compiling and running scsictl on x86/x86_64 FreeBSD PCs =
+= Compiling and running scsictl on FreeBSD =
 
 With some tweaking the v23.11.01 release can partially be compiled on FreeBSD 14.0 after installing some additional packages:
 ```
 >pkg install clang protobuf spdlog gmake
 ```
-The only binary you can actually make use of is scsictl, when connecting to a remote piscsi instance, e.g. with
+The only binary you can actually make use of is `scsictl`, when connecting to a remote piscsi instance, e.g. with
 ```
 >scsictl -h REMOTE_HOST -s
 ```
@@ -231,7 +231,7 @@ In scsictl_core.cpp comment out these lines:
 ```
 This is required because FreeBSD's getopt implementation slightly differs from the Linux one.
 
-Now you should be able to build everything except piscsi with
+Now you should be able to build everything except `piscsi` with
 ```
 >gmake -i CXX=clang++ DEBUG=1 LDFLAGS=-L/usr/local/lib
 ```
