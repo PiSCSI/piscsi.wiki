@@ -158,14 +158,14 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |❌
 |-
-|CD Audio
+|CD audio
 |❌
 |❌
 |❌
 |❌
 |✅
 |-
-|Sharp X68000 Host Adapter
+|Sharp X68000 host adapter
 |❌
 |✅
 |❌
@@ -179,7 +179,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |❌
 |-
-|SCSI Initiator Mode
+|SCSI initiator mode
 |✅
 |❌
 |✅
