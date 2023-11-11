@@ -178,6 +178,13 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |❌
 |❌
+|-
+|SCSI Initiator Mode
+|❌
+|✅
+|❌
+|✅
+|❌
 |}
 
 = Raspberry Pi and System compatibility = 
