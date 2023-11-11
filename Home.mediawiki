@@ -172,7 +172,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |❌
 |-
-|[https://en.wikipedia.org/wiki/SCSI#History SASI] Support
+|[https://en.wikipedia.org/wiki/SCSI#History SASI] support
 |❌
 |✅
 |❌
