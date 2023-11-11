@@ -211,7 +211,7 @@ Note that when using this setting the amount of memory and the time needed for c
 
 = Compiling and running scsictl on x86/x86_64 FreeBSD PCs =
 
-With some tweaking the v23.11.01 release can partially be compiled on FreeBSD after installing some additional packages:
+With some tweaking the v23.11.01 release can partially be compiled on FreeBSD 14.0 after installing some additional packages:
 ```
 >dpkg install clang protobuf googletest spdlog gmake
 ```
