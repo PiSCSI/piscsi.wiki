@@ -29,40 +29,10 @@ To explicitly build for ARM (ARM is also the default, so this shouldn't be neces
 
 Most of the PiSCSI code does not require the PiSCSI hardware and can be compiled, run and tested on any PC. The unit tests do not depend on the Pi/PiSCSI hardware. In addition, `scsictl` runs on a Linux PC without restrictions, and when being launched with the -h option can manage PiSCSI on the Pi remotely.
 
+
 == Compiling, running and testing on a regular Linux machine ==
 
 Using the Eclipse IDE (CDT) for development helps with browsing, refactoring and unit-testing the C++ code. The SonarLint plugin helps with working on code quality issues reported by SonarCloud, even though in contrast to the SonarCloud web UI it reports some false positives.
-
-== Using an alternative compiler ==
-
-The Makefile provides a default compiler, presently g++ from the gcc package. However alternative compilers can be used, in fact, at the time of writing clang++ v11 and later has been fully tested and proven more memory efficient and faster on certain hardware.
-The compiler can be set with the CXX environment variable, e.g.
-
-```
-export CXX="clang++"
-```
-
-
-== Using an alternative linker ==
-
-The Makefile provides for using alternative (faster) linkers or adding linker options. Linkers like "mold", "gold" or "lld" are faster than the regular "bfd" linker.
-You can select the linker with the LDFLAGS, e.g.
-
-```
-export LDFLAGS="-fuse-ld=lld"
-```
-
-The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld". On a Pi Zero alternative linkers save several minutes of build time.
-
-
-== Link time optimization ==
-
-The PiSCSI binaries can be further optimized by enabling link time optimization:
-```
-export EXTRA_FLAGS="-flto"
-```
-Note that when using this setting the amount of memory and the time needed for compiling and linking increase. This is why enabling link time optimization on Pis with only 512 MB of main memory does not work.
-
 
 
 == Compiling and running on FreeBSD and NetBSD ==
@@ -132,6 +102,36 @@ and on NetBSD with
 >gmake -i CXX=clang++ LDFLAGS=-L/usr/pkg/lib
 ```
 
+Ignore any compiler warnings or switch the warnings off in the Makefile.
 
-Just ignore any compiler warnings or switch the warnings off in the Makefile.
 The only binaries you can actually make use of are `piscsi` for testing the protobuf remote interface and `scsictl`.
+
+
+== Using an alternative compiler ==
+
+The Makefile provides a default compiler, presently g++ from the gcc package. However alternative compilers can be used, in fact, at the time of writing clang++ v11 and later has been fully tested and proven more memory efficient and faster on certain hardware.
+The compiler can be set with the CXX environment variable, e.g.
+
+```
+export CXX="clang++"
+```
+
+== Using an alternative linker ==
+
+The Makefile provides for using alternative (faster) linkers or adding linker options. Linkers like "mold", "gold" or "lld" are faster than the regular "bfd" linker.
+You can select the linker with the LDFLAGS, e.g.
+
+```
+export LDFLAGS="-fuse-ld=lld"
+```
+
+The choice of available/installable linkers depends on the OS platform. From the linkers mentioned above "mold" is the fastest, followed by "lld". On a Pi Zero alternative linkers save several minutes of build time.
+
+
+== Link time optimization ==
+
+The PiSCSI binaries can be further optimized by enabling link time optimization:
+```
+export EXTRA_FLAGS="-flto"
+```
+Note that when using this setting the amount of memory and the time needed for compiling and linking increase. This is why enabling link time optimization on Pis with only 512 MB of main memory does not work.
