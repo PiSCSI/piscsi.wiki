@@ -209,19 +209,27 @@ export EXTRA_FLAGS="-flto"
 Note that when using this setting the amount of memory and the time needed for compiling and linking increase. This is why enabling link time optimization on Pis with only 512 MB of main memory does not work.
 
 
-= Compiling and running scsictl on FreeBSD =
+= Compiling and running on FreeBSD =
 
-With some tweaking the v23.11.01 release can partially be compiled on FreeBSD 14.0 after installing some additional packages:
+With a bit of tweaking the 23.11.01 release can be compiled on FreeBSD 14.0 after installing some additional packages:
 ```
 >pkg install clang protobuf spdlog gmake
 ```
-The only binary you can actually make use of is `scsictl`, when connecting to a remote piscsi instance, e.g. with
-```
->scsictl -h REMOTE_HOST -s
-```
+The only binaries you can actually make use of are `piscsi` for testing the protobuf remote interface and `scsictl`.
+
 In the Makefile modify CXXFLAGS like this:
 ```
 CXXFLAGS += -fexperimental-library -I/usr/local/include -O0 -g -DDEBUG
+```
+In piscsi_service.cpp and piscsi_service.h replace "jthread" by "thread" and replace
+```
+    if (bind(service_socket, reinterpret_cast<const sockaddr*>(&server),
+        sizeof(sockaddr_in)) < 0) { //NOSONAR bit_cast is not supported by the bullseye compiler
+```
+by
+```
+    if (bind(service_socket, reinterpret_cast<const sockaddr*>(&server),
+        static_cast<socklen_t>(sizeof(sockaddr_in))) < 0) { //NOSONAR bit_cast is not supported by the bullseye compiler
 ```
 In scsictl_core.cpp comment out these lines:
 ```
