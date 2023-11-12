@@ -5,7 +5,6 @@
   * [Assembly - PiSCSI Zero](./PiSCSI-Zero-Assembly)
   * [Connecting the PiSCSI](./Connecting-the-PiSCSI)
   * [Setup Instructions](./Setup-Instructions)
-  * [Compilation Instructions](./Compilation-Instructions)
   * [Drive Setup](./Drive-Setup)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
   * [Control Board (Optional)](./PiSCSI-Control-Board)
@@ -25,6 +24,7 @@
   * [PiSCSI Control Android App](./PiSCSI-Control-Android-App)
   * [PiSCSI Client Tools for Atari Computers](./PiSCSI-Client-Tools)
 * Developer Notes
+  * [Compilation Instructions](./Compilation-Instructions)
   * [Transceiver Comparison](./Transceiver-Comparison)
   * [SCSI Bus Capture](./SCSI-Bus-Capture)
   * [SCSI Network Card](./SCSI-Network-Card)
