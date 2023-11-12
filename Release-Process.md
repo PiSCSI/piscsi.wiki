@@ -130,7 +130,7 @@ FIRST_USER_PASS=raspberry
 ```
 
 # Install dependencies
-See the pi-gen documentation for how to install of the dependencies to run this tool
+See the [pi-gen documentation](https://github.com/RPi-Distro/pi-gen) for how to install of the dependencies to run this tool
 
 # Create the build
 Stop the udisks2 service to improve your chances of the build succeeding
