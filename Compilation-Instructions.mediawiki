@@ -132,5 +132,5 @@ and on NetBSD with
 ```
 
 
-Just ignore any compiler warnings and errors or switch the warnings off in the Makefile.
+Just ignore any compiler warnings or switch the warnings off in the Makefile.
 The only binaries you can actually make use of are `piscsi` for testing the protobuf remote interface and `scsictl`.
