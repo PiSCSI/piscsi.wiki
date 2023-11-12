@@ -211,7 +211,7 @@ Note that when using this setting the amount of memory and the time needed for c
 
 = Compiling and running on FreeBSD and NetBSD =
 
-With a bit of tweaking the 23.11.01 release can be compiled on FreeBSD 14.0 and NetBSD 10.0 after installing some additional packages.
+With a bit of tweaking the develop branch can be compiled on FreeBSD 14.0 and NetBSD 10.0 after installing some additional packages.
 On FreeBSD:
 ```
 >pkg install clang protobuf spdlog gmake
@@ -267,10 +267,15 @@ On NetBSD set LD_LIBRARY_PATH:
 export LD_LIBRARY_PATH=/usr/pkg/lib
 ```
 
-Now you should be able to build everything with
+Now you should be able to build everything on FreeBSD with
 ```
->gmake -i CXX=clang++ DEBUG=1 LDFLAGS=-L/usr/local/lib
+>gmake -i CXX=clang++ LDFLAGS=-L/usr/local/lib
 ```
+and on NetBSD with
+```
+>gmake -i CXX=clang++ LDFLAGS=-L/usr/pkg/lib
+```
+
 
 Just ignore any compiler warnings and errors or switch the warnings off in the Makefile.
 The only binaries you can actually make use of are `piscsi` for testing the protobuf remote interface and `scsictl`.
