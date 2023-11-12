@@ -5,7 +5,7 @@
   * [Assembly - PiSCSI Zero](./PiSCSI-Zero-Assembly)
   * [Connecting the PiSCSI](./Connecting-the-PiSCSI)
   * [Setup Instructions](./Setup-Instructions)
-  * [Compile Instructions](./Compile-Instructions)
+  * [Compilation Instructions](./Compile-Instructions)
   * [Drive Setup](./Drive-Setup)
   * [OLED Status Display (Optional)](./OLED-Status-Display-\(Optional\))
   * [Control Board (Optional)](./PiSCSI-Control-Board)
