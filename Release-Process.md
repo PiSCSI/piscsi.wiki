@@ -1,4 +1,4 @@
-These operations are performed on an Ubuntu 22.04 x86_64 PC. You'll need sudo access and plenty of hard disk space (around 12GB for building one image.)
+These operations are performed on an Ubuntu 22.04 x86_64 PC. You'll need sudo access and plenty of hard disk space (20GB+ recommended) and memory (16GB recommended).
 
 # Verify that your username and email are configured properly
 ```
