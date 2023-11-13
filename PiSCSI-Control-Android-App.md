@@ -1,4 +1,4 @@
-## Managing RaSCSI/PiSCSI boards with your smartphone or tablet
+## Managing PiSCSI with your smartphone or tablet
 
 With the <a href="https://play.google.com/store/apps/details?id=de.rascsi">PiSCSI Control app<a> for Android you conveniently manage emulated SCSI devices, image files, device configurations and much more. You can manage multiple boards or board configurations, e.g. one for your Mac and another for your Atari or another Mac. Device setups and device profiles can easily be applied to PiSCSI installations on different boards. In addition, you stay up to date by push messages with news related to the PiSCSI project. PiSCSI Control is directly connected to PiSCSI on your Pi. Just add the name or the IP address of your Pi to the PiSCSI configurations and off you go! The <a href="https://www.piscsi.de">PiSCSI Control website</a> provides more information.<br />
 
