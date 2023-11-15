@@ -58,8 +58,7 @@ If you have the '''STANDARD''' board (version 1.6 or older) use this...
 ```
 cd ~/piscsi/cpp
 make all CONNECT_TYPE=STANDARD
-sudo make install
-CONNECT_TYPE=STANDARD
+sudo make install CONNECT_TYPE=STANDARD
 ```
 
 In the off-chance that you have one of the very early Japan-only RaSCSI board variants by Aibom or Gamernium, use one of the following instead:
