@@ -253,7 +253,7 @@ This is a matching ROUTE.TAB:
 10.10.20.0      255.255.255.0   Ethernet0       0.0.0.0
 0.0.0.0         0.0.0.0         Ethernet0               10.10.20.1
 ```
-Note that STiNG does not support DHCP and thus requires a hard-coded IP address.
+Note that STiNG does not support DHCP and thus requires a hard-coded IP address. Further be aware that the DaynaPort driver for STiNG does not support LUNs > 0. This in particular affects the internal host adapter of the MegaSTE, which only supports a single SCSI ID. On the one hand TOS can only boot from LUN 0, on the other hand the DaynaPort driver also requires the DaynaPort to be emulated for LUN 0. So with the MegaSTE's internal adapter you can either have a drive TOS can boot from, or a DaynaPort emulation, but not both.
 
 # Troubleshooting and limitations
 - If the DaynaPort installer complains about a Network file in control panels you will need to use [ResEdit ](https://macintoshgarden.org/apps/resedit)to make that file visible, then move it out of the Control Panels folder and try the install again.
