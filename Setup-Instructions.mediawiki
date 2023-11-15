@@ -5,7 +5,7 @@ __TOC__
 
 If you have a WiFi-only Zero W / Zero 2, or want to avoid connecting an Ethernet cable to your Raspberry Pi, follow [https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2 these steps] to configure WiFi ''after'' flashing but ''before'' booting the OS for the first time.
 
-The PiSCSI software has basic software requirements, and should work on any reasonably modern version of Linux that supports ARM and Raspberry Pi GPIO. However, development and testing for this project is done on the two last stable versions of [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian), so full functionality is guaranteed presently on Raspberry Pi OS 10 (Buster) and 11 (Bullseye).
+The PiSCSI software has basic software requirements, and should work on any reasonably modern version of Linux that supports ARM and Raspberry Pi GPIO. However, development and testing for this project is done on the two last stable versions of [https://www.raspberrypi.org/downloads/raspberry-pi-os/ Raspberry Pi OS] (formerly called Raspbian), so full functionality is guaranteed presently on Raspberry Pi OS 11 (Bullseye) and 12 (Bookworm).
 
 If you want to install the OS from scratch, follow the official [https://www.raspberrypi.org/documentation/installation/ Raspberry Pi OS installation instructions]. Installing the desktop environment on your Raspberry Pi is not required to run PiSCSI, so it's recommended to choose '''Raspberry Pi OS Lite''' to save on disk space, memory, and CPU cycles.
 
