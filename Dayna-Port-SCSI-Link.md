@@ -229,7 +229,7 @@ One way to know that your DaynaPort interface is set up correctly locally, is th
 
 The DaynaPort SCSI/Link emulation works with plain TOS and STiNG, and also with the MiNT drivers for the Atari ST. Some instructions for setting this up are available on the archived [Anodyne Software web page](https://web.archive.org/web/20180915114613/http://www.anodynesoftware.com/ethernet/main.htm).
 
-See also [this thread on Atari-Forums](https://www.atari-forum.com/viewtopic.php?p=425264&sid=d98c89b8f40e228621e617964177ce27#p425264) with steps to a successful setup on an Atari TT system.
+See also [this thread on atari-forum.com](https://www.atari-forum.com/viewtopic.php?p=425264&sid=d98c89b8f40e228621e617964177ce27#p425264) with steps to a successful setup on an Atari TT system.
 
 For using the emulation with TOS and STiNG this configuration in STING.PRT can be used:
 ```
