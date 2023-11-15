@@ -62,7 +62,7 @@ sudo make install
 CONNECT_TYPE=STANDARD
 ```
 
-In the off-chance that you have one of the very early Japan-only RaSCSI board variants by Aibom or Gamernium, use `CONNECT_TYPE=AIBOM` or `CONNECT_TYPE=GAMERNIUM` instead. They have different GPIO pin outs than the mainstream boards, but function the same otherwise. 
+In the off-chance that you have one of the very early Japan-only RaSCSI board variants by Aibom or Gamernium, use ```CONNECT_TYPE=AIBOM``` or ```CONNECT_TYPE=GAMERNIUM``` instead. They have different GPIO pin outs than the mainstream boards, but function the same otherwise. 
 
 '''Note:''' Be sure to select the correct connection type in the above step. If you compile for STANDARD and have a FULLSPEC board, the PiSCSI software will not not behave properly, and you will not see images presented on the SCSI bus.
 
