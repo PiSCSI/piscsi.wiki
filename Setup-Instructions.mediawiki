@@ -64,8 +64,10 @@ CONNECT_TYPE=STANDARD
 
 In the off-chance that you have one of the very early Japan-only RaSCSI board variants by Aibom or Gamernium, use one of the following instead:
 
-```CONNECT_TYPE=AIBOM```
-```CONNECT_TYPE=GAMERNIUM```
+```
+CONNECT_TYPE=AIBOM
+CONNECT_TYPE=GAMERNIUM
+```
 
 They have different GPIO pin outs than the mainstream boards, but function the same otherwise. 
 
