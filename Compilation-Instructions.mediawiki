@@ -58,26 +58,9 @@ On NetBSD modify it like this:
 CXXFLAGS += -fexperimental-library -I/usr/pkg/include -O0 -g -DDEBUG
 ```
 
-Only on FreeBSD, in piscsi_service.cpp and piscsi_service.h replace "jthread" by "thread" and replace
-```
-    if (bind(service_socket, reinterpret_cast<const sockaddr*>(&server),
-        sizeof(sockaddr_in)) < 0) { //NOSONAR bit_cast is not supported by the bullseye compiler
-```
-by
-
-```
-    if (bind(service_socket, reinterpret_cast<const sockaddr*>(&server),
-        static_cast<socklen_t>(sizeof(sockaddr_in))) < 0) { //NOSONAR bit_cast is not supported by the bullseye compiler
-```
-
 Only on NetBSD, remove this line in scsi_daynaport.h:
 ```
 #include <net/ethernet.h>
-```
-
-Only on NetBSD, remove this #ifdef block in sbc_version.cpp:
-```
-#elif defined __NetBSD__
 ```
 
 In scsictl_core.cpp comment out these lines:
