@@ -18,6 +18,7 @@
   * [Compatibility](./Compatibility)
   * [Hardware Samplers](./PiSCSI-for-Hardware-Samplers)
   * [Sharp X68000](./Sharp-X68000)
+  * [Initiator Mode](./Initiator-Mode)
 * Companion Apps
   * [AFP File Sharing](./AFP-File-Sharing)
   * [Vintage Web Proxy](./Vintage-Web-Proxy)
