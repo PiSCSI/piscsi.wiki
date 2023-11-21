@@ -1,5 +1,10 @@
 These operations are performed on an Ubuntu 22.04 x86_64 PC. You'll need sudo access and plenty of hard disk space (20GB+ recommended) and memory (16GB recommended).
 
+# Required packages
+```
+sudo apt install git build-essentials protobuf-compiler libspdlog-dev
+```
+
 # Verify that your username and email are configured properly
 ```
 # To see the current configuration
