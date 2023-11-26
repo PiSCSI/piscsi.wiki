@@ -7,6 +7,7 @@ SCSI Video Card | Emulating a PowerView SCSI video card | [wiki](https://github.
 Super UPS | A Supercapacitor UPS hat for graceful shutdown on loss of power | [wiki](https://github.com/piscsi/piscsi/wiki/supercapacitor-ups) | Active
 LaserWriter SC | Emulating a SCSI Printer with compatible Macintosh drivers| Examples: [Personal LaserWriter SC](https://apple.fandom.com/wiki/Personal_LaserWriter_SC) [LaserWriter II SC](https://apple.fandom.com/wiki/LaserWriter_IISC) | Future
 Fast Booting "Embedded" Image | Create customized Linux distro with a boot time < 5 seconds | | Future
+Restore SASI support | SASI support was removed while rehashing the SCSI architecture. It can now be re-added. | https://github.com/PiSCSI/piscsi/issues/809 | Future
 
 # Past
 Project|Details|Status
