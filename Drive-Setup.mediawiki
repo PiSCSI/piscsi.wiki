@@ -154,16 +154,16 @@ Macintosh CD-ROM drivers that have been verified working with PiSCSI:
 
 Seriously, who named this section ?  :)
 
-As the PiSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from rascsi --help. The list of supported image types is at the bottom.
+As the PiSCSI software was originally written for use with the Sharp X68000 computer, it supports a few image formats. The following shows the output from piscsi --help. The list of supported image types is at the bottom.
 
 ```
-$ rascsi --help
+$ piscsi --help
 SCSI Target Emulator PiSCSI Reloaded version 22.11 --DEVELOPMENT BUILD--  (Oct 23 2022 21:39:11)
 Powered by XM6 TypeG Technology / Copyright (C) 2016-2020 GIMONS
 Copyright (C) 2020-2022 Contributors to the PiSCSI Reloaded project
 Connect type: FULLSPEC
 
-Usage: rascsi [-idn[:m] FILE] ...
+Usage: piscsi [-idn[:m] FILE] ...
 
  n is SCSI device ID (0-7).
  m is the optional logical unit (LUN) (0-31).
@@ -231,18 +231,18 @@ pi@raspberrypi:~ $ scsictl -l
 At this point we can start the PiSCSI service and attach images to it. There are two methods to have PiSCSI automatically present disks on the SCSI bus when the service starts up.
 
 === Web Interface method ===
-The first approach requires the PiSCSI [[Web Interface]] to be installed. Launch the Web Interface and attach the devices that you want as your default configuration. Then click the 'Save' button under the ''Current PiSCSI Configuration'' heading. This will save a configuration file called '''default.json''' into the PiSCSI config directory (~/.config/rascsi). The next time the Web Interface starts up, it will read this configuration file and attach the devices.
+The first approach requires the PiSCSI [[Web Interface]] to be installed. Launch the Web Interface and attach the devices that you want as your default configuration. Then click the 'Save' button under the ''Current PiSCSI Configuration'' heading. This will save a configuration file called '''default.json''' into the PiSCSI config directory (~/.config/piscsi). The next time the Web Interface starts up, it will read this configuration file and attach the devices.
 
 === PiSCSI Service method ===
 The second approach involves modifying the PiSCSI service configuration, and is recommended only for advanced users, or those who prefer to not run the Web Interface.
 
-The configuration for the rascsi service lives in <code>/etc/systemd/system/rascsi.service</code>. We will edit this file and update ExecStart. 
+The configuration for the piscsi service lives in <code>/etc/systemd/system/piscsi.service</code>. We will edit this file and update ExecStart. 
 
 On a new installation, the line looks like this..
 
 ```
-pi@raspberrypi:~ $ grep ExecStart /etc/systemd/system/rascsi.service
-ExecStart=/usr/local/bin/rascsi
+pi@raspberrypi:~ $ grep ExecStart /etc/systemd/system/piscsi.service
+ExecStart=/usr/local/bin/piscsi
 ```
 
 To load disk images on startup, make the following changes.
@@ -255,23 +255,23 @@ To load disk images on startup, make the following changes.
 /home/pi/images/simcity.iso will be on SCSI ID 5
 ```
 
-'''2.''' Open <code>/etc/systemd/system/rascsi.service</code> with your favourite editor, making sure to prepend sudo to your command.
+'''2.''' Open <code>/etc/systemd/system/piscsi.service</code> with your favourite editor, making sure to prepend sudo to your command.
 
 ```
-sudo vi /etc/systemd/system/rascsi.service
+sudo vi /etc/systemd/system/piscsi.service
 ```
 
 '''3.''' Find the line starting with <code>ExecStart</code>, and comment it out by adding <code>#</code> to the beginning of the line. It should look like this.
 
 ```
-#ExecStart=/usr/local/bin/rascsi
+#ExecStart=/usr/local/bin/piscsi
 
 ```
 
 '''4.''' Below that line, add a new one as follows...
 
 ```
-ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 /home/pi/images/this-house-is-a-prison.hda -ID5 /home/pi/images/simcity.iso
+ExecStart=/usr/local/bin/piscsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 /home/pi/images/this-house-is-a-prison.hda -ID5 /home/pi/images/simcity.iso
 ```
 
 '''Note:''' There is a current bug when providing multiple IDs - see this issue for more info https://github.com/piscsi/PiSCSI/issues/101
@@ -279,14 +279,14 @@ ExecStart=/usr/local/bin/rascsi -ID1 /home/pi/images/400MB-system-disk.hda -ID2 
 
 '''5.''' Save the file and exit the editor.
 
-'''Note:''' If in the future you make any changes to the rascsi.service file like the above, you will need to run "sudo systemctl daemon-reload" for systemd to read your changes.
+'''Note:''' If in the future you make any changes to the piscsi.service file like the above, you will need to run "sudo systemctl daemon-reload" for systemd to read your changes.
 
 
-'''6.''' With that completed, we will instruct systemd to re-read the configuration file, restart the rascsi service, then confirm our intended images are attached.
+'''6.''' With that completed, we will instruct systemd to re-read the configuration file, restart the piscsi service, then confirm our intended images are attached.
 
 ```
 sudo systemctl daemon-reload
-sudo systemctl restart rascsi.service
+sudo systemctl restart piscsi.service
 scsictl -l
 ```
 
@@ -294,7 +294,7 @@ If everything worked, you should see the following
 
 ```
 pi@raspberrypi:~ $ sudo systemctl daemon-reload
-pi@raspberrypi:~ $ sudo systemctl restart rascsi.service
+pi@raspberrypi:~ $ sudo systemctl restart piscsi.service
 pi@raspberrypi:~ $ scsictl -l
 
 +----+----+------+-------------------------------------
