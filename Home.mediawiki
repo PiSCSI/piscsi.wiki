@@ -61,6 +61,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 {|class="wikitable"
 !scope="col"| 
 !scope="col"| PiSCSI
+!scope="col"| SCSI2Pi
 !scope="col"| RaSCSI
 !scope="col"| BlueSCSI v2
 !scope="col"| SCSI2SD
@@ -68,6 +69,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |-
 |Links to more information
 |[https://github.com/piscsi/piscsi/wiki Wiki], [https://github.com/piscsi/piscsi GitHub]
+|[https://www.scsi2pi.net Homepage], [https://github.com/uweseimet/scsi2pi GitHub]
 |[https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ Archived homepage]
 |[http://scsi.blue Homepage]
 |[http://www.codesrc.com/mediawiki/index.php/SCSI2SD Wiki]
@@ -76,11 +78,13 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |Cost
 |$$
 |$$
+|$$
 |$
 |$$
 |$$$
 |-
 |Primary target systems
+|SCSI standards compliant
 |SCSI standards compliant
 |Sharp X68000
 |General SCSI
@@ -91,10 +95,12 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |✅
 |✅
+|✅
 |❌
 |❌
 |-
 |Web app control interface
+|✅
 |✅
 |❌
 |❌
@@ -102,6 +108,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |-
 |[https://play.google.com/store/apps/details?id=de.rascsi Android App]
+|✅
 |✅
 |❌
 |❌
@@ -114,6 +121,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |✅
 |✅
+|✅
 |-
 |CD/DVD device
 |✅
@@ -121,8 +129,10 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |✅
 |✅
+|✅
 |-
 |Floppy device
+|✅
 |✅
 |❌
 |✅
@@ -134,9 +144,11 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |✅
 |✅
+|✅
 |❌
 |-
 |MO device
+|✅
 |✅
 |✅
 |✅
@@ -146,6 +158,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |-
 |Printer device
 |✅
+|✅
 |❌
 |❌
 |❌
@@ -153,8 +166,17 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |-
 |Ethernet device<br>(DaynaPort SCSI/Link)
 |✅
+|✅
 |❌
 |✅
+|❌
+|❌
+|-
+|Host Services device)
+|✅
+|✅
+|❌
+|❌
 |❌
 |❌
 |-
@@ -163,9 +185,11 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |❌
 |❌
+|❌
 |✅
 |-
 |Sharp X68000 host adapter
+|❌
 |❌
 |✅
 |❌
@@ -175,11 +199,13 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |[https://en.wikipedia.org/wiki/SCSI#History SASI] support
 |❌
 |✅
+|✅
 |❌
 |❌
 |❌
 |-
 |SCSI initiator mode
+|✅
 |✅
 |❌
 |✅
