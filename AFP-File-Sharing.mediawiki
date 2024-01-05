@@ -10,7 +10,7 @@ The PiSCSI Web Interface has integration with Netatalk built into the UI, allowi
 
 '''Note:''' The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
 
-* https://github.com/Netatalk/netatalk/wiki/Installing-Netatalk-3-on-Debian-and-Ubuntu
+* https://github.com/Netatalk/netatalk/wiki/Install-Netatalk-2-on-Debian
 
 When configuring atalkd: If you are also running the DaynaPORT Ethernet adapter emulation in parallel with Netatalk, you may have to configure ''atalkd.conf'' to use the ''piscsi_bridge'' network interface for Netatalk.  This is mandatory if you're using NAT over the wlan interface.
 
