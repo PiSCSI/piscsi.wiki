@@ -37,6 +37,9 @@ PiSCSI has been tested with several Raspberry Pi models.
 |-
 |4 B
 |Yes
+|-
+|5
+|Unknown
 |}
 
 Any Raspberry Pi with a 40-pin connector should work fine. For the best performance, use a Raspberry Pi 4 with a fast SD card. Please be mindful of cooling your RPi, as the CPU clock may fluctuate due to the influence of heat, leading to unreliable operation. It is also recommended to run your RPi system without a desktop environment, e.g. the ''Lite'' version of Raspberry Pi OS.
