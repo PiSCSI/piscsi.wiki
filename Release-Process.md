@@ -2,10 +2,8 @@ These operations are performed on an Ubuntu 22.04 x86_64 PC. You'll need sudo ac
 
 # Required packages
 ```
-sudo apt install git build-essentials protobuf-compiler libspdlog-dev libpcap-dev
+sudo apt install git protobuf-compiler libspdlog-dev libpcap-dev
 ```
-
-Note: Ubuntu 24.04 has done away with "build-essentials".
 
 # Verify that your username and email are configured properly
 ```
