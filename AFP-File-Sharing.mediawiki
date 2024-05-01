@@ -22,7 +22,7 @@ piscsi_bridge
 * Moved to https://github.com/Netatalk/netatalk/wiki/AppleTalk-Kernel-Module
 
 = Using Netatalk =
-* Moved to: https://github.com/Netatalk/netatalk/wiki/Connect-to-AFP-Server-from-Mac-clients
+* Moved to: https://github.com/Netatalk/netatalk/wiki/Connect-to-AFP-Server
 
 = Print Server =
 * Moved to: https://github.com/Netatalk/netatalk/wiki/Print-Server
