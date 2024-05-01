@@ -28,7 +28,7 @@ piscsi_bridge
 * Moved to: https://github.com/Netatalk/netatalk/wiki/Print-Server
 
 = References =
-* [http://netatalk.sourceforge.net/oldstable/htmldocs/ Netatalk 2.x documentation]
+* [http://netatalk.io/oldstable/htmldocs/ Netatalk 2.x documentation]
 * [http://www.applefool.com/se30/#afpnetwork Classic Mac Networking Guide] by Mk.558
 * [https://68kmla.org/bb/index.php?threads/netatalk-anomalies.6128/ 68kmla forum thread] about configuring Netatalk for System 7.x
 * [https://www.applefritter.com/node/21988 Applefritter thread] about AFP over TCP on System 7.x
