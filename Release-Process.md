@@ -91,8 +91,8 @@ git push origin develop
 ```
 git checkout main
 git pull
-# Merge in the new tag
-git merge v23.04.01
+# Rebase main with the new tag
+git rebase v23.04.01
 # Check that there are no conflicts (there shouldn't be)
 git status
 git push origin main
