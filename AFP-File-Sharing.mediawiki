@@ -10,7 +10,7 @@ The PiSCSI Web Interface has integration with Netatalk built into the UI, allowi
 
 '''Note:''' The following process has been automated through the ''easyinstall.sh'' script.  If you don't want to use the script, follow the manual steps below.
 
-* https://github.com/Netatalk/netatalk/wiki/Installing-Netatalk-2-on-Debian
+* https://github.com/Netatalk/netatalk/wiki/Installing-Netatalk-2-on-Debian-Linux
 
 When configuring atalkd: If you are also running the DaynaPORT Ethernet adapter emulation in parallel with Netatalk, you may have to configure ''atalkd.conf'' to use the ''piscsi_bridge'' network interface for Netatalk.  This is mandatory if you're using NAT over the wlan interface.
 
@@ -28,7 +28,7 @@ piscsi_bridge
 * Moved to: https://github.com/Netatalk/netatalk/wiki/Print-Server
 
 = References =
-* [http://netatalk.sourceforge.net/2.2/htmldocs/ Netatalk 2.2 documentation]
+* [http://netatalk.sourceforge.net/oldstable/htmldocs/ Netatalk 2.x documentation]
 * [http://www.applefool.com/se30/#afpnetwork Classic Mac Networking Guide] by Mk.558
 * [https://68kmla.org/bb/index.php?threads/netatalk-anomalies.6128/ 68kmla forum thread] about configuring Netatalk for System 7.x
 * [https://www.applefritter.com/node/21988 Applefritter thread] about AFP over TCP on System 7.x
