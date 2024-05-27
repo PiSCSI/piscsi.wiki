@@ -1,6 +1,8 @@
 = Project Notice: This wiki is now read-only =
 
-If you want an edit, please file an issue ticket. Thanks in advance for your contributions! :)
+If you want an edit, please file an issue ticket, or ask in Discord.
+
+Thanks in advance for your contributions! :)
 
 = What is PiSCSI? (formerly RaSCSI Reloaded) =
 [[images/redpanda-192x192.png]]
