@@ -51,7 +51,7 @@ PiSCSI runs on both 32-bit and 64-bit operating systems.
 = System compatibility =
 This table contains the various systems PiSCSI has been tested with, and the test results. It also includes if the system was bootable from the PiSCSI presented SCSI disk.
 
-''Note:'' There is a separate page for [[Hardware Samplers#compatibility|Sampler compatibility]].
+''Note:'' There is a separate page for [[PiSCSI for Hardware Samplers#compatibility|Sampler compatibility]].
 
 {| class="wikitable"
 ! scope="col"| System
