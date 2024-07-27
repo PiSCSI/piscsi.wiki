@@ -340,7 +340,7 @@ HD50 can be seen in this picture:
 Model|Version|Connector|Max HD Size|Status
 ---|---|---|---|---
 S950|ver|DB25|-|Not tested
-S1000/S1000PB|ver|CN50|-|Not tested
+S1000/S1000PB|ver|CN50|-|Working
 S1100|ver|CN50|-|Working
 S2800/S3000/S3200/CD3000|ver|DB25|-|Not tested
 S2800i|ver|CN50|-|Working
