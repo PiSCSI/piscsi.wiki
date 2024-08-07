@@ -37,7 +37,7 @@ Thanks in advance for your contributions! :)
 <dd>- Plug&Play PiSCSI bundles in PotatoFi Cases, as well as DIY Kits </dd>
 <dd>- Comprehensive selection of accessories and other Mac Upgrades</dd>
 <dt>[[images/32px-Flag_of_the_United_Kingdom.png]] [https://amigakit.amiga.store/rascsi-adapter-board-p-91280.html AmigaKit]</dt>
-<dd>- Slightly modified silkscreen to aesthetically match Amiga computers</dd>
+<dd>- Assembled kits with optional accessories</dd>
 </dl>
 |-
 | <dl>
