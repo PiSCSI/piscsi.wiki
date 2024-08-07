@@ -1,6 +1,6 @@
 = Project Notice: This wiki is now read-only =
 
-If you want an edit, please file an issue ticket, or ask in Discord.
+If you want an edit, please file an [https://github.com/PiSCSI/piscsi/issues issue ticket], or ask in [https://github.com/PiSCSI/piscsi/wiki#want-to-chat Discord].
 
 Thanks in advance for your contributions! :)
 
