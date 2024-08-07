@@ -4,10 +4,10 @@ If you want an edit, please file an issue ticket, or ask in Discord.
 
 Thanks in advance for your contributions! :)
 
-= What is PiSCSI? (formerly RaSCSI Reloaded) =
+= What is PiSCSI? =
 [[images/redpanda-192x192.png]]
 {|
-|PiSCSI is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. PiSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the PiSCSI interface board to your system, launch the PiSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
+|PiSCSI (formerly ‘’RaSCSI Reloaded’’ is a virtual [https://en.wikipedia.org/wiki/Parallel_SCSI SCSI] device emulator that runs on a [https://en.wikipedia.org/wiki/Raspberry_Pi Raspberry Pi]. It is a two piece solution, with a hardware and software component. PiSCSI can emulate multiple SCSI devices concurrently, provides a control interface to attach / detach drives, as well as insert and eject removable media. Simply connect the PiSCSI interface board to your system, launch the PiSCSI software on the Raspberry Pi, and the virtual devices will be accessible as physical SCSI devices!
 |}
 
 == Where can I get one?? ==
@@ -34,7 +34,7 @@ Thanks in advance for your contributions! :)
 |-
 |<dl>
 <dt>[[images/32px-Flag_of_the_United_Kingdom.png]] <a href="https://www.intriguingindustries.co.uk/product-category/rascsi/">intriguing industries</a> </dt>
-<dd>- Plug&Play PiSCSI bundles in PotatoFi Cases and DIY Kits </dd>
+<dd>- Plug&Play PiSCSI bundles in PotatoFi Cases, as well as DIY Kits </dd>
 <dd>- Comprehensive selection of accessories and other Mac Upgrades</dd>
 <dt>[[images/32px-Flag_of_the_United_Kingdom.png]] [https://amigakit.amiga.store/rascsi-adapter-board-p-91280.html AmigaKit]</dt>
 <dd>- Slightly modified silkscreen to aesthetically match Amiga computers</dd>
