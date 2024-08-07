@@ -14,10 +14,16 @@ Thanks in advance for your contributions! :)
 {|
 |<dl>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://www.tindie.com/stores/landogriffin/ [[images/tindie-logo-small.png]]] akuker's Tindie Store </dt>
-<dd>- Support the maintainer of the Github repository</dd>
+<dd>- Support one of the develoeprs</dd>
 <dd>- All PiSCSI configurations, daisy chain daughter board plus others</dd>
 <dt>[[images/32px-Flag_of_the_United_States.png]] [https://samplerzone.com/products/chicken-rascsi-sd-scsi-drive SamplerZone]</dt>
 <dd>- Configured and ready to go, out of the box</dd>
+</dl>
+|-
+|<dl>
+<dt>[[images/32px-Flag_of_Australia.png]] [https://www.ebay.com.au/usr/scsi-connector SCSI Connector] </dt>
+<dd>- Multiple versions available for sale in Austrailia.</dd>
+<dd>- Huge assortment of vintage sampler and SCSI accessories</dd>
 </dl>
 |-
 |<dl>
