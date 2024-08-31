@@ -40,3 +40,4 @@
   * [Supercapacitor UPS](./supercapacitor-ups)
   * [Release Process](./Release-Process)
   * [Run PiSCSI in Qemu](./Run-PiSCSI-Under-Qemu)
+  * [Technical References](./Technical-References)
