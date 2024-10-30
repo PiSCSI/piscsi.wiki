@@ -174,7 +174,7 @@ MacTCP is your only option if you want to get your Mac with a 68000 or 68020 CPU
 
 *The following instructions have been tested on System Software 6.0.7 and 7.1.1 Pro.
 
-- Download and install [Network Software Installer 1.5.1](https://macintoshgarden.org/apps/network-software-installer-version-11)
+- Download and install [Network Software Installer](https://macintoshgarden.org/apps/network-software-installer-version-11). For System 7 use v1.5.1, System 6 use v1.4.4.
 - Download [MacTCP 2.0.6](https://macintoshgarden.org/apps/mactcp-206) and apply the unofficial 2.1 patch, then move it into the "Control Panels" folder under the System Folder (SSW 7.0+) or in the root of the System Folder (SSW 6.0.x or earlier)
 - Download and install the [DaynaPort 7.5.3 Drivers](https://macintoshgarden.org/apps/daynaport-drivers)
 - Reboot your Macintosh
