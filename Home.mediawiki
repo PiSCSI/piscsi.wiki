@@ -168,6 +168,14 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |❌
 |-
+|Streamer (tape) device
+|❌
+|✅
+|❌
+|❌
+|❌
+|❌
+|-
 |-
 |Printer device
 |✅
