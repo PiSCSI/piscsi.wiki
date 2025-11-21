@@ -8,47 +8,18 @@ And the biggest practical hurdle: the move to enforcing encrypted https connecti
 
 Vintage Web Proxy servers to the rescue! The Raspberry Pi that PiSCSI runs on is a versatile little device, and if it is not already overburdened by other software, it should be able to run a proxy server in parallel with PiSCSI. This page will cover a few options, tested in particular with older Macs.
 
-# Macproxy
+## Macproxy
 
 *Note:* As of PiSCSI 21.11.01, easyinstall.sh has an option to install Macproxy for you.
 
-Despite the name, the use of Macproxy is not at all limited to Macs. It is a super light-weight proxy implemented as a Python script running a Flask app, which will translate https requests to http, and strip out the vast majority of linked contents such as style sheets and JavaScript, while suppressing inline scripts as well. It has support for binary file downloading, and will retain embedded images to be decoded by vintage browsers.
+The recommended vintage web proxy companion to PiSCSI is [Macproxy Classic](https://github.com/rdmark/macproxy_classic), but there are many others you can play around with too.
+
+Despite the name, the use of Macproxy is not at all limited to Macs. It is a super light-weight proxy implemented as a Python script running a Flask app, which will translate https requests to http, and strip out the vast majority of linked contents such as style sheets and JavaScript, while suppressing inline scripts as well. It has support for binary file downloading, and can convert embedded images to be decoded by vintage browsers.
 
 Macproxy is an excellent choice for any 68k Mac, or other retro computer of a similar vintage. But don't expect contents that rely on heavy scripting to work well.
 
-The author has [forked Macproxy](https://github.com/rdmark/macproxy) and improved it to work with venv and Python3, more aggressive translation of https to http, adding support for embedded images and binary downloads, among other fixes.
+Then simply follow the instructions in the [README.md](https://github.com/rdmark/macproxy_classic#readme) of that project to learn how to run the script stand-alone or as a systemd daemon.
 
-To use it on your Raspberry Pi, clone the repository to your home folder, e.g.:
+By default, the proxy server will run on port 5001, so configure your vintage browser to use the RPi's ip address with port 5001 as http and https proxy. On Mac, depending on which browser you're using, you may have to install the stand-alone utility [Internet Config](https://macintoshgarden.org/apps/internet-config-202) to configure a proxy server.
 
-```
-cd
-git clone https://github.com/rdmark/macproxy.git
-```
-
-Then simply follow the instructions in the [README.md](https://github.com/rdmark/macproxy#readme) of that project to learn how to run the script stand-alone or as a systemd daemon.
-
-By default, the proxy server will run on port 5000, so configure your vintage browser to use the Pi's ip address with port 5000 as http and https proxy. On Mac, depending on which browser you're using, you may have to install the stand-alone utility [Internet Config](https://macintoshgarden.org/apps/internet-config-202) to configure a proxy server.
-
-On really old systems, such as 68000 Macs, it is recommended to turn off image loading in the browser altogether. Otherwise you'll have to contend with a ton of errors and slowdown as the software is struggling to deal with content it isn't able to handle.
-
-# WebOne
-
-[WebOne](https://github.com/atauenis/webone) is a full-featured proxy server implemented with .NET and is able to run on a Pi with Microsoft's .NET Core libraries for Linux. It translates https to http, and does pinpointed JavaScript injection and image file transcoding to deliver as close a modern web experience as possible on vintage systems.
-
-It is a recommended solution for late-90s or early 2000s systems such as mid to late era Power Macs, or Windows 95/98 machines.
-
-The author has tested and recommends the _0.11.1-noffmpeg_ release for ARM. By using the noffmpeg version, you avoid pulling in 500+ MB of audio and video libraries for multimedia transcoding to your Pi. See related [related discussion thread on vogons.org](https://www.vogons.org/viewtopic.php?p=1015179#p1015179).
-
-Follow the [Linux installation](https://github.com/atauenis/webone/wiki/Linux-installation) instructions on that project's wiki to install and configure WebOne.
-
-By default, WebOne will run on port 8080 which conflicts with the PiSCSI Web Interface. After installing the software, you'd want to edit `/etc/webone.conf` and change the `Port` line in the [Server] section to something like:
-
-```
-Port=8088
-```
-
-Then restart the WebOne service:
-
-```
-sudo systemctl restart webone
-```
+On really old systems, such as 68000 Macs, it is recommended to turn on 1-bit gif conversion of images.
