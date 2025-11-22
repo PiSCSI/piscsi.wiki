@@ -169,7 +169,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |-
 |Streamer (tape) device
-|❌
+|✅
 |✅
 |❌
 |✅
@@ -195,6 +195,14 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |-
 |Host Services device
 |✅
+|✅
+|❌
+|❌
+|❌
+|❌
+|-
+|SCSI-to-USB Bridge device
+|❌
 |✅
 |❌
 |❌
