@@ -116,15 +116,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |✅
 |❌
-|❌
-|❌
-|❌
-|-
-|[https://play.google.com/store/apps/details?id=de.rascsi Android App]
 |✅
-|✅
-|❌
-|❌
 |❌
 |❌
 |-
