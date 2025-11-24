@@ -1,6 +1,6 @@
-= Project Notice: This wiki is now read-only =
+= Project Notice: This wiki is now edited by project members =
 
-If you want an edit, please file an [https://github.com/PiSCSI/piscsi/issues issue ticket], or ask in [https://github.com/PiSCSI/piscsi/wiki#want-to-chat Discord].
+If you want an edit to a wiki page, please file an [https://github.com/PiSCSI/piscsi/issues request ticket], or ask in [https://github.com/PiSCSI/piscsi/wiki#want-to-chat Discord].
 
 Thanks in advance for your contributions! :)
 
