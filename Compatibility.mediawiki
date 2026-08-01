@@ -90,7 +90,7 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |22.05.01
 |-
 |Apple Macintosh Plus
-|✅ ([https://github.com/PiSCSI/piscsi/issues/656 Issues with known workarounds])
+|❌ ([https://github.com/PiSCSI/piscsi/issues/656 Partial workaround available])
 |✅
 |22.07.02
 |-
