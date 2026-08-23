@@ -209,7 +209,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |✅
 |-
-|Sharp X68000 host adapter
+|Sharp X68000 Host Adapter
 |❌
 |❌
 |✅
@@ -218,7 +218,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |❌
 |-
 |[https://en.wikipedia.org/wiki/SCSI#History SASI] support
-|❌
+|✅
 |✅
 |✅
 |✅
