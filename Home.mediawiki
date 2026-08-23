@@ -97,12 +97,12 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |$$$
 |-
 |Primary target systems
-|SCSI standards compliant
-|SCSI standards compliant
+|General SCSI
+|General SCSI
 |Sharp X68000
 |General SCSI
 |General SCSI
-|[https://en.wikipedia.org/wiki/Timeline_of_Macintosh_models SCSI Macintosh]
+|Apple Macintosh
 |-
 |Run-time configurable
 |✅
