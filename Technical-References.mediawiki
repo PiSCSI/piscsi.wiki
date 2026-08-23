@@ -1,11 +1,10 @@
 = References =
 
 == PiSCSI / RaSCSI ==
-* [https://raw.githubusercontent.com/piscsi/piscsi/main/doc/piscsi_man_page.txt piscsi manpage]
-* [https://raw.githubusercontent.com/piscsi/piscsi/main/doc/scsictl_man_page.txt scsictl manpage]
-* [https://raw.githubusercontent.com/piscsi/piscsi/main/doc/scsimon_man_page.txt scsimon manpage]
+* [https://piscsi.github.io/piscsi/piscsi.html piscsi manpage]
+* [https://piscsi.github.io/piscsi/scsictl.html scsictl manpage]
+* [https://piscsi.github.io/piscsi/scsimon.html scsimon manpage]
 * [https://68kmla.org/bb/index.php?threads/rascsi-development-thread.6868/ RaSCSI 68kmla Edition development thread]
-* [https://www.piscsi.de PiSCSI Control App for Android]
 * The original GIMONS [https://github.com/RaSCSI/RaSCSI RaSCSI] code
 * GIMONS's [https://web.archive.org/web/20220520151335/http://retropc.net/gimons/rascsi/ RaSCSI website] (archive.org)
 
