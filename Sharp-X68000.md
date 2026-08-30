@@ -51,7 +51,7 @@ In the following example, the TAP interface on the Raspberry Pi is assigned IP a
 
 RASETHER.SYS is simply a retooled version of the Neptune-X driver, so the usage is exactly the same. You need to configure the X68000 environment for network access, for which there are instructions elsewhere on the Web.
 
-Below are excerpts from actual CONFIG.SYS and AUTOEXEC.BAT files:
+Below are configuration fragments you can integrate with your Human68k CONFIG.SYS and AUTOEXEC.BAT.
 
 #### CONFIG.SYS
 
