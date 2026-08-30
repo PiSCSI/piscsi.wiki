@@ -4,13 +4,13 @@ The original RaSCSI project was developed by GIMONS using the SCSI controller co
 
 ## OS Support
 
-Human68k 3.02 is recommended to use the full range of features, because the network interface and remote file system features are provided by the Human68k device drivers. However, SCSI storage devices will work well on NetBSD and other operating systems.
+Human68k 3.02 is recommended to use the full range of features, because the network interface and remote (host) file system features are provided by the Human68k device drivers. However, SCSI storage devices will work well on NetBSD and other operating systems.
 
 ## X68000 Features
 
 PiSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. When used together with special Human68k device drivers, a number of features are enabled:
 
-- RASDRV.SYS – Remote file system driver
+- RASDRV.SYS – Host file system driver
 - RASETHER.SYS – Ethernet driver
 
 The Host Bridge is also used by:
@@ -23,7 +23,7 @@ The source code and binaries can be retrieved from the parent [RaSCSI project](h
 
 ### Ethernet driver
 
-Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a TAP device on the Raspberry Pi to translate network traffic. Similar to Ether+.
+Provides equivalent networking functionality of a Neptune-X Ethernet adapter, which is an Ethernet box that's connected over the SCSI bus. It uses a network bridge on the Raspberry Pi to route network traffic. Similar to Ether+.
 
 It was developed while referencing Shi-MAD's ether_ne.sys ver0.03 +M01 +1 +L12 driver which itself is a modified version of the ether_ne.sys driver for the ISA bus bridge Ethernet adapter Neptune-X.
 
@@ -41,67 +41,137 @@ Similarly to `scsictl` for PiSCSI on the host side, a utility has been implement
 
 ## Network Connection
 
-The Ethernet driver (RASETHER.SYS) attaches to the Bridge device to send and receive packets.
-
-In the following example, the TAP interface on the Raspberry Pi is assigned IP address 192.168.68.1, while the X68000 is configured with 192.168.68.3.
-
-(At the time of writing, it is unclear if DHCP is an option.)
-
-### Configure the X68000
-
-RASETHER.SYS is simply a retooled version of the Neptune-X driver, so the usage is exactly the same. You need to configure the X68000 environment for network access, for which there are instructions elsewhere on the Web.
-
-Below are configuration fragments you can integrate with your Human68k CONFIG.SYS and AUTOEXEC.BAT.
-
-#### CONFIG.SYS
-
-```cfg
-  PROCESS    = 3 10 10
-  DEVICE    = \NETWORK\RASETHER.SYS
-```
-
-#### AUTOEXEC.BAT
-
-```cfg
-  SET SYSROOT=A:/NETWORK/
-  SET temp=A:\
-  SET tmp=A:\
-  SET HOME=A:/NETWORK/ETC/
-  SET HOST=X68000
-  XIP.X
-  IFCONFIG.X lp0 up
-  IFCONFIG.X en0 192.168.68.3 netmask 255.255.255.0 up
-  INETDCONF.X +router 192.168.68.1 -rip
-  INETDCONF.X
-```
-
-### Supported options
-
-The following options can be passed to the driver.
-
-```txt
--tx [x is a number] : Specify a trap where x is a number between 0 and 6. 
-                      However, if the specified trap number is in use, 
-                      it will autodetect another available number starting at 0.
-
--n                  : Don't use trap with the API
-```
-
-Extended options for RASETHER
-
-```txt
--px [x is a number] : Receive packet polling interval. 1 is default.
-                      1 means a polling interval of about 16ms.
-                      Max setting is 8. Each increment adds about 16ms to the interval.
-
--ix [x is a number] : The interrupt approach that polling will use.
-                      Default is 0 which uses MFP FPIP interrupt (V-DISP).
-                      1 means Timer-A interrupt.
-```
+The Ethernet driver (RASETHER.SYS) attaches to the Bridge device to send and receive packets. It presents the adapter as `en0` to a
+Human68k TCP/IP stack.
 
 ### Configure the Raspberry Pi
 
-TODO
+Choose one supported host-side profile before attaching SCBR.
+
+#### Wired bridge
+
+The wired bridge is the usual choice. It provides complete Ethernet service
+and puts the X68000 directly on the wired LAN. Run these commands from a local
+console or another recovery path: moving the Pi's address from the physical
+port to the bridge can briefly interrupt its network connection.
+
+```sh
+sudo piscsi-network-profile --dry-run apply bridge eth0
+sudo piscsi-network-profile --console-acknowledge apply bridge eth0
+```
+
+Replace `eth0` with the selected NetworkManager-managed Ethernet interface.
+The command creates `piscsi_bridge`; NetworkManager, not PiSCSI, owns the
+bridge, its address, and its DHCP lease. Do not create, address, or attach a
+persistent TAP interface manually.
+
+#### Wi-Fi proxy ARP
+
+For a Wi-Fi-connected Pi, proxy ARP provides IPv4 unicast and DHCP only. First
+install its dependencies, then select the Wi-Fi interface that currently holds
+the Pi's IPv4 lease:
+
+```sh
+sudo apt install parprouted dhcp-helper
+sudo piscsi-network-profile --dry-run apply proxyarp wlan0
+sudo piscsi-network-profile --console-acknowledge apply proxyarp wlan0
+```
+
+Replace `wlan0` as needed. Proxy ARP is not a general Ethernet bridge: it does
+not provide IPv6, multicast, AppleTalk, mDNS reflection, or other non-IP
+Ethernet protocols.
+
+#### Attach the Host Bridge
+
+Attach SCBR using the matching complete profile value. For example, attach it
+at SCSI ID 5 on the wired bridge:
+
+```sh
+scsictl -i 5 -c attach -t scbr -f 'mode=bridge:interface=piscsi_bridge'
+```
+
+For Wi-Fi proxy ARP, use `mode=proxyarp:interface=wlan0` instead. The Web
+interface exposes the same active profiles. PiSCSI creates and removes its
+transient `piscsi0` TAP interface as SCBR is attached and detached.
+
+### Configure Human68k
+
+Install `RASETHER.SYS` from the RaSCSI X68000 driver disk or directory,
+together with a Neptune-X-compatible TCP/IP stack. This guide uses the
+Keisoku-Giken utilities `XIP.X`, `IFCONFIG.X`, and `INETDCONF.X`.
+
+Place the driver and utilities under `\NETWORK` on the Human68k boot volume
+(shown below as drive `A:`), adapting the paths to your installation.
+
+Add this to `CONFIG.SYS`, then reboot so Human68k loads the Ethernet driver:
+
+```text
+PROCESS = 3 10 10
+DEVICE = \NETWORK\RASETHER.SYS
+```
+
+Add one of the following network configurations to `AUTOEXEC.BAT`. Both start
+the TCP/IP stack and bring up its loopback interface.
+
+#### Static IPv4 configuration
+
+Use an unused address on the same IPv4 LAN as the Pi profile. Replace the
+address, mask, router, and DNS server with the values for that LAN.
+
+```text
+SET SYSROOT=A:\NETWORK\
+SET TEMP=A:\
+SET TMP=A:\
+SET HOME=A:\NETWORK\ETC\
+SET HOST=X68000
+XIP.X
+IFCONFIG.X lp0 up
+IFCONFIG.X en0 192.168.68.3 netmask 255.255.255.0 up
+INETDCONF.X +router 192.168.68.1 +dns 192.168.68.1 -rip
+```
+
+Use `IFCONFIG.X en0` and `INETDCONF.X` without arguments to inspect the
+applied settings. A static address must not duplicate another LAN client.
+
+#### DHCP configuration
+
+Human68k can use DHCP, but the historical TCP/IP utilities do not include a
+client. Install [`IDHCPC.X`](https://github.com/68fpjc/idhcpc) in a directory
+on `PATH`. It is a Human68k DHCP client documented for Neptune-X-class
+adapters and `XIP.X`, which matches `RASETHER.SYS`'s compatibility interface.
+
+In place of the static `en0` and `INETDCONF.X` commands above, use:
+
+```text
+SET SYSROOT=A:\NETWORK\
+SET TEMP=A:\
+SET TMP=A:\
+SET HOME=A:\NETWORK\ETC\
+SET HOST=X68000
+XIP.X
+IFCONFIG.X lp0 up
+IDHCPC.X en0
+```
+
+`IDHCPC.X` obtains and applies the IPv4 address, subnet mask, default router,
+DNS servers, and domain information, then remains resident. Do not also set a
+static `en0` address or router in this configuration.
+
+Lease renewal is manual: check the remaining time with `IDHCPC.X -l`; before
+expiry, release the configuration with `IDHCPC.X -r`, then run `IDHCPC.X en0`
+again. It retries four times when no DHCP server responds.
+
+### Supported options
+
+Pass these options on the `DEVICE` line in `CONFIG.SYS`. They are normally
+unnecessary; the defaults are suitable for most systems.
+
+| Option | Meaning |
+| --- | --- |
+| `-t<number>` | Use API trap 0 through 6. If it is occupied, RASETHER.SYS selects another available trap, starting at 0. |
+| `-n` | Do not use a trap for the API. |
+| `-p<number>` | Set the receive-packet polling interval. The default is 1 (about 16 ms), and the maximum is 8; each increment adds about 16 ms. |
+| `-i<number>` | Select the interrupt used by polling: 0 is the default MFP FPIP (vertical-display) interrupt and 1 selects Timer-A. |
 
 ## Host Filesystem Integration
 
