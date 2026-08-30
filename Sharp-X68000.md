@@ -4,7 +4,7 @@ The original RaSCSI project was developed by GIMONS using the SCSI controller co
 
 ## OS Support
 
-Human68k 3.02 is recommended to use the full range of features, because the Ethernet function and the remote drive function are provided only by the Human68k device driver. If you are using only SCSI storage devices, you may also use NetBSD etc.
+Human68k 3.02 is recommended to use the full range of features, because the network interface and remote file system features are provided by the Human68k device drivers. However, SCSI storage devices will work well on NetBSD and other operating systems.
 
 ## X68000 Features
 
