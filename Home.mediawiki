@@ -97,7 +97,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |Primary target systems
 |General SCSI
 |General SCSI
-|Sharp X68000
+|Sharp X68000, Japanese home PCs
 |General SCSI
 |General SCSI
 |Apple Macintosh
