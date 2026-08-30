@@ -112,7 +112,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |-
 |Web app control interface
 |✅
-|✅
+|❌
 |❌
 |✅
 |❌
@@ -208,7 +208,7 @@ Warning: Older videos may contain outdated information, since PiSCSI is a rapidl
 |✅
 |-
 |Sharp X68000 Host Adapter
-|❌
+|✅
 |❌
 |✅
 |❌
