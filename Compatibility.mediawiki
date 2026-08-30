@@ -301,7 +301,7 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |-
 |Sharp X68000 EXPERT
 |✅
-|✅ (SASI and SCSI)
+|✅ (SASI and SCSI with SxSI drivers)
 |26.8.1
 |-
 |Sun SPARCstation IPC & IPX
@@ -336,6 +336,18 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 
 ❌ = Known issues
 
+== Japanese Home PCs ==
+
+The following describes RaSCSI's compatibility with Japanese home PCs, which is the parent project from which PiSCSI was forked in 2021. Compatibility may vary in practice since PiSCSI has been thoroughly refactored for SCSI-2 compatibility.
+
+The original author of RaSCSI tested on a X68000 PRO with internal SASI and a genuine SCSI board, a X68030 with built-in SCSI, and a XVI Compact with built-in SCSI. It was tested working also with the Mach-2 SCSI-2 host adapter expansion board.
+
+Other RaSCSI users have reported it working on a first gen X68000, ACE, EXPERT, XVI, PRO2, SUPER, etc. It is safe to say that it works well on the X68000 platform. The SCSI interface of a SUPER or later is recommended. Multiple SCSI interfaces in one system work well too.
+
+Without an extended ROM, RaSCSI supports only SASI drives on the first gen X68000, ACE, EXPERT, PRO etc.
+
+In addition, it has been reported working on other Japanese retro computers such as the FM TOWNS series, and MSX (with MEGA-SCSI). The PC-98 platform is a mixed bag: It works with some SCSI boards, but not with others. The original author tested it with a PC9821Ce with some success. 
+
 = Testing methods? =
 
 If you're looking to add a new system to the System compatibility list, please perform the following tests. The following items are considered the bare minimum of functionality, and should work on other systems with your same configuration.
@@ -366,4 +378,3 @@ To be considered '''Bootable from PiSCSI''', please test and confirm the followi
 = See Also =
 
 * [[PiSCSI for Hardware Samplers#compatibility|Sampler Compatibility]]
-* [https://github.com/rdmark/RASCSI-X68k/wiki#Compatibility Japanese Home Computer Compatibility] (RaSCSI-X68k)
