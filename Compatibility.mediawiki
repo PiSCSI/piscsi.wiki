@@ -299,6 +299,11 @@ This table contains the various systems PiSCSI has been tested with, and the tes
 |✅
 |22.12.1
 |-
+|Sharp X68000 EXPERT
+|✅
+|✅ (SASI and SCSI)
+|26.8.1
+|-
 |Sun SPARCstation IPC & IPX
 |✅
 |✅ ([https://github.com/piscsi/PiSCSI/issues/618#issuecomment-1017618751 workaround] for CD-ROMs)
