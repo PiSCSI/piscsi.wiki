@@ -8,16 +8,13 @@ Human68k 3.02 is recommended to use the full range of features, because the netw
 
 ## X68000 Features
 
-PiSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. When used together with special Human68k device drivers, a number of features are enabled:
+PiSCSI implements a virtual SCSI device called the Host Bridge in order to bridge the Raspberry Pi host system and the X68000. The following Human68k native software is available:
 
 - RASDRV.SYS – Host file system driver
 - RASETHER.SYS – Ethernet driver
-
-The Host Bridge is also used by:
-
 - RASCTL.X – PiSCSI remote control app
 
-You can either build them from C source code or use the binaries distributed on the RASDRIVER.XDF and RASDRIVER.HDS hard disk images. For convenience, it is recommended to mount these image directly with PiSCSI to easily get the drivers as well as other support programs on to your X68000 system.
+You can either build them from C source code or use the binaries distributed on the RASDRIVER.XDF and RASDRIVER.HDS hard disk images. For convenience, it is recommended to mount these image directly with PiSCSI to easily get the drivers as well as other support programs loaded onto your X68000 system.
 
 The source code and binaries can be retrieved from the parent [RaSCSI project](https://github.com/RaSCSI/RaSCSI).
 
@@ -199,6 +196,8 @@ For other options, refer to the documentation for WindrvXM.
 
 RASCTL.X is a Human68k command line management app that uses the Host Bridge to send plain text commands to the PiSCSI process over the SCSI bus.
 
+Since this is a legacy protocol that bypasses the PiSCSI token authentication scheme, it is disabled at runtime by default. Run `piscsi` with `-c media` to allow -l and the operations on SCSI IDs with -i, or `-c full` to also allow --stop and --shutdown.
+
 ```sh
 RASCTL.X -l
 RASCTL.X --stop
@@ -206,11 +205,9 @@ RASCTL.X --shutdown
 RASCTL.X -i ID [-u UNIT] [-c COMMAND] [-t TYPE] [-f IMAGE]
 ```
 
-`ID` is a target SCSI ID from `0` through `7`. `UNIT` is `0` or `1` and
-defaults to `0`; it selects one of the two logical units at that target ID.
+`ID` is a target SCSI ID from `0` through `7`. `UNIT` is `0` or `1` and defaults to `0`; it selects one of the two logical units at that target ID.
 
-The tool requires a discoverable `RASCSI BRIDGE` device with bridge-control
-support enabled. If it cannot find one, it exits with `bridge not found`.
+The tool requires a discoverable `RASCSI BRIDGE` device with bridge-control support enabled. If it cannot find one, it exits with `bridge not found`.
 
 ### Commands
 
@@ -224,12 +221,10 @@ Command names are supplied using `-c`; omitting `-c` means `attach`.
 | `eject` | Eject media from an existing MO or CD device. | `-i` |
 | `protect` | Toggle write protection on an existing MO device. It is not an explicit on/off setting. | `-i` |
 | `-l` | Print the current device list. | None |
-| `--stop` | Request that the RaSCSI server stop (the server schedules this after roughly three seconds). | None |
+| `--stop` | Request that the PiSCSI server stop (the server schedules this after roughly three seconds). | None |
 | `--shutdown` | Request that the Raspberry Pi shut down (also scheduled after roughly three seconds). | None |
 
-`insert`, `eject`, and `protect` are rejected unless the target device is
-removable; `protect` is further restricted to MO devices. `detach` requires
-that a device already exist at the selected ID/unit.
+`insert`, `eject`, and `protect` are rejected unless the target device is removable; `protect` is further restricted to MO devices. `detach` requires that a device already exist at the selected ID/unit.
 
 ### Device types and image detection
 
@@ -240,12 +235,9 @@ Use `-t TYPE` with `attach` to select the device class:
 | `hd` (also `s`) | Hard disk. Detects SASI or SCSI depending on recognized file endings. | `-f DISK.HDF`, `-f DISK.HDS`, etc. |
 | `mo` | Magneto-optical drive. | `-t mo` creates an empty drive; `.mos` attaches media. |
 | `cd` | CD-ROM drive. | `-t cd` creates an empty drive; `.iso` attaches media. |
-| `bridge` | RaSCSI host/bridge device. | `-t bridge`; no image is used. |
+| `bridge` | PiSCSI host/bridge device. | `-t bridge`; no image is used. |
 
-When attaching and `-t` is omitted, RASCTL derives the type from the image
-suffix (case-insensitively): `.hdf`, `.hds`, `.hdn`, `.hdi`, `.nhd`, `.hda`,
-`.mos`, or `.iso`. An unrecognised suffix needs an explicit `-t`, although a
-hard-disk attachment still needs a valid hard-disk filename.
+When attaching and `-t` is omitted, RASCTL derives the type from the image suffix (case-insensitively): `.hdf`, `.hds`, `.hdn`, `.hdi`, `.nhd`, `.hda`, `.mos`, or `.iso`. An unrecognised suffix needs an explicit `-t`, although a hard-disk attachment still needs a valid hard-disk filename.
 
 ### Examples
 
