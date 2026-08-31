@@ -212,7 +212,7 @@ defaults to `0`; it selects one of the two logical units at that target ID.
 The tool requires a discoverable `RASCSI BRIDGE` device with bridge-control
 support enabled. If it cannot find one, it exits with `bridge not found`.
 
-## Commands
+### Commands
 
 Command names are supplied using `-c`; omitting `-c` means `attach`.
 
@@ -231,7 +231,7 @@ Command names are supplied using `-c`; omitting `-c` means `attach`.
 removable; `protect` is further restricted to MO devices. `detach` requires
 that a device already exist at the selected ID/unit.
 
-## Device types and image detection
+### Device types and image detection
 
 Use `-t TYPE` with `attach` to select the device class:
 
@@ -247,7 +247,7 @@ suffix (case-insensitively): `.hdf`, `.hds`, `.hdn`, `.hdi`, `.nhd`, `.hda`,
 `.mos`, or `.iso`. An unrecognised suffix needs an explicit `-t`, although a
 hard-disk attachment still needs a valid hard-disk filename.
 
-## Examples
+### Examples
 
 ```text
 ; List all configured devices
