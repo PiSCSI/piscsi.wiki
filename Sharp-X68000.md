@@ -195,6 +195,86 @@ If you're using SUSIE, please configure RASDRV.SYS to be loaded before SUSIE. It
 
 For other options, refer to the documentation for WindrvXM.
 
+## Remote control
+
+RASCTL.X is a Human68k command line management app that uses the Host Bridge to send plain text commands to the PiSCSI process over the SCSI bus.
+
+```sh
+RASCTL.X -l
+RASCTL.X --stop
+RASCTL.X --shutdown
+RASCTL.X -i ID [-u UNIT] [-c COMMAND] [-t TYPE] [-f IMAGE]
+```
+
+`ID` is a target SCSI ID from `0` through `7`. `UNIT` is `0` or `1` and
+defaults to `0`; it selects one of the two logical units at that target ID.
+
+The tool requires a discoverable `RASCSI BRIDGE` device with bridge-control
+support enabled. If it cannot find one, it exits with `bridge not found`.
+
+## Commands
+
+Command names are supplied using `-c`; omitting `-c` means `attach`.
+
+| Command | Effect | Required options |
+| --- | --- | --- |
+| `attach` | Add or replace the device at `ID`/`UNIT`. | `-i`; use `-f IMAGE` for a hard disk. Specify `-t` when the image extension cannot identify the type. |
+| `detach` | Remove the existing device at `ID`/`UNIT`. | `-i` |
+| `insert` | Load media into an existing MO or CD device. | `-i`, `-f IMAGE` |
+| `eject` | Eject media from an existing MO or CD device. | `-i` |
+| `protect` | Toggle write protection on an existing MO device. It is not an explicit on/off setting. | `-i` |
+| `-l` | Print the current device list. | None |
+| `--stop` | Request that the RaSCSI server stop (the server schedules this after roughly three seconds). | None |
+| `--shutdown` | Request that the Raspberry Pi shut down (also scheduled after roughly three seconds). | None |
+
+`insert`, `eject`, and `protect` are rejected unless the target device is
+removable; `protect` is further restricted to MO devices. `detach` requires
+that a device already exist at the selected ID/unit.
+
+## Device types and image detection
+
+Use `-t TYPE` with `attach` to select the device class:
+
+| Type | Meaning | Typical image / no-media form |
+| --- | --- | --- |
+| `hd` (also `s`) | Hard disk. Detects SASI or SCSI depending on recognized file endings. | `-f DISK.HDF`, `-f DISK.HDS`, etc. |
+| `mo` | Magneto-optical drive. | `-t mo` creates an empty drive; `.mos` attaches media. |
+| `cd` | CD-ROM drive. | `-t cd` creates an empty drive; `.iso` attaches media. |
+| `bridge` | RaSCSI host/bridge device. | `-t bridge`; no image is used. |
+
+When attaching and `-t` is omitted, RASCTL derives the type from the image
+suffix (case-insensitively): `.hdf`, `.hds`, `.hdn`, `.hdi`, `.nhd`, `.hda`,
+`.mos`, or `.iso`. An unrecognised suffix needs an explicit `-t`, although a
+hard-disk attachment still needs a valid hard-disk filename.
+
+## Examples
+
+```text
+; List all configured devices
+RASCTL.X -l
+
+; Attach a SASI HDF image at target ID 0, unit 0
+RASCTL.X -i 0 -f GAMES.HDF
+
+; Attach a SCSI hard-disk image at target ID 2, unit 1
+RASCTL.X -i 2 -u 1 -c attach -t hd -f SYSTEM.HDS
+
+; Create an empty MO drive, then insert media
+RASCTL.X -i 3 -c attach -t mo
+RASCTL.X -i 3 -c insert -f BACKUP.MOS
+
+; Eject that MO, or toggle its write-protect state
+RASCTL.X -i 3 -c eject
+RASCTL.X -i 3 -c protect
+
+; Create a CD-ROM device and insert an ISO image
+RASCTL.X -i 4 -t cd
+RASCTL.X -i 4 -c insert -f INSTALL.ISO
+
+; Remove the device at target ID 2/unit 1
+RASCTL.X -i 2 -u 1 -c detach
+```
+
 ## Supported Disk Images
 
 The X68000 can use generic SCSI hard drive images, MO and CD-ROM images, which are documented elsewhere on this wiki. It also uses SASI images which is an older protocol standard.
