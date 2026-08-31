@@ -168,10 +168,10 @@ unnecessary; the defaults are suitable for most systems.
 
 | Option | Meaning |
 | --- | --- |
-| `-t<number>` | Use API trap 0 through 6. If it is occupied, RASETHER.SYS selects another available trap, starting at 0. |
-| `-n` | Do not use a trap for the API. |
-| `-p<number>` | Set the receive-packet polling interval. The default is 1 (about 16 ms), and the maximum is 8; each increment adds about 16 ms. |
-| `-i<number>` | Select the interrupt used by polling: 0 is the default MFP FPIP (vertical-display) interrupt and 1 selects Timer-A. |
+| -t\<number\> | Use API trap 0 through 6. If it is occupied, RASETHER.SYS selects another available trap, starting at 0. |
+| -n | Do not use a trap for the API. |
+| -p\<number\> | Set the receive-packet polling interval. The default is 1 (about 16 ms), and the maximum is 8; each increment adds about 16 ms. |
+| -i\<number\> | Select the interrupt used by polling: 0 is the default MFP FPIP (vertical-display) interrupt and 1 selects Timer-A. |
 
 ## Host Filesystem Integration
 
