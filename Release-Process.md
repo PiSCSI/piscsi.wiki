@@ -64,6 +64,18 @@ git commit -m "Update revision number for release" ./cpp/shared/piscsi_version.c
 # Ex: the tag name for release 23.2.1 would be "v23.02.01 
 git tag -a v23.04.01 -m "PiSCSI version 23.04.01"
 git push origin v23.04.01
+
+# Update main with the new release
+
+```
+git checkout main
+git pull
+# Rebase main with the new tag
+git rebase v23.04.01
+# Check that there are no conflicts (there shouldn't be)
+git status
+git push origin main
+```
 ```
 
 # Update the version number on the develop branch
@@ -84,18 +96,6 @@ make all -j4 -C ./cpp
 # If this succeeds, commit to the develop branch
 git commit -m "Update version for next development version" cpp/shared/piscsi_version.cpp
 git push origin develop
-```
-
-# Update main with the new release
-
-```
-git checkout main
-git pull
-# Rebase main with the new tag
-git rebase v23.04.01
-# Check that there are no conflicts (there shouldn't be)
-git status
-git push origin main
 ```
 
 # Draft the release notes
