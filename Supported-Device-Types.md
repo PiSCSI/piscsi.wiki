@@ -14,6 +14,7 @@ DaynaPORT SCSI/Link|SCDP|Macintosh, Atari ST/TT/Falcon, etc.|Requires [device dr
 Host Bridge|SCBR|X68000|Enables ethernet networking and mounting a remote file system. Requires [device drivers](Sharp-X68000)
 Host Services|SCHS|Atari ST/TT/Falcon|Enables remote control of the PiSCSI. Requires [device drivers](PiSCSI-Client-Tools)
 Printer|SCLP|Atari ST/TT/Falcon|Requires [device drivers](PiSCSI-Client-Tools)
+Tape (Streamer)|SCTP|all|
 
 ## Image Types
 
